@@ -4128,35 +4128,55 @@
     }
   },
   "2026-11-27": {
-    "count": 7,
+    "count": 12,
     "activités": [
       "Resolve — Football et religion 4/4 · Osintopia",
       "Resolve — Football et religion 3/4 · Osintopia",
       "Resolve — Football et religion 2/4 · Osintopia",
       "Resolve — Football et religion 1/4 · Osintopia",
+      "Resolve — 5. UTILISATION · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
+      "Resolve — 4. EXPÉDITION, FRET AÉRIEN · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
+      "Resolve — 3. LES ATELIERS DE CONFECTION · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
+      "Resolve — 2. LA PRODUCTION DES FIBRES · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
+      "Resolve — 1. LA CONCEPTION · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
       "Resolve — ROAD MOVIE · SCENOSINT · Osint4Fun",
       "Resolve — The Canary's Last Stand · Cyber · YouArePlayer",
       "Resolve — The Thieving Magpie · Cyber · YouArePlayer"
     ],
     "stats": {
-      "resolve": 7,
+      "resolve": 12,
       "retex": 0,
       "autre": 0
     }
   },
   "2026-11-28": {
-    "count": 1,
+    "count": 3,
     "activités": [
-      "Resolve — BEHIND TINTED GLASS · COMMUNITY EDITION · OSINT Industries"
+      "Resolve — BEHIND TINTED GLASS · COMMUNITY EDITION · OSINT Industries",
+      "Resolve — 7. TRI & EXPORT CONTAINER · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
+      "Resolve — 6. FIN D’USAGE - BENNE TEXTILE, FILIÈRE DE RECYCLAGE ET RÉEMPLOI · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun"
     ],
     "stats": {
-      "resolve": 1,
+      "resolve": 3,
+      "retex": 0,
+      "autre": 0
+    }
+  },
+  "2026-11-29": {
+    "count": 3,
+    "activités": [
+      "Resolve — ENTRE DEUX SOUFFLES · SCENOSINT · Osint4Fun",
+      "Resolve — 8. ARRIVÉE EN AMÉRIQUE DU SUD · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
+      "Resolve — EN VILLE · SCENOSINT · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 3,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1071,
+    "resolve": 1081,
     "retex": 322,
     "autre": 83
   },
