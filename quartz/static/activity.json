@@ -4163,20 +4163,21 @@
     }
   },
   "2026-11-29": {
-    "count": 3,
+    "count": 4,
     "activités": [
+      "Resolve — RETOUR AUX SOURCES · SCENOSINT · Osint4Fun",
       "Resolve — ENTRE DEUX SOUFFLES · SCENOSINT · Osint4Fun",
       "Resolve — 8. ARRIVÉE EN AMÉRIQUE DU SUD · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
       "Resolve — EN VILLE · SCENOSINT · Osint4Fun"
     ],
     "stats": {
-      "resolve": 3,
+      "resolve": 4,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1081,
+    "resolve": 1082,
     "retex": 322,
     "autre": 83
   },
