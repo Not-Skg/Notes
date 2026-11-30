@@ -4176,8 +4176,21 @@
       "autre": 0
     }
   },
+  "2026-11-30": {
+    "count": 3,
+    "activités": [
+      "Resolve — VENDREDI 3 JANVIER 2025 · GNOSINT : LE PROJET · Osint4Fun",
+      "Resolve — LE SECRET · SCENOSINT · Osint4Fun",
+      "Resolve — RETOUR À LONDRES · SCENOSINT · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 3,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1082,
+    "resolve": 1085,
     "retex": 322,
     "autre": 83
   },
