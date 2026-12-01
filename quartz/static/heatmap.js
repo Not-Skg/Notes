@@ -65,6 +65,11 @@ const init = async () => {
 
     const badges = [
         {
+            src: "Badges/badge-5cdb68fe7a1fb64e.png",
+            href: "https://www.badgeforge.eu/verify/5cdb68fe7a1fb64e2fddd58e413d52df8fad7426ebedcafc08c2d9ad0b279a68",
+            alt: "ECOFASHION - ELISABETH 2026 - FINISHER",
+        },
+        {
             src: "Badges/70f10f7d-7a1a-467b-83b4-79e064a4af6a.png",
             href: "https://credsverse.com/credentials/70f10f7d-7a1a-467b-83b4-79e064a4af6a",
             alt: "MALTEGO - 2026 Qualifier B",
