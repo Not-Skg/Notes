@@ -4190,21 +4190,27 @@
     }
   },
   "2026-12-01": {
-    "count": 4,
+    "count": 10,
     "activités": [
+      "Resolve — date · Attaque Web · Osint-FR",
+      "Resolve — serveur · Attaque Web · Osint-FR",
+      "Resolve — PIN · World monitor · Osint-FR",
+      "Resolve — Creds · World monitor · Osint-FR",
+      "Resolve — LLM · World monitor · Osint-FR",
+      "Resolve — IPv4 · World monitor · Osint-FR",
       "Resolve — Contact ! · COPENHAGEN THREAT INTELLIGENCE · Osint-FR",
       "Resolve — The Cuckoo Clock · The Aviary I: Fledglings · YouArePlayer",
       "Resolve — The Naked Canary · The Aviary I: Fledglings · YouArePlayer",
       "Resolve — The Stubborn Woodpecker · The Aviary I: Fledglings · YouArePlayer"
     ],
     "stats": {
-      "resolve": 4,
+      "resolve": 10,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1089,
+    "resolve": 1095,
     "retex": 322,
     "autre": 83
   },
