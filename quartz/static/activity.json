@@ -4189,8 +4189,22 @@
       "autre": 0
     }
   },
+  "2026-12-01": {
+    "count": 4,
+    "activités": [
+      "Resolve — Contact ! · COPENHAGEN THREAT INTELLIGENCE · Osint-FR",
+      "Resolve — The Cuckoo Clock · The Aviary I: Fledglings · YouArePlayer",
+      "Resolve — The Naked Canary · The Aviary I: Fledglings · YouArePlayer",
+      "Resolve — The Stubborn Woodpecker · The Aviary I: Fledglings · YouArePlayer"
+    ],
+    "stats": {
+      "resolve": 4,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1085,
+    "resolve": 1089,
     "retex": 322,
     "autre": 83
   },
