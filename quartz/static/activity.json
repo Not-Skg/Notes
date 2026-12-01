@@ -4190,8 +4190,9 @@
     }
   },
   "2026-12-01": {
-    "count": 13,
+    "count": 14,
     "activités": [
+      "Resolve — NEVER SHREDDED · DFIR · OSINT Industries",
       "Resolve — 9. DÉCHARGE TEXTILE À CIEL OUVERT · ECOFASHION WEEK : L'ENQUÊTE D'ELISABETH · Osint4Fun",
       "Resolve — JOURNAL #1 · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — DANSE · SCENOSINT · Osint4Fun",
@@ -4207,13 +4208,13 @@
       "Resolve — The Stubborn Woodpecker · The Aviary I: Fledglings · YouArePlayer"
     ],
     "stats": {
-      "resolve": 13,
+      "resolve": 14,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1098,
+    "resolve": 1099,
     "retex": 322,
     "autre": 83
   },
