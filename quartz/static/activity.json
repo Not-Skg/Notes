@@ -4213,8 +4213,29 @@
       "autre": 0
     }
   },
+  "2026-12-02": {
+    "count": 11,
+    "activités": [
+      "Resolve — Ghost Writer · OPERATION CONSTELLATION · UK Osint",
+      "Resolve — Remote Access · OPERATION CONSTELLATION · UK Osint",
+      "Resolve — The Last Meal · OPERATION CONSTELLATION · UK Osint",
+      "Resolve — A Walk in the Park · OPERATION CONSTELLATION · UK Osint",
+      "Resolve — Developed in Darkness · OPERATION CONSTELLATION · UK Osint",
+      "Resolve — Mother's Maiden Name · OPERATION CAPTURA · UK Osint",
+      "Resolve — Secretary · OPERATION CAPTURA · UK Osint",
+      "Resolve — Company Sums · OPERATION CAPTURA · UK Osint",
+      "Resolve — Middle Name · OPERATION CAPTURA · UK Osint",
+      "Resolve — Eighteen · OPERATION CAPTURA · UK Osint",
+      "Resolve — DEAD GROUND · COMMUNITY EDITION · OSINT Industries"
+    ],
+    "stats": {
+      "resolve": 11,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1099,
+    "resolve": 1110,
     "retex": 322,
     "autre": 83
   },
