@@ -4238,8 +4238,11 @@
     }
   },
   "2026-12-03": {
-    "count": 7,
+    "count": 10,
     "activités": [
+      "Resolve — Nothing to See Here · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — The Unknown Bridge · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — IN THE PLANE · OSINTNewsletter · OSINTNewsletter",
       "Resolve — The Exfiltration Vector · OPERATION BROKEN SHIELD · UK Osint",
       "Resolve — The Initial Compromise · OPERATION BROKEN SHIELD · UK Osint",
       "Resolve — Overdue Accounts · OPERATION KINETIC · UK Osint",
@@ -4249,13 +4252,13 @@
       "Resolve — Endless Cycle · OPERATION KINETIC · UK Osint"
     ],
     "stats": {
-      "resolve": 7,
+      "resolve": 10,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1120,
+    "resolve": 1123,
     "retex": 322,
     "autre": 83
   },
