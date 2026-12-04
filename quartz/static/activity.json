@@ -4243,7 +4243,7 @@
       "Resolve — 3 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — Nothing to See Here · OSINTNewsletter · OSINTNewsletter",
       "Resolve — The Unknown Bridge · OSINTNewsletter · OSINTNewsletter",
-      "Resolve — IN THE PLANE · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — IN THE PLANE · OSINTNewsletter · OSINTNewsletter••",
       "Resolve — The Exfiltration Vector · OPERATION BROKEN SHIELD · UK Osint",
       "Resolve — The Initial Compromise · OPERATION BROKEN SHIELD · UK Osint",
       "Resolve — Overdue Accounts · OPERATION KINETIC · UK Osint",
@@ -4258,8 +4258,24 @@
       "autre": 0
     }
   },
+  "2026-12-04": {
+    "count": 6,
+    "activités": [
+      "Resolve — The Jaguar Building · Operation Jaguar · OSINTNewsletter",
+      "Resolve — Secret File · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — QR Code · OPERATION PIXELS · UK Osint",
+      "Resolve — Secret · OPERATION PIXELS · UK Osint",
+      "Resolve — Landscape · OPERATION PIXELS · UK Osint",
+      "Resolve — Windows or Mac · OPERATION PIXELS · UK Osint"
+    ],
+    "stats": {
+      "resolve": 6,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1124,
+    "resolve": 1130,
     "retex": 322,
     "autre": 83
   },
