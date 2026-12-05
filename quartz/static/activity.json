@@ -4276,8 +4276,11 @@
     }
   },
   "2026-12-05": {
-    "count": 10,
+    "count": 13,
     "activités": [
+      "Resolve — 5  Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — Infostealer Logs · OSINT · OSINT Industries",
+      "Resolve — The Evidence · INTERPOL · OSINT Industries",
       "Resolve — Looking Back · Operation Jaguar · OSINTNewsletter",
       "Resolve — Vehicle Attribution · Operation Jaguar · OSINTNewsletter",
       "Resolve — The Mystery Car · Operation Jaguar · OSINTNewsletter",
@@ -4290,13 +4293,13 @@
       "Retex — 1 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 6,
+      "resolve": 9,
       "retex": 4,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1137,
+    "resolve": 1140,
     "retex": 326,
     "autre": 83
   },
