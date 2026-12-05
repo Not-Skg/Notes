@@ -4258,6 +4258,23 @@
       "autre": 0
     }
   },
+  "2026-12-04": {
+    "count": 7,
+    "activités": [
+      "Resolve — 4  Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — The Jaguar Building · Operation Jaguar · OSINTNewsletter",
+      "Resolve — Secret File · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — QR Code · OPERATION PIXELS · UK Osint",
+      "Resolve — Secret · OPERATION PIXELS · UK Osint",
+      "Resolve — Landscape · OPERATION PIXELS · UK Osint",
+      "Resolve — Windows or Mac · OPERATION PIXELS · UK Osint"
+    ],
+    "stats": {
+      "resolve": 7,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "2026-12-05": {
     "count": 4,
     "activités": [
@@ -4273,7 +4290,7 @@
     }
   },
   "__totaux__": {
-    "resolve": 1124,
+    "resolve": 1131,
     "retex": 326,
     "autre": 83
   },
