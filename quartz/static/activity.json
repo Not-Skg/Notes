@@ -4258,25 +4258,23 @@
       "autre": 0
     }
   },
-  "2026-12-04": {
-    "count": 6,
+  "2026-12-05": {
+    "count": 4,
     "activités": [
-      "Resolve — The Jaguar Building · Operation Jaguar · OSINTNewsletter",
-      "Resolve — Secret File · OSINTNewsletter · OSINTNewsletter",
-      "Resolve — QR Code · OPERATION PIXELS · UK Osint",
-      "Resolve — Secret · OPERATION PIXELS · UK Osint",
-      "Resolve — Landscape · OPERATION PIXELS · UK Osint",
-      "Resolve — Windows or Mac · OPERATION PIXELS · UK Osint"
+      "Retex — 4 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 3 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 2 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 1 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 6,
-      "retex": 0,
+      "resolve": 0,
+      "retex": 4,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1130,
-    "retex": 322,
+    "resolve": 1124,
+    "retex": 326,
     "autre": 83
   },
   "__assets__": {
