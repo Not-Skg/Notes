@@ -17,3 +17,4 @@ Comme [[Advent Of Osint 2025|l'an dernier]], je publie mes retex au fil des jour
 | [[02 December 2026\|2 Décembre]] | Tacosint   | 56ᵉ                    |
 | [[03 December 2026\|3 Décembre]] | OSINT4FUN  | **1ᵉʳ** (First Blood)  |
 | [[04 December 2026\|4 Décembre]] | ONARP      | 13ᵉ                    |
+| [[05 December 2026\|5 Décembre]] | OSINT4FUN  | 15ᵉ                    |

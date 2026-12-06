@@ -4278,7 +4278,7 @@
   "2026-12-05": {
     "count": 13,
     "activités": [
-      "Resolve — 5  Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 5 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — Infostealer Logs · OSINT · OSINT Industries",
       "Resolve — The Evidence · INTERPOL · OSINT Industries",
       "Resolve — Looking Back · Operation Jaguar · OSINTNewsletter",
@@ -4298,9 +4298,26 @@
       "autre": 0
     }
   },
+  "2026-12-06": {
+    "count": 7,
+    "activités": [
+      "Retex — 5 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — Final Boarding · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — The Dark Web Hacker · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — The Deleted User Comment · OPERATION SPOTTER · UK Osint",
+      "Resolve — The Predecessor · OPERATION SPOTTER · UK Osint",
+      "Resolve — The Registrant · OPERATION SPOTTER · UK Osint",
+      "Resolve — The Keyword Search · OPERATION SPOTTER · UK Osint"
+    ],
+    "stats": {
+      "resolve": 6,
+      "retex": 1,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1140,
-    "retex": 326,
+    "resolve": 1146,
+    "retex": 327,
     "autre": 83
   },
   "__assets__": {
