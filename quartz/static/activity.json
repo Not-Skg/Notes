@@ -4299,8 +4299,9 @@
     }
   },
   "2026-12-06": {
-    "count": 7,
+    "count": 8,
     "activités": [
+      "Resolve — 6 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Retex — 5 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — Final Boarding · OSINTNewsletter · OSINTNewsletter",
       "Resolve — The Dark Web Hacker · OSINTNewsletter · OSINTNewsletter",
@@ -4310,13 +4311,13 @@
       "Resolve — The Keyword Search · OPERATION SPOTTER · UK Osint"
     ],
     "stats": {
-      "resolve": 6,
+      "resolve": 7,
       "retex": 1,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1146,
+    "resolve": 1147,
     "retex": 327,
     "autre": 83
   },
