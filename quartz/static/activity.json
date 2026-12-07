@@ -4316,9 +4316,25 @@
       "autre": 0
     }
   },
+  "2026-12-07": {
+    "count": 6,
+    "activités": [
+      "Resolve — SATELLITE INTEL · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — Germersheim Domain · OPERATION AUTO · UK Osint",
+      "Resolve — Mania ID · OPERATION AUTO · UK Osint",
+      "Resolve — Origin Story · OPERATION AUTO · UK Osint",
+      "Resolve — Plates · OPERATION AUTO · UK Osint",
+      "Retex — 6 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 5,
+      "retex": 1,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1147,
-    "retex": 327,
+    "resolve": 1152,
+    "retex": 328,
     "autre": 83
   },
   "__assets__": {
