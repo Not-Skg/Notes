@@ -11,6 +11,8 @@ description: RETEX des challenges de la catégorie "Threat Intelligence" du Malt
 
 >[!info] Notes
 > Voici les retex des challs de la catégorie "Threat Intelligence" du Qualifier B du Maltego Community OSINT CTF Championship 2026-27.
+>
+> Mes retex couvrent 4 des 7 challenges de cette catégorie. Pour les autres, que je n'ai pas eu le temps de finir, voire de lire, Maltego a publié le 4 décembre 2026 un [retex officiel](https://www.maltego.com/blog/maltego-ctf-championship-qualifier-b-challenge-walkthrough/) qui couvre l'ensemble du CTF.
 
 ***Les différentes parties du CTF :***
  · | · [[Geolocation]]
@@ -42,10 +44,7 @@ L'énoncé nous oriente vers l'arbre des processus (Processes).
 ![[MQB_BS1_1.png|700]]
 L'échantillon lance, via `cmd.exe`, un faux `OneDrive.exe` placé dans `C:\ProgramData`. Ce faux OneDrive appelle ensuite deux fois `MpCmdRun.exe`, l'outil en ligne de commande de Windows Defender, avec l'option `-AddExclusion` : le dossier `C:\ProgramData` est exclu de l'analyse, et le malware peut y déposer ses exécutables sans être détecté.
 
-Le dossier exclu est donc **==C:\Program Data==**.
-
->[!warning] Attention à l'écriture
-> Le rapport écrit `C:\ProgramData`, sans espace, alors que le flag validé était `flag{C:\Program Data}`, avec une espace.
+Le dossier exclu est donc **==C:\ProgramData==**.
 
 ---
 ## Blind Spot - 2

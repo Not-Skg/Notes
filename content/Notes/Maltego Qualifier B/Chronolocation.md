@@ -11,6 +11,8 @@ description: RETEX des challenges de la catégorie "Chronolocation" du Maltego C
 
 >[!info] Notes
 > Voici les retex des challs de la catégorie "Chronolocation" du Qualifier B du Maltego Community OSINT CTF Championship 2026-27.
+>
+> Le seul challenge de cette catégorie est traité ici. Maltego a publié le 4 décembre 2026 un [retex officiel](https://www.maltego.com/blog/maltego-ctf-championship-qualifier-b-challenge-walkthrough/) qui couvre l'ensemble du CTF.
 
 ***Les différentes parties du CTF :***
  · | · [[Geolocation]]

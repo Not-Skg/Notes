@@ -11,6 +11,8 @@ description: RETEX des challenges de la catégorie "Physical Security" du Malteg
 
 >[!info] Notes
 > Voici les retex des challs de la catégorie "Physical Security" du Qualifier B du Maltego Community OSINT CTF Championship 2026-27.
+>
+> Mes retex ne couvrent qu'un des 4 challenges de cette catégorie. Pour les autres, que je n'ai pas eu le temps de finir, voire de lire, Maltego a publié le 4 décembre 2026 un [retex officiel](https://www.maltego.com/blog/maltego-ctf-championship-qualifier-b-challenge-walkthrough/) qui couvre l'ensemble du CTF.
 
 ***Les différentes parties du CTF :***
  · | · [[Geolocation]]

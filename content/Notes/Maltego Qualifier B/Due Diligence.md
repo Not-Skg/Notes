@@ -11,6 +11,8 @@ description: RETEX des challenges de la catégorie "Due Diligence" du Maltego Co
 
 >[!info] Notes
 > Voici les retex des challs de la catégorie "Due Diligence" du Qualifier B du Maltego Community OSINT CTF Championship 2026-27.
+>
+> Mes retex couvrent 4 des 9 challenges de cette catégorie. Pour les autres, que je n'ai pas eu le temps de finir, voire de lire, Maltego a publié le 4 décembre 2026 un [retex officiel](https://www.maltego.com/blog/maltego-ctf-championship-qualifier-b-challenge-walkthrough/) qui couvre l'ensemble du CTF.
 
 ***Les différentes parties du CTF :***
  · | · [[Geolocation]]
@@ -47,7 +49,7 @@ En cherchant "Cyber Security Falcon" sur i-BVI, on trouve la fiche de la sociét
 Le flag est donc **==Yoroi_Falcon_Holding_Ltd==**.
 
 >[!warning] Piège
-> Le résultat i-BVI de Google mène à la fiche d'une autre société, Benefit Bright (B.V.I.) Limited, dont l'ancien nom est Glory Venture Limited : `flag{Glory_Venture_Limited}` et `flag{Glory_Venture_LTD}` ont été refusés. Et malgré l'exemple de format (`_LTD`), il fallait garder l'écriture du registre, "Ltd".
+> Le résultat i-BVI de Google mène à la fiche d'une autre société, Benefit Bright (B.V.I.) Limited, dont l'ancien nom est Glory Venture Limited : `flag{Glory_Venture_Limited}` et `flag{Glory_Venture_LTD}` ont été refusés.
 
 
 ---
@@ -78,8 +80,20 @@ Le flag est donc **==fredlernercv.pdf==**.
 ## Tracing a Dead Domain - 1
 
 ### Énoncé
->[!warning] Énoncé perdu
-> J'ai perdu l'énoncé de ce challenge. Je ferai son retex quand je l'aurai retrouvé.
+> You are investigating the domain chubert.fr, which is now parked and listed for sale. Although the website is no longer active, traces of its previous infrastructure and content may still be available through historical and archived sources.
+>
+> Your task is to investigate the domain's history and uncover information about how the website was previously configured. Which Content Management System (CMS) was previously used to build and manage the website?
+>
+>> Format: flag{CMSNAME} — example: flag{Shopify}
+
+### RETEX
+Le domaine est aujourd'hui parqué et mis en vente : le site d'origine n'existe plus. Pour voir à quoi il ressemblait, on cherche `chubert.fr` dans la Wayback Machine, qui l'a archivé 74 fois entre mai 2013 et avril 2026.
+![[MQB_TDD_1.png|650]]
+On ouvre par exemple la capture du 21 juillet 2024. C'était le site de CHUBERT Formation, un centre de formation en informatique et en anglais à Vesoul. La mise en page ne se charge plus, mais le pied de page donne directement la réponse : "Fièrement propulsé par WordPress".
+![[MQB_TDD_2.png|600]]
+Le code source de la page archivée (clic droit, puis "Afficher le code source de la page") le confirme : la balise `<meta name="generator">` annonce WordPress 6.6, et les fichiers du site sont rangés dans les dossiers `wp-content` et `wp-includes`, propres à WordPress.
+
+Le flag est donc **==Wordpress==**.
 
 ---
 ## The Invisible Director - 1
@@ -96,7 +110,7 @@ La société n'a pas de site web, et elle n'apparaît pas au registre britanniqu
 ![[MQB_TID_1.png|600]]
 Les dirigeants ne sont pas affichés gratuitement, mais la fiche donne accès aux comptes annuels déposés au CRO, en PDF et sans compte. Or les comptes d'une petite société sont signés par son directeur : on y lit "Mr Ian Brennan, Director".
 ![[MQB_TID_2.png|500]]
-Le flag est donc **==ian_brennan==**.
+Le flag est donc **==Ian_Brennan==**.
 
 
 ---

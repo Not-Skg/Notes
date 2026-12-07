@@ -4317,8 +4317,29 @@
     }
   },
   "2026-12-07": {
-    "count": 6,
+    "count": 27,
     "activités": [
+      "Resolve — Final Boarding Call · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — [SIDE-QUEST] Eye in the Sky · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — Made It x · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — [SIDE-QUEST] Creepy Crawly · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — [SIDE-QUEST] Sweet Treat · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — Small Talk · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — Dress Code Applies · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — [SIDE-QUEST] Street Furniture · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — Going Up · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — [SIDE-QUEST] Trunk Call · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — Room With a View · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — Mind the Gap · OPERATION HOMEBOUND · UK Osint",
+      "Resolve — True Meanings · OPERATION CORD · UK Osint",
+      "Resolve — Hidden Beneath The Surface · OPERATION CORD · UK Osint",
+      "Resolve — The Birth · OPERATION CORD · UK Osint",
+      "Resolve — The Boss · OPERATION CORD · UK Osint",
+      "Resolve — URL INSPECTION · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — Red Notice · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — THE RIDE · OSINTNewsletter · OSINTNewsletter",
+      "Retex — Vessel Identification · Maritime · MALTEGO 2026 B",
+      "Retex — Tracing a Dead Domain - 1 · Due Diligence · MALTEGO 2026 B",
       "Resolve — SATELLITE INTEL · OSINTNewsletter · OSINTNewsletter",
       "Resolve — Germersheim Domain · OPERATION AUTO · UK Osint",
       "Resolve — Mania ID · OPERATION AUTO · UK Osint",
@@ -4327,18 +4348,18 @@
       "Retex — 6 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 5,
-      "retex": 1,
+      "resolve": 24,
+      "retex": 3,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1152,
-    "retex": 328,
+    "resolve": 1171,
+    "retex": 330,
     "autre": 83
   },
   "__assets__": {
-    "profils": 8,
+    "profils": 10,
     "badges": 19
   },
   "__ctf_periods__": [

@@ -11,6 +11,8 @@ description: RETEX des challenges de la catégorie "Fraud" du Maltego Community 
 
 >[!info] Notes
 > Voici les retex des challs de la catégorie "Fraud" du Qualifier B du Maltego Community OSINT CTF Championship 2026-27.
+>
+> Mes retex ne couvrent qu'un des 5 challenges de cette catégorie. Pour les autres, que je n'ai pas eu le temps de finir, voire de lire, Maltego a publié le 4 décembre 2026 un [retex officiel](https://www.maltego.com/blog/maltego-ctf-championship-qualifier-b-challenge-walkthrough/) qui couvre l'ensemble du CTF.
 
 ***Les différentes parties du CTF :***
  · | · [[Geolocation]]
@@ -46,7 +48,7 @@ La photo du faux conseiller est en noir et blanc, sans aucun indice autour. On l
 ![[MQB_FFA_1.png|700]]
 La page est la liste des anciens élèves de l'école. Sous la photo, on lit "Ведущий прямых эфиров на канале "Музыка Первого"", c'est-à-dire "Présentateur des directs sur la chaîne Muzyka Pervogo".
 ![[MQB_FFA_2.png|600]]
-Muzyka Pervogo est la chaîne musicale de Pervy kanal, la première chaîne de télévision russe. Le flag est donc **==muzyka_pervogo==**.
+Muzyka Pervogo est la chaîne musicale de Pervy kanal, la première chaîne de télévision russe. Le flag est donc **==Muzyka_Pervogo==**.
 
 ---
 ***Les différentes parties du CTF :***

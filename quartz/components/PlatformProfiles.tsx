@@ -65,7 +65,7 @@ PlatformProfiles.afterDOMLoaded = `
         description: "Des challenges très réalistes, dont certains s\u2019appuient directement sur des fiches d\u2019Interpol, du GRU, du FSB et du FBI.",
         url: "https://ctf.osint.industries/users/7238",
         logo: "Logo/osint_industries.png",
-        rank: "16ᵉ",
+        rank: "14ᵉ",
       },
         {
         name: "Oscar Zulu",
@@ -75,6 +75,22 @@ PlatformProfiles.afterDOMLoaded = `
         linkLabel: "Rejoindre le Discord",
         logo: "Logo/oscar_zulu.png",
         rank: "1ᵉ",
+      },
+        {
+        name: "UK OSINT",
+        username: "SKG",
+        description: "Des investigations sympas à chaque mois, <br>avec des formats de flag bien léchés qui évitent de perdre du temps à deviner la syntaxe attendue.",
+        url: "https://ctf.osint.uk/users/1881",
+        logo: "Logo/uko.png",
+        rank: "53ᵉ",
+      },
+        {
+        name: "OSINT Newsletter",
+        username: "SKG",
+        description: "De bons challenges pour découvrir de nouveaux outils, <br>gâchés par des soucis de format de flag trop fréquents",
+        url: "https://ctf.osintnewsletter.com/users/911",
+        logo: "Logo/onl.png",
+        rank: "14ᵉ",
       }
       ]
 

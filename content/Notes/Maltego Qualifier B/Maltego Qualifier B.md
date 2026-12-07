@@ -7,7 +7,7 @@ tags:
 order: 1
 description: Ressenti, participation et résultat à ma participation au Qualifier B du Maltego Community OSINT CTF Championship 2026-27
 ---
-<div class="toolbox-banner toolbox-banner--stack">
+•<div class="toolbox-banner toolbox-banner--stack">
 <img src="./MaltegoQualifierB.webp" alt="" class="toolbox-banner-img" width="2549" height="1062" style="" />
 <div class="toolbox-banner-text" id="toolbox-banner-text">
 <span class="fiches-hero-bar"></span>
@@ -37,6 +37,9 @@ Mon seul regret concerne le classement cumulé : il récompense la régularité 
 L'année prochaine, j'essaierai donc de faire les deux phases, et idéalement avec une équipe aussi impliquée que moi, pour tenter d'aller chercher une place en finale.
 
 ![[70f10f7d-7a1a-467b-83b4-79e064a4af6a.png|300]]
+
+>[!info] Retex officiel
+> Mes retex couvrent 31 des 60 challenges. Pour les autres, que je n'ai pas eu le temps de finir, voire de lire, Maltego a publié le 4 décembre 2026 un [retex officiel](https://www.maltego.com/blog/maltego-ctf-championship-qualifier-b-challenge-walkthrough/) qui couvre l'ensemble des 60 challenges.
 
 ***Les différentes parties du CTF :***
  · | · [[Geolocation]]

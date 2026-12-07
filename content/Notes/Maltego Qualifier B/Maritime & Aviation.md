@@ -11,6 +11,8 @@ description: RETEX des challenges de la catégorie "Maritime & Aviation" du Malt
 
 >[!info] Notes
 > Voici les retex des challs de la catégorie "Maritime & Aviation" du Qualifier B du Maltego Community OSINT CTF Championship 2026-27.
+>
+> Les 10 challenges de cette catégorie sont traités ici. Maltego a publié le 4 décembre 2026 un [retex officiel](https://www.maltego.com/blog/maltego-ctf-championship-qualifier-b-challenge-walkthrough/) qui couvre l'ensemble du CTF.
 
 ***Les différentes parties du CTF :***
  · | · [[Geolocation]]
@@ -103,8 +105,18 @@ Le flag est donc **==-104.5_dBm==**.
 ## Vessel Identification
 
 ### Énoncé
->[!warning] Énoncé perdu
-> J'ai perdu l'énoncé de ce challenge. Je ferai son retex quand je l'aurai retrouvé.
+> You have received a short video clip featuring a vessel. Your task is to carefully analyze the footage, identify the vessel, and determine its Maritime Mobile Service Identity (MMSI) number.
+>![[MQB_VI_V.mp4]]
+>> Submit the identified MMSI number in the following flag format: flag{MMSI}
+
+### RETEX
+La vidéo montre, un immense paquebot. Son nom n'est lisible nulle part, mais la cheminée porte, éclairé en bleu, le logo à la couronne et à l'ancre de la compagnie Royal Caribbean, et l'arrière du navire est couvert de toboggans. On met la vidéo en pause sur une image nette, on fait une capture du navire et on la passe dans Google Lens.
+
+L'onglet "Correspondances visuelles" propose plusieurs paquebots géants de Royal Caribbean. Un résultat de Cruise Hive ressemble beaucoup à notre vidéo : le navire est photographié de nuit, à côté d'un bâtiment éclairé en rose. L'article porte sur Icon of the Seas, à Miami.
+![[MQB_VI_1.png|500]]
+Il reste à trouver son MMSI, l'identifiant que le navire transmet par AIS, le système d'identification automatique des navires. Une recherche Google `"Icon of the Seas" MMSI` suffit : le résultat de MarineTraffic l'affiche directement, avec son numéro IMO, 9829930, et son pavillon, les Bahamas.
+![[MQB_VI_2.png|500]]
+Le flag est donc **==311001178==**.
 
 ---
 ## Tracing Vessel Identity Across Flag Changes - 1
@@ -123,13 +135,11 @@ Le nom du pétrolier est peint sur sa coque : PELAGOS ONE.
 ![[MQB_TVI_1.png|600]]
 En cherchant ce nom sur un site de suivi des navires comme VesselFinder, on retrouve le navire par son numéro IMO, 9299898, qui le suit quels que soient ses changements de nom. Il s'appelle aujourd'hui PALARA. Sa fiche la plus complète est celle du [registre de la "flotte fantôme"](https://war-sanctions.gur.gov.ua/en/transport/shadow-fleet/409) tenu par le renseignement militaire ukrainien (GUR) : on y trouve le nom actuel, le numéro IMO et le MMSI actuel, 667002277.
 ![[MQB_TVI_2.png|600]]
-La même fiche liste ses anciens noms, dont Range Vale. Attention : un navire change de MMSI à chaque changement de pavillon, les trois premiers chiffres indiquant le pays (667 pour la Sierra Leone, 620 pour les Comores). L'énoncé parle du MMSI "actuel", mais il a visiblement été écrit quand le navire s'appelait encore Range Vale : c'est le MMSI de cette période qui est attendu. En cherchant "Range Vale" sur Google, MyShipTracking a encore la fiche du navire sous ce nom, avec le MMSI 620999964, sous pavillon des Comores.
-![[MQB_TVI_8.png|500]]
-Pour les pavillons portés sous ce nom, [The Maritime Executive](https://maritime-executive.com/article/madagascar-and-landlocked-zimbabwe-warn-imo-of-false-flags) cite la base Equasis : sous le nom Range Vale, le navire a déclaré successivement les Comores, le Zimbabwe, puis la Sierra Leone, tous marqués comme faux.
+La même fiche liste ses anciens noms, dont Range Vale. Pour les pavillons portés sous ce nom, [The Maritime Executive](https://maritime-executive.com/article/madagascar-and-landlocked-zimbabwe-warn-imo-of-false-flags) cite la base Equasis : sous le nom Range Vale, le navire a déclaré successivement les Comores, le Zimbabwe, puis la Sierra Leone, tous marqués comme faux.
 ![[MQB_TVI_3.png|330]]
 Le Zimbabwe, un pays sans accès à la mer et sans registre maritime, a d'ailleurs signalé cette fraude à l'OMI. En ignorant l'annotation "false", comme le demande l'énoncé, et en mettant de côté la Sierra Leone, qui est toujours le pavillon actuel du navire sous le nom PALARA, il reste les Comores et le Zimbabwe.
 
-Le flag est donc **==620999964_Comoros_Zimbabwe==**.
+Le flag est donc **==667002277_Comoros_Zimbabwe==**.
 
 
 ---
