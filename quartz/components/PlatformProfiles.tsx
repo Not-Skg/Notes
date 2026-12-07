@@ -25,7 +25,7 @@ PlatformProfiles.afterDOMLoaded = `
           description: "Challenges plus réalistes et plus poussés.",
           url: "https://ctf.challenge-osint.fr/user?id=56ab7c5e-6110-4d86-b4c0-6270ffa88f15",
           logo: "./Logo/osintfr.png",
-          rank: "14ᵉ",
+          rank: "12ᵉ",
         },
         {
           name: "IsFred",
@@ -87,7 +87,7 @@ PlatformProfiles.afterDOMLoaded = `
         {
         name: "OSINT Newsletter",
         username: "SKG",
-        description: "De bons challenges pour découvrir de nouveaux outils, <br>gâchés par des soucis de format de flag trop fréquents",
+        description: "De bons challenges pour découvrir de nouveaux outils, <br>gâchés par des soucis de format de flag trop fréquents.",
         url: "https://ctf.osintnewsletter.com/users/911",
         logo: "Logo/onl.png",
         rank: "14ᵉ",
