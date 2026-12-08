@@ -4357,8 +4357,16 @@
     }
   },
   "2026-12-08": {
-    "count": 10,
+    "count": 18,
     "activités": [
+      "Resolve — Analytics Code · OPERATION ILLUMINATE · UK Osint",
+      "Resolve — Status Check · OPERATION ILLUMINATE · UK Osint",
+      "Resolve — The Catch · OPERATION ILLUMINATE · UK Osint",
+      "Resolve — Shed Some Light · OPERATION ILLUMINATE · UK Osint",
+      "Resolve — Out of Focus · OPERATION ILLUMINATE · UK Osint",
+      "Resolve — The Phisher - Part 1 · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — The Dark Web DB · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — Last Order · OSINTNewsletter · OSINTNewsletter",
       "Resolve — Disguised Fuel Convoy · OSINTNewsletter · OSINTNewsletter",
       "Resolve — End of the line · OPERATION CLOUDBURST · UK Osint",
       "Resolve — Which train? · OPERATION CLOUDBURST · UK Osint",
@@ -4371,13 +4379,13 @@
       "Resolve — Across the board · OPERATION CLOUDBURST · UK Osint"
     ],
     "stats": {
-      "resolve": 10,
+      "resolve": 18,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1184,
+    "resolve": 1192,
     "retex": 330,
     "autre": 83
   },

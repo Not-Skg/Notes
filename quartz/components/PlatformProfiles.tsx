@@ -82,7 +82,7 @@ PlatformProfiles.afterDOMLoaded = `
         description: "Des investigations sympas à chaque mois, <br>avec des formats de flag bien léchés qui évitent de perdre du temps à deviner la syntaxe attendue.",
         url: "https://ctf.osint.uk/users/1881",
         logo: "Logo/uko.png",
-        rank: "37ᵉ",
+        rank: "36ᵉ",
       },
         {
         name: "OSINT Newsletter",
@@ -90,7 +90,7 @@ PlatformProfiles.afterDOMLoaded = `
         description: "De bons challenges pour découvrir de nouveaux outils, <br>gâchés par des soucis de format de flag trop fréquents.",
         url: "https://ctf.osintnewsletter.com/users/911",
         logo: "Logo/onl.png",
-        rank: "11ᵉ",
+        rank: "10ᵉ",
       }
       ]
 
