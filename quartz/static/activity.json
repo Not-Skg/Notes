@@ -4356,8 +4356,28 @@
       "autre": 0
     }
   },
+  "2026-12-08": {
+    "count": 10,
+    "activités": [
+      "Resolve — Disguised Fuel Convoy · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — End of the line · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — Which train? · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — Leaving London · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — Plans for next week · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — [SIDE-QUEST] - Spin to win · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — [SIDE-QUEST] - Good boy · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — On the move · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — Who runs the night? · OPERATION CLOUDBURST · UK Osint",
+      "Resolve — Across the board · OPERATION CLOUDBURST · UK Osint"
+    ],
+    "stats": {
+      "resolve": 10,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1174,
+    "resolve": 1184,
     "retex": 330,
     "autre": 83
   },
