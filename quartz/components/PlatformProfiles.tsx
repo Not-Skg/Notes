@@ -90,7 +90,7 @@ PlatformProfiles.afterDOMLoaded = `
         description: "De bons challenges pour découvrir de nouveaux outils, <br>gâchés par des soucis de format de flag trop fréquents.",
         url: "https://ctf.osintnewsletter.com/users/911",
         logo: "Logo/onl.png",
-        rank: "10ᵉ",
+        rank: "9ᵉ",
       }
       ]
 
