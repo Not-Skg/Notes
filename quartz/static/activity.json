@@ -4405,8 +4405,10 @@
     }
   },
   "2026-12-10": {
-    "count": 12,
+    "count": 14,
     "activités": [
+      "Resolve — 10 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — ON TRIE SVP · VOYAGE-VOYAGE - VOYAGE-VOYAGE · Osint-FR",
       "Resolve — FAIRFORD SUSPECTS · OSINTNewsletter · OSINTNewsletter",
       "Resolve — BRUTAL EXECUTION · OSINTNewsletter · OSINTNewsletter",
       "Resolve — FLYDUBAI CO-PILOT · OSINTNewsletter · OSINTNewsletter",
@@ -4421,13 +4423,13 @@
       "Resolve — The Artifact · OPERATION ECHO · UK Osint"
     ],
     "stats": {
-      "resolve": 12,
+      "resolve": 14,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1214,
+    "resolve": 1216,
     "retex": 330,
     "autre": 83
   },
