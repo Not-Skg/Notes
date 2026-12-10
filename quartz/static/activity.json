@@ -4405,8 +4405,9 @@
     }
   },
   "2026-12-10": {
-    "count": 11,
+    "count": 12,
     "activités": [
+      "Resolve — FAIRFORD SUSPECTS · OSINTNewsletter · OSINTNewsletter",
       "Resolve — BRUTAL EXECUTION · OSINTNewsletter · OSINTNewsletter",
       "Resolve — FLYDUBAI CO-PILOT · OSINTNewsletter · OSINTNewsletter",
       "Resolve — Historic Age · OPERATION POLLY · UK Osint",
@@ -4420,13 +4421,13 @@
       "Resolve — The Artifact · OPERATION ECHO · UK Osint"
     ],
     "stats": {
-      "resolve": 11,
+      "resolve": 12,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1213,
+    "resolve": 1214,
     "retex": 330,
     "autre": 83
   },
