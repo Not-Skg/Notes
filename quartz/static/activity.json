@@ -4386,8 +4386,10 @@
     }
   },
   "2026-12-09": {
-    "count": 7,
+    "count": 9,
     "activités": [
+      "Resolve — 9 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — THE VESSEL · OSINTNewsletter · OSINTNewsletter",
       "Resolve — The Final Whistle · OPERATION GAMBLER · UK Osint",
       "Resolve — The Fugitive · OSINTNewsletter · OSINTNewsletter",
       "Resolve — Loose Lips Sink Ships · OPERATION GAMBLER · UK Osint",
@@ -4397,13 +4399,34 @@
       "Resolve — The Destination · OPERATION GAMBLER · UK Osint"
     ],
     "stats": {
-      "resolve": 7,
+      "resolve": 9,
+      "retex": 0,
+      "autre": 0
+    }
+  },
+  "2026-12-10": {
+    "count": 11,
+    "activités": [
+      "Resolve — BRUTAL EXECUTION · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — FLYDUBAI CO-PILOT · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — Historic Age · OPERATION POLLY · UK Osint",
+      "Resolve — Best Facts Website · OPERATION POLLY · UK Osint",
+      "Resolve — Occupations · OPERATION POLLY · UK Osint",
+      "Resolve — Relatives · OPERATION POLLY · UK Osint",
+      "Resolve — The Final Transmission · OPERATION ECHO · UK Osint",
+      "Resolve — The Key Source · OPERATION ECHO · UK Osint",
+      "Resolve — The Odometer · OPERATION ECHO · UK Osint",
+      "Resolve — The Getaway · OPERATION ECHO · UK Osint",
+      "Resolve — The Artifact · OPERATION ECHO · UK Osint"
+    ],
+    "stats": {
+      "resolve": 11,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1200,
+    "resolve": 1213,
     "retex": 330,
     "autre": 83
   },
