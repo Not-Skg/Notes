@@ -4428,8 +4428,30 @@
       "autre": 0
     }
   },
+  "2026-12-11": {
+    "count": 12,
+    "activités": [
+      "Resolve — Locating Epstein · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — Flower Arrangement · OPERATION VIAJE · UK Osint",
+      "Resolve — Train Routes · OPERATION VIAJE · UK Osint",
+      "Resolve — Street Art · OPERATION VIAJE · UK Osint",
+      "Resolve — On Fire · OPERATION VIAJE · UK Osint",
+      "Resolve — Ya'll Know Where This Is? · OPERATION VIAJE · UK Osint",
+      "Resolve — Mayor of Where? · OPERATION VIAJE · UK Osint",
+      "Resolve — Facebook or Google · OPERATION ZUCK · UK Osint",
+      "Resolve — Gamerz · OPERATION ZUCK · UK Osint",
+      "Resolve — Book Club · OPERATION ZUCK · UK Osint",
+      "Resolve — Marketplace Mystery · OPERATION ZUCK · UK Osint",
+      "Resolve — Wait How Long Ago? · OPERATION ZUCK · UK Osint"
+    ],
+    "stats": {
+      "resolve": 12,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1216,
+    "resolve": 1228,
     "retex": 330,
     "autre": 83
   },
