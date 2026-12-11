@@ -8,13 +8,14 @@ import optimize_images
 
 # python3 generate_activity.py --poids        : rapport de poids du site (taille, marge, images inutilisées)
 # python3 generate_activity.py --sans-images  : génère l'activité sans convertir les images
+# python3 generate_activity.py --i            : détaille les images ignorées et pourquoi
 if "--poids" in sys.argv:
     optimize_images.report()
     sys.exit(0)
 
 # Convertit en WebP les nouveaux PNG lourds des retex (voir optimize_images.py) avant de générer l'activité.
 if "--sans-images" not in sys.argv:
-    optimize_images.optimize()
+    optimize_images.optimize(verbose="--i" in sys.argv)
 
 JOURNAL_PATH = Path("./content/journal")
 PROFILS_PATH = Path("./content/Profil")
@@ -37,7 +38,7 @@ def load_ctf_periods() -> list[dict]:
     for period in periods:
         start, end = period.get("start"), period.get("end")
         if not start or not end or not re.match(r"\d{4}-\d{2}-\d{2}$", start) or not re.match(r"\d{4}-\d{2}-\d{2}$", end):
-            print(f"⚠ Période CTF ignorée (dates invalides ou TODO) : {period.get('name', '?')}")
+            optimize_images.warn(f"Période CTF ignorée (dates invalides ou TODO) : {period.get('name', '?')}")
             continue
         valid.append({"name": period.get("name", ""), "start": start, "end": end})
 
@@ -127,14 +128,15 @@ OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 with OUTPUT.open("w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
 
-print(f"✓ {len([k for k in data.keys() if not k.startswith('__')])} jours générés")
-print(
-    f"✓ Totaux — Resolve: {totaux['resolve']}, "
-    f"RETEX: {totaux['retex']}, "
-    f"Autre: {totaux['autre']}"
+optimize_images.title("Activité")
+optimize_images.ok(f"{optimize_images.strong(len([k for k in data.keys() if not k.startswith('__')]))} jours générés")
+optimize_images.ok(
+    f"Resolve {optimize_images.strong(totaux['resolve'])} · "
+    f"RETEX {optimize_images.strong(totaux['retex'])} · "
+    f"Autre {optimize_images.strong(totaux['autre'])}"
 )
-print(
-    f"✓ Assets — Profils: {profil_count}, "
-    f"Badges: {badge_count}"
+optimize_images.ok(
+    f"{optimize_images.strong(profil_count)} profils · {optimize_images.strong(badge_count)} badges"
 )
-print(f"✓ Périodes CTF — {len(ctf_periods)} période(s) chargée(s)")
+optimize_images.ok(f"{optimize_images.strong(len(ctf_periods))} période(s) de CTF")
+print()

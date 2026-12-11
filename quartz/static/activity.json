@@ -4429,8 +4429,9 @@
     }
   },
   "2026-12-11": {
-    "count": 12,
+    "count": 13,
     "activités": [
+      "Resolve — 11 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — Locating Epstein · OSINTNewsletter · OSINTNewsletter",
       "Resolve — Flower Arrangement · OPERATION VIAJE · UK Osint",
       "Resolve — Train Routes · OPERATION VIAJE · UK Osint",
@@ -4445,13 +4446,13 @@
       "Resolve — Wait How Long Ago? · OPERATION ZUCK · UK Osint"
     ],
     "stats": {
-      "resolve": 12,
+      "resolve": 13,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1228,
+    "resolve": 1229,
     "retex": 330,
     "autre": 83
   },
