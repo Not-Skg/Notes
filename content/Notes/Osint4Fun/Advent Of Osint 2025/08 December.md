@@ -8,13 +8,13 @@ tags:
 ---
 ## Énoncé
 >Aux abords de ce ==grand magasin==, quelques plans d’un classique du ==cinéma français== ont été tournés ==illégalement== et sans autorisation à la fin du ==XXème siècle==.
->![[8 Decembre.png]]
+>![[8 Decembre.webp]]
 >Quelle est la date de tournage de ces plans volés ?
 >>*Format de réponse :* février 2001
 
 ## RETEX
 Via une recherche inversée (Google Lens).
-![[8D_Lafayette.png|500]]
+![[8D_Lafayette.webp|500]]
 On apprend que ce "Grand magasin" ce sont les ==Galeries Lafayette==
 Et en cherchant `tournage illégale galeries lafayette`.
 ![[8D_illegale.png|500]]

@@ -28,7 +28,7 @@ description: RETEX de ma participation au CTF Le Caire nid d'espions
 Le CTF « Le Caire, nid d’espions », organisé par SKOPEIN et l’EIEE, s’est déroulé du 2 au 9 juin. Initialement pensé comme un événement présentiel, il était également accessible à distance, en solo ou en équipe.
 
 À l’origine, je comptais simplement y jeter un œil rapide. Mais je me suis rapidement laissé embarquer par le scénario et l’ambiance, au point de m’y investir bien plus que prévu. J’ai réellement commencé le 5 juin, en rejoignant Mrlunatic25, avec qui j’avais déjà collaboré sur Medileak 3.
-![[LC_C-1.png]]
+![[LC_C-1.webp]]
 Le format du CTF imposait une progression linéaire : un seul challenge disponible à la fois, avec impossibilité de passer au suivant sans avoir validé le précédent. À cela s’ajoutait une limitation du nombre de tentatives (généralement cinq), ce qui empêchait toute approche par brute force et obligeait à être sûr de ses réponses.
 
 De mon côté, contraintes personnelles obligent, je travaillais principalement tard le soir, voire dans la nuit après le travail. Cela a donné lieu à des sessions assez mémorables, mêlant fatigue, incompréhensions… et quelques fous rires.

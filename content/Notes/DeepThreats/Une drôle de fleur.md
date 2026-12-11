@@ -19,7 +19,7 @@ Prochaine partie : [[What's up doc ?]]
 ## Ça c'est de la doctrine ! 
 
 ### Énoncé
-> ![[DT_UDDF_CCDLD_E.png]]
+> ![[DT_UDDF_CCDLD_E.webp]]
 > Il faut que vous mettiez la main sur le rapport qui parle du Lantrium. Il vous éclairera sans aucune doute sur ce que ce métal a de si spécial et de si stratégique. Un des principes prônés par le rédacteur attire votre attention.
 >
 >> En matière d'innovation, que conclut-il sur l'utilisation du Lantrium ?
@@ -37,7 +37,7 @@ Et en cherchant un principe directeur en matière d'innovation sur l'utilisation
 ## Tableau de chasse
 
 ### Énoncé
-> ![[DT_UDDF_TDC_E.png]]
+> ![[DT_UDDF_TDC_E.webp]]
 > Lors de votre exploration, vous vous apercevez que Marinatech est citée dans une autre production de l'Institut Lotus où son cas est étudié aux côtés de plusieurs autres entreprises européennes.
 >
 >> Combien d'entreprises font ainsi l'objet de l'attention du bienveillant institut ?
@@ -49,7 +49,7 @@ Et en cherchant un principe directeur en matière d'innovation sur l'utilisation
 Nous avons déjà mis la main sur un rapport de l'Institut Lotus, on cherche maintenant un second rapport.
 ![[DT_UDDF_TDC_1.png]]
 En revenant sur le site de l'institut on peut trouver dans l'onglet "[Publications](https://institut-lotus.online/publications/)" le précédent rapport mais aussi 2 autres y sont disponibles.
-![[DT_UDDF_TDC_2.png]]
+![[DT_UDDF_TDC_2.webp]]
 Un seul des deux fait mention de Marinatech, le document nommé : "Conformité environnementale des fournisseurs du secteur naval : quels risques pour les chaînes d'approvisionnement stratégiques ?"
 
 Et on peut y trouver la mention de Marinatech dans une étude de cas avec 3 autres entreprises, ce qui signifie que l'institut surveille **==4==** entreprises.
@@ -60,7 +60,7 @@ L'institut Lotus y fait même mention de l'incident du tributylétain.
 ## La plume et le pouvoir
 
 ### Énoncé
-> ![[DT_UDDF_LPELP_E.png]]
+> ![[DT_UDDF_LPELP_E.webp]]
 > Cet Institut Lotus vous intrigue. Moitié think-tank, moitié acteur institutionnel, il semble vouloir exercer une influence sur les politiques concernant la coopération entre le Lianhua et les pays dans lesquels il est présent.
 > 
 > Sans pour autant qu'on puisse les qualifier d'agressives, les préconisations de l'autrice de deux des principales publications de l'institut apparaissent très tournées vers les intérêts du Lianhua.
@@ -71,9 +71,9 @@ L'institut Lotus y fait même mention de l'incident du tributylétain.
 
 ### RETEX
 En comparant les trois rapports présents dans l'onglet Publications, on peut s'apercevoir qu'une certaine Cheryl Lin a écrit deux d'entre eux.
-![[DT_UDDF_LPELP_1.png]]
+![[DT_UDDF_LPELP_1.webp]]
 Pour en savoir plus sur elle, on peut aller dans l'onglet "[Gouvernance](https://institut-lotus.online/gouvernance/)".
-![[DT_UDDF_LPELP_2.png]]
+![[DT_UDDF_LPELP_2.webp]]
 Dedans, on peut y trouver l'arborescence de l'Institut Lotus.
 Et Cheryl Lin y est renseignée comme **==Directrice des relations publiques et des partenariats stratégiques==**.
 
@@ -82,7 +82,7 @@ Et Cheryl Lin y est renseignée comme **==Directrice des relations publiques et 
 ## Un visage familier
 
 ### Énoncé
-> ![[DT_UDDF_UVF_E.png]]
+> ![[DT_UDDF_UVF_E.webp]]
 > Madame Lin. Ce nom pourrait vous faire penser à la gérante d'un salon de massage, mais cette femme semble avoir beaucoup plus de pouvoir que sa fonction ne le laisse penser. De plus, son visage vous dit vaguement quelque chose mais vous avez du mal à la resituer. Creuser sur son identité vous aidera sans doute.
 >
 >> Quel est son nom complet ?
@@ -92,16 +92,16 @@ Et Cheryl Lin y est renseignée comme **==Directrice des relations publiques et 
 ### RETEX
 Ce challenge nous a pris un peu de temps, nous avions commencé par rechercher la présence de Cheryl Lin en ligne mais elle n'avait aucun profil sur les réseaux sociaux les plus connus.
 La seule plateforme où nous l'avions trouvé était non pas un compte, mais un post sur le compte Linkedin de Jerôme Osfart sur lequel il précisait que c'est sa femme.
-![[DT_UDDF_UVF_1.png]]
+![[DT_UDDF_UVF_1.webp]]
 Le problème c'est que ça ne nous précise pas si elle a pris le nom de famille Osfart ou si elle ne l'a pas pris, ou même si elle a gardé les deux et dans quelle ordre.
 Il nous faut une source qui nous confirmerait ça.
 
 En reprenant tous nos assets, nous avons fini par fouiller le site de l'Institut Lotus de fond en comble. Et ce faisant, nous avons trouvé dans la page "[Mentions Légales](https://institut-lotus.online/mentions-legales/)" une phrase intéressante : 
-![[DT_UDDF_UVF_2.png]]
+![[DT_UDDF_UVF_2.webp]]
 Le site serait actuellement en migration et certains éléments ne seraient pas complets actuellement.
 
 Et en cherchant une archive du site sur la wayback machine, on peut s'apercevoir que la page Gouvernance était légèrement différente.
-![[DT_UDDF_UVF_3.png]]
+![[DT_UDDF_UVF_3.webp]]
 L'organigramme de la version du 13 juillet 2026 y mentionne "Cheryl Lin" comme étant "**==Cheryl Lin Osfart==**".
 
 On a donc maintenant la source qu'il nous fallait.
@@ -110,7 +110,7 @@ On a donc maintenant la source qu'il nous fallait.
 ## The creator
 
 ### Énoncé
-> ![[DT_UDDF_TC_E.png]]
+> ![[DT_UDDF_TC_E.webp]]
 > Plus vous explorez les activités de cet institut, plus vous vous dites que celui-ci ressemble à un instrument d'influence au service de son pays.
 > 
 > Peut-être qu'en découvrant le véritable auteur derrière le site de l'institut vous pourriez trouver un fil à tirer pour savoir qui pilote réellement l'institut ?
@@ -143,7 +143,7 @@ En tentant d'autres chiffres dans l'url `https://institut-lotus.online/?author=1
 ## Jardinier anonyme
 
 ### Énoncé
-> ![[DT_UDDF_JA_E.png]]
+> ![[DT_UDDF_JA_E.webp]]
 > Bon, vous avez un nom qui apparemment n'appartient pas à l'institut. Il est donc fort probable que c'est au moins l'un des liens que vous cherchez avec un acteur tiers. D'autant que ce nom de famille ne vous est pas inconnu.
 >
 >> Pouvez vous déterminer à quelle entité Liam Rong est rattaché et le lien qui l'unit à celui auquel vous pensez ?
@@ -171,9 +171,9 @@ Le wiki nous donne donc les principales sources d'informations :
 et le principal réseau social utilisé par la population et toléré par l'état : [QIAO](https://qiao.network/).
 
 On va donc pouvoir chercher les personnes clés de ce CTF lié au Lianhua sur ce réseau.
-![[DT_UDDF_JA_2.png]]
+![[DT_UDDF_JA_2.webp]]
 Chen Rong y est présent et son nom d'utilisateur c'est : @Rongbrother2, signifiant donc qu'il est le deuxième frère d'une fratrie.
-![[DT_UDDF_JA_3.png]]
+![[DT_UDDF_JA_3.webp]]
 Et Liam Rong y est noté comme étant @RongBrother1, donc le premier **==frère==** de la fratrie.
 
 Et son compte possède la description : `代表團團長——研究與創新部` qui signifie : "Chef de délégation – **==Département de la recherche et de l'innovation==**".
@@ -183,7 +183,7 @@ Et son compte possède la description : `代表團團長——研究與創新部
 ## Y a anguille sous pétale
 
 ### Énoncé
-> ![[DT_UDDF_ASP_E.png]]
+> ![[DT_UDDF_ASP_E.webp]]
 > L'Institut Lotus ne vous inspire rien qui vaille. En plus de ces activités de lobbying, vous le verriez très bien se livrer à d'autres manoeuvres pas forcément bienveillantes. Il faut absolument que vous parveniez à découvrir le dessous des cartes. Se pourrait-il que ce site ne soit qu'une façade institutionnelle ?
 >
 >> Quelle interface pourrait se cacher derrière cette façade ?
@@ -208,7 +208,7 @@ Et d'après Shodan, le site "http://v6bo7dfnuvlyha3zfmftozjihp4kog3qdpzhkmcog5ak
 ## Sésame ouvre toi !
 
 ### Énoncé
-> ![[DT_UDDF_SOT_E.png]]
+> ![[DT_UDDF_SOT_E.webp]]
 > Vraiment étrange cette fleur de Lotus. Cette fois vous êtes certain de tenir une vraie piste mais encore vous faut-il pouvoir percer son mystère en découvrant comment y pénétrer sans en forcer l'accès car votre mandat ne vous y autorise pas. Cela dit, vous savez maintenant pas mal de chose sur certains membres de l'institut suffisamment haut placés pour avoir accès à cette interface cachée. Reste à trouver comment.
 >
 >> Quel est le nom de l'espace que vous découvrez ?
@@ -231,17 +231,17 @@ Donc on peut commencer nos recherches en les orientant sur les acteurs de cet In
 On avait trouvé précédemment le réseau social QIAO, utilisé essentiellement par des personnes liés au Lianhua, donc potentiellement d'autres personnes de l'institut que les frères Rong.
 
 Un profil attire notre attention, celui de [Cheryl Lin](https://qiao.network/u/LN4EVER), Directrice des Relations Publiques et des Partenariats Stratégiques de l'institut lotus.
-![[DT_UDDF_SOT_2.png]]
+![[DT_UDDF_SOT_2.webp]]
 Sur son profil, elle utilise le nom d'utilisateur "LN4EVER", et elle est amie avec Karen Lin, Directrice du Programme Innovation de Aquaventis Partners.
 ![[DT_UDDF_SOT_3.png]]
 Et en analysant le compte de Karen Lin, on peut trouver un message qui explique qu'elles sont sœurs, d'où le même nom de famille "LIN".
 ![[DT_UDDF_SOT_4.png]]
 Mais cela ne nous avance pas vraiment pour les credentials du `.onion`.
 
-![[DT_UDDF_SOT_5.png]]
+![[DT_UDDF_SOT_5.webp]]
 On peut aussi noter que son mari "Jerôme Osfart" possède aussi [un compte sur QIAO](https://qiao.network/u/GromOs) sous le nom d'utilisateur "GromOs", mais ça ne nous aide toujours pas.
 
-![[DT_UDDF_SOT_6.png]]
+![[DT_UDDF_SOT_6.webp]]
 En revenant sur le compte de Cheryl, on peut trouver un post qui présente une photo prise à l'improviste au bureau de Cheryl.
 Et on peut y trouver un Post-IT collé à son écran comportant : `84 55 35 113 76 57 64 118 88 50 33 109`
 ![[DT_UDDF_SOT_7.png]]
@@ -250,14 +250,14 @@ Cheryl laisse donc ses mots de passe sur des Post-IT mais les chiffres pour plus
 En passant cette chaîne de caractères dans le module "Magic" de Cyberchef, on peut découvrir le mot de passe en clair : "T7#qL9@vX2!m"
 
 On a donc le couple de credentials potentiels suivant : LN4EVER / T7#qL9@vX2!m
-![[DT_UDDF_SOT_8.png]]
+![[DT_UDDF_SOT_8.webp]]
 En les tentant sur le `.onion`, on peut se connecter via le compte de Cheryl, et y découvrir ce qu'il se cache derrière cette interface de connexion : une messagerie chiffrée nommée **==Black Lotus==**.
 
 ---
 ## A table !
 
 ### Énoncé
-> ![[DT_UDDF_AT_E.png]]
+> ![[DT_UDDF_AT_E.webp]]
 > En investiguant sur Cheryl, vous vous apercevez qu'elle s'est rendue au Lianhua début juin.
 >
 >> A quel restaurant a t-elle retrouvé son interlocuteur lors de son séjour et quelle administration se trouve à proximité ?
@@ -266,7 +266,7 @@ En les tentant sur le `.onion`, on peut se connecter via le compte de Cheryl, et
 
 ### RETEX
 En reprenant le compte QIAO de Cheryl, on peut trouver une publication datant de juin.
-![[DT_UDDF_AT_1.png]]
+![[DT_UDDF_AT_1.webp]]
 Et elle explique dans cette publication être "rentrée au pays pour quelques jours" pour manger avec une amie dans son restaurant préféré.
 ![[DT_UDDF_AT_2.png]]
 Et ce post s'accompagne d'une photo de Cheryl devant une fontaine en forme de dauphin, en face du restaurant, avec des arbres sur le côté et un grand bâtiment dans le fond.
@@ -285,7 +285,7 @@ On peut donc chercher sur chacune de ces cartes de villes une mention d'une font
 ![[DT_UDDF_AT_4.png]]
 
 Et on finit par en trouver une dans la ville de Xinhai.
-![[DT_UDDF_AT_5.png]]
+![[DT_UDDF_AT_5.webp]]
 La [vue 3D](https://lna-maps.space/city-3d.php?id=a4d8e7017be1f9c42713) de cette ville, nous permet de trouver le lieu en question, on peut retrouver les arbres de la photo, la fontaine en forme de dauphin, le restaurant derrière et le gros bâtiment au fond.
 
 Ainsi, le restaurant en question est nommé : **==Bob Presidential Restaurant==**.

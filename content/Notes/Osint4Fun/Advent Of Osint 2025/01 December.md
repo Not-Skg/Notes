@@ -14,7 +14,7 @@ tags:
 
 ## Retex [1/3]
 En recherchant l'image sur Google Lens on trouve rapidement le pilote.
-![[1D_Lens.png|500]]
+![[1D_Lens.webp|500]]
 Et [Wikipedia](https://fr.wikipedia.org/wiki/Minardi_PS01#/media/Fichier:Mobil_Fernando_Alonso_tahun_2001.jpg) nous confirme que c'est bien **==Fernando Alonso==**.
 
 ---

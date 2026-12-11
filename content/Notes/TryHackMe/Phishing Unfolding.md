@@ -122,10 +122,10 @@ Delete the email and blacklist the IP and sender email.
 Cette fois-ci c'est un process qui s'est lancé avec un parent non commun sur le pc win-3450 (Michael Ascot, CEO, michael.ascot@tryhatme.com), le process, c'est `nslookup.exe` avec pid 5520 et le ppid 3728. Le dossier touché, c'est `C:\Users\michael.ascot\downloads\exfiltration\` via la commande : `"C:\Windows\system32\nslookup.exe" UEsDBBQAAAAIANigLlfVU3cDIgAAAI.haz4rdw4re.io`
 
 C'est donc de sévérité Haute et demande élévation au niveau L2. C'est de l'exfiltration de données.
-![[THM_P-U_T1025_Splunk.png]]
+![[THM_P-U_T1025_Splunk.webp]]
 On cherchant l'identifiant de machine sur Splunk, on peut voir pleins d'exfiltration à ce moment.
 Et en remontant encore plus loin dans le temps, on peut retrouver des traces de téléchargement via Powershell comme hxxps[://]raw[.]githubusercontent[.]com/besimorhino/powercat/master/powercat[.]ps1)
-![[THM_P-U_T1015_Splunk2.png]]
+![[THM_P-U_T1015_Splunk2.webp]]
 On peut aussi voir des `whoami` et des `systeminfo` avoir été réalisé.
 ![[THM_P-U_T1025_Splunk3.png]]
 Tout ça nous prouve que son compte l'attaquant a cherché des infos sur la machine et les privilèges de l'utilisateur compromis. On est donc plus que sûr que c'est un Vrai Positif.

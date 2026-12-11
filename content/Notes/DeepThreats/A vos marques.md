@@ -12,7 +12,7 @@ Prochaine partie : [[En eaux troubles 1]]
 ## Votre attention s'il vous plait !
 
 ### Énoncé
->![[DT_AVM_VA.png]]
+>![[DT_AVM_VA.webp]]
 > **Un dernier rappel**
 >
 >Avant de vous lancer dans cette enquête et de découvrir les défis préparés par le **CAMPUS OSINT**, une première étape est indispensable.
@@ -37,7 +37,7 @@ On peut trouver très facilement le flag **==bannissement de l'équipe==** dans 
 ## Scoring
 
 ### Énoncé
->![[DT_AVM_S.png]]
+>![[DT_AVM_S.webp]]
 >> **Début du compteur**
 >>
 >>En validant ce challenge, vous faites démarrer le chronomètre de résolution de l'enquête principale du CTF. Il s'arrêtera automatiquement lorsque votre équipe aura résolu l'ensemble des challenges de l'enquête. En cas d'égalité de points entre plusieurs équipes, le temps de résolution sera utilisé comme critère pour départager les équipes.
@@ -117,7 +117,7 @@ Ce challenge sert globalement à rappeler et à synthétiser le fonctionnement d
 ## Ordre de mission
 
 ### Énoncé
-> ![[DT_AVM_ODM.png]]
+> ![[DT_AVM_ODM.webp]]
 > Vous retrouverez ci-dessous le contexte de l'enquête :
 > ![[CONTEXTE.pdf]]
 >Vous retrouverez ci-dessous l'ordre de mission :

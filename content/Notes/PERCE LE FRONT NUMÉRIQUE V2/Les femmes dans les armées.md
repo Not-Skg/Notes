@@ -33,11 +33,11 @@ description: RETEX des challenges de la partie "Les femmes dans les armées" du 
 
 ### RETEX
 On commence par une recherche par image inversée de la photo de l'énoncé avec Google Lens.
-![[PLFNV2_FA_M_GL.png|500]]
+![[PLFNV2_FA_M_GL.webp|500]]
 Le premier résultat est exactement notre image, sur [une page « Les Merlinettes »](http://tournantsrovigo.free.fr/Merlinettes.html) hébergée sur un site perso consacré à la rue Rovigo, à Alger.
 
 En descendant sur la page, on trouve une section consacrée à une Merlinette en particulier : Denise Peyronnet, née Berger, qui habitait au 111 rue Rovigo. La page montre aussi deux documents officiels : sa carte du combattant et le diplôme de sa croix du combattant volontaire.
-![[PLFNV2_FA_M_TR.png|500]]
+![[PLFNV2_FA_M_TR.webp|500]]
 Le diplôme confirme qu'elle a bien reçu la croix du combattant volontaire avec barrette « Guerre 1939-1945 » et qu'elle est née le 21 avril 1921, et la carte du combattant porte le numéro 66108.
 
 Petite incohérence quand même : d'après ces deux documents, elle est née à **Oran**, et non à Alger comme le dit l'énoncé. Alger, c'était en fait son domicile. Comme c'était la seule candidate qui correspondait au reste de l'énoncé, on a tenté **==Denise Peyronnet - 66108==**, et c'était bien ça. Ce n'est malheureusement pas la seule coquille des énoncés de ce CTF.
@@ -59,9 +59,9 @@ Petite incohérence quand même : d'après ces deux documents, elle est née à 
 En reprenant les éléments de l'énoncé, `première femme chef de corps régiment du train 2026`, le premier résultat donne directement la réponse.
 ![[PLFNV2_FA_TA_G.png|500]]
 [L'article d'Objectif Sud](https://www.objectifsud.fr/actualites/garons-le-lieutenant-colonel-fanny-peluttiero-devient-la-premiere-femme-chef-de-corps-de-lhistoire-de-larme-du-train-165409.php) nous apprend que le lieutenant-colonel Fanny Peluttiero a pris en juin 2026 le commandement du 503e régiment du Train, à Nîmes-Garons, devenant la première femme à la tête d'un régiment de l'arme du Train. Le titre du challenge, « Le train arrive », était d'ailleurs un bon indice.
-![[PLFNV2_FA_TA_G2.png]]
+![[PLFNV2_FA_TA_G2.webp]]
 Pour les déploiements, on va sur [la page du 503e régiment du Train](https://www.sengager.fr/tous-nos-regiments/503e-regiment-du-train) du site de recrutement de l'armée de Terre. La partie « Missions » liste les dernières opérations du régiment, dont la mission Lynx en Estonie en 2024.
-![[PLFNV2_FA_TA_SE.png|500]]
+![[PLFNV2_FA_TA_SE.webp|500]]
 Le flag était donc **==503e régiment du Train - Estonie==**.
 
 ---
@@ -80,7 +80,7 @@ Le challenge fait partie de la catégorie sur les femmes dans les armées, et le
 L'extrait de l'article du Monde correspond parfaitement : « A 98 ans, Colette Escoffier-Martini serait la dernière volontaire encore en vie ». Dans [cet article de M le magazine du Monde](https://www.lemonde.fr/m-le-mag/article/2021/05/13/les-merlinettes-heroines-oubliees-de-la-seconde-guerre-mondiale_6080058_4500055.html), publié en 2021, on apprend aussi le nom de sa fille, Roselyne Digoix, qui l'accompagnait lors de l'interview :
 ![[PLFNV2_FA_EPF_LM.png|500]]
 Pour confirmer, [l'hommage de Theatrum Belli](https://theatrum-belli.com/in-memoriam-colette-escoffier-martini-merlinette-decedee-le-26-mai-2024/) publié à son décès en 2024 rappelle qu'elle a bien été Merlinette et qu'elle était alors présentée comme la dernière Merlinette en vie.
-![[PLFNV2_FA_EPF_TB.png|500]]
+![[PLFNV2_FA_EPF_TB.webp|500]]
 Attention au piège : beaucoup de femmes ont été présentées dans la presse comme « l'une des dernières volontaires encore en vie ». C'est le détail des 98 ans qui permet de trouver la bonne. Le flag était donc **==Colette Escoffier-Martini - Roselyne Digoix==**.
 
 ---
@@ -95,10 +95,10 @@ Attention au piège : beaucoup de femmes ont été présentées dans la presse c
 
 ### RETEX
 À première vue, ce challenge paraît simple. [La page Wikipédia des Merlinettes](https://fr.wikipedia.org/wiki/Merlinettes) explique dès la première phrase que c'est le surnom des femmes du Corps féminin des transmissions (CFT) :
-![[PLFNV2_FA_DPT_W.png|500]]
+![[PLFNV2_FA_DPT_W.webp|500]]
 On retrouve la même dénomination sur [le blog Le Signaleur](https://lesignaleur.blogspot.com/2012/03/les-merlinettes-premieres-femmes.html) et sur les affiches de recrutement de l'époque :
-![[PLFNV2_FA_DPT_LS.png|400]]
-![[PLFNV2_FA_DPT_AF.png|300]]
+![[PLFNV2_FA_DPT_LS.webp|400]]
+![[PLFNV2_FA_DPT_AF.webp|300]]
 Pourtant, `Corps Féminin des Transmissions` a été refusé. Comme les flags ne sont pas sensibles à la casse, ce n'était pas un problème de majuscules : le « Dénomination complète » du format laissait plutôt penser qu'ils attendaient autre chose.
 
 On est donc retournés sur [la page « Les Merlinettes »](http://tournantsrovigo.free.fr/Merlinettes.html) du challenge `« Merlinettes », ces femmes engagées !`. Elle renvoie vers des témoignages publiés dans la revue *L'Algérianiste* (« Pages 32 & 33 revue algérianiste n° 145 - mars 2014 »). Sur [cet extrait](http://tournantsrovigo.free.fr/Photos/algerianist-145-merl.jpg), illustré d'ailleurs par une photo de Denise Peyronnet, on trouve une autre dénomination :
@@ -121,15 +121,15 @@ Techniquement, c'est discutable : les Merlinettes faisaient partie des AFAT, mai
 
 ### RETEX
 On commence par chercher des sources sur sa carrière en Indochine : `Valérie André capitaine hélicoptère Indochine`.
-![[PLFNV2_FA_GFC_G.png|500]]
+![[PLFNV2_FA_GFC_G.webp|500]]
 Parmi les résultats, on trouve une vidéo du Ministère des Armées, « [Valérie André, un destin exceptionnel](https://www.youtube.com/watch?v=tQQVDO82mJ8) », où elle raconte elle-même son parcours. La citation de l'énoncé ressemble beaucoup à une phrase dite à l'oral, donc on ouvre la transcription de la vidéo et on cherche « c'est à vous » :
-![[PLFNV2_FA_GFC_YT.png|500]]
+![[PLFNV2_FA_GFC_YT.webp|500]]
 À 5:39, elle explique : « c'était Santini, qui est devenu mon mari bien après, qui m'a dit : "Ça y est, maintenant la prochaine mission c'est à vous." » (la transcription automatique a écrit « Sentinie »).
 
 [L'article d'Hélico Fascination](https://helico-fascination.com/pilotes-et-equipages/breve/guerre-d-indochine-valerie-andre-pionniere-des-evasan-heliportees) sur les évacuations sanitaires en hélicoptère confirme qu'il s'agit bien du capitaine Santini, pilote de l'armée de l'Air en Indochine :
-![[PLFNV2_FA_GFC_HF.png|500]]
+![[PLFNV2_FA_GFC_HF.webp|500]]
 Il reste à trouver son prénom. [La page Wikipédia de Valérie André](https://fr.wikipedia.org/wiki/Val%C3%A9rie_Andr%C3%A9) indique dans l'infobox que son conjoint, à partir de 1963, est Alexis Santini :
-![[PLFNV2_FA_GFC_W.png|500]]
+![[PLFNV2_FA_GFC_W.webp|500]]
 Le capitaine devenu colonel est donc **==Alexis Santini==**.
 
 ---
@@ -147,7 +147,7 @@ Le capitaine devenu colonel est donc **==Alexis Santini==**.
 On commence par une recherche par image inversée de la photo de l'énoncé avec Google Lens. Malgré la pixellisation, on retrouve dans les correspondances visuelles une photo du même portail, publiée sur Facebook par l'Académie de Ménaka : c'est le lycée public de Ménaka, au Mali.
 ![[PLFNV2_FA_HEN_GL.png|500]]
 En l'ouvrant, on lit clairement l'enseigne « LYCÉE PUBLIC DE MENAKA », avec les mêmes murs et la même disposition que sur l'image de l'énoncé :
-![[PLFNV2_FA_HEN_L.png|500]]
+![[PLFNV2_FA_HEN_L.webp|500]]
 
 On a maintenant un lieu, Ménaka au Mali, et une période, 2014-2022. Pour savoir quelle opération extérieure française s'y déroulait, on cherche `Ménaka opération militaire française 2014 2022`.
 ![[PLFNV2_FA_HEN_G1.png|500]]

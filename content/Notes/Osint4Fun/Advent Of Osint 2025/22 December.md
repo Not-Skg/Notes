@@ -25,7 +25,7 @@ Je trouve vite les deux sites suivants :
 - https://digi.kansalliskirjasto.fi/etusivu?set_language=en
 
 Le premier lien ne me donne pas grand-chose mais pour le deuxième, j'ai des trucs satisfaisant en cherchant `Joonas Hypatia Herhiläinen`.
-Plus précisément l'histoire suivante : ![[22 Decembre.png|500]]
+Plus précisément l'histoire suivante : ![[22 Decembre.webp|500]]
 
 Et la personne qui raconte l'histoire est **==Tiitus==**
-![[22D_Tiitus.png|500]]
+![[22D_Tiitus.webp|500]]

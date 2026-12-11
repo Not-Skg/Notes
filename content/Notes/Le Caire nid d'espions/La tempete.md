@@ -47,7 +47,7 @@ On peut confirmer qu'une campagne se dessine sur les réseaux puisqu'un certain 
 
 ### RETEX
 [Un compte](https://x.com/MatteoRoss87226) en particulier attire notre attention par son volume de post avec le Hashtag du dernier challenge.
-![[LC_LT_XMR.png|500]]
+![[LC_LT_XMR.webp|500]]
 Dans un commentaire, il propose même à un autre compte Twitter de se rendre son blog perso pour en savoir plus sur les scandales de mass surveillance.
 ![[LC_LT_XMR_B.png|500]]
 Il cite donc un blog sur M nommé blogfortalk.

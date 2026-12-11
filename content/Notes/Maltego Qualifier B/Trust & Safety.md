@@ -39,7 +39,7 @@ description: RETEX des challenges de la catégorie "Trust & Safety" du Maltego C
 
 ### RETEX
 On ne connaît que l'identifiant numérique du compte. Un outil comme [miniwebtool](https://miniwebtool.com/instagram-user-id-lookup/) permet de retrouver le nom d'utilisateur qui lui correspond : c'est le compte @iqrashrarti, qui porte bien notre identifiant.
-![[MQB_IRIH_0.png|700]]
+![[MQB_IRIH_0.webp|700]]
 Ça nous permet déjà de voir le profil, mais pas de savoir quand sa photo a été changée. Pour ça, il faut aller un peu plus loin : quand on est connecté à Instagram, l'adresse `https://www.instagram.com/api/v1/users/53217660376/info/` renvoie toutes les informations du compte au format JSON, dont le champ `profile_pic_id`.
 ![[MQB_IRIH_1.png|700]]
 C'est l'identifiant de la photo de profil, suivi de celui du compte. La partie qui nous intéresse est donc `3838249302603076106` : cet identifiant a été attribué à la photo au moment où elle a été envoyée sur Instagram. Comme ceux de Twitter ou de Discord, il contient sa date de création : ses premiers bits comptent les millisecondes écoulées depuis le 24 août 2011, la date de départ choisie par Instagram, et ses 23 derniers bits servent seulement à identifier le serveur et à numéroter les photos.

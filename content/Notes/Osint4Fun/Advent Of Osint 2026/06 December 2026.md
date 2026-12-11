@@ -24,7 +24,7 @@ description: RETEX du challenge du 6 décembre de l'Advent Of Osint 2026 d'OSINT
 La photo ne montre que le dos de la carte. Mais la carte est dans un boîtier ==PSA==, une société américaine qui authentifie et note les cartes de collection, et l'étiquette porte son numéro de certificat : ==75772920==.
 
 PSA permet de vérifier n'importe quel certificat sur son site : on tape le numéro dans « Vérification de certificat », ou on va directement sur `https://www.psacard.com/cert/75772920`. [La fiche](https://www.psacard.com/cert/75772920) correspond à une carte « 2007 Pokemon POP Series 6 #9 Pikachu-Holo », avec les photos du recto et du verso.
-![[6D_PSA.png|500]]
+![[6D_PSA.webp|500]]
 Le Pokémon est donc **==Pikachu==**.
 
 ## Énoncé [2/2]
@@ -35,11 +35,11 @@ Le Pokémon est donc **==Pikachu==**.
 Plus bas sur la même fiche, la ligne « Signataire principal » donne le nom de l'illustratrice : ==Kagemaru Himeno==. La mention PSA/DNA indique que son autographe a lui aussi été authentifié.
 ![[6D_Signataire.png|500]]
 Reste l'événement. En zoomant sur la photo du recto, on voit qu'elle a dessiné un Pikachu à côté de sa signature et noté la date : ==3-26-2023==, soit le 26 mars 2023 (au format américain mois-jour-année).
-![[6D_Date.png|500]]
+![[6D_Date.webp|500]]
 On a maintenant un nom et une date. Il suffit de les combiner dans une recherche Google : `Kagemaru Himeno signing March 2023`. Le premier résultat vient d'==Elite Fourum==, le forum de référence des collectionneurs de cartes Pokémon, qui ouvre un fil pour chaque séance de dédicaces.
-![[6D_Google.png|500]]
+![[6D_Google.webp|500]]
 Dans ce fil, l'organisateur annonce en février 2023 que Kagemaru Himeno sera l'illustratrice invitée des ==2023 Charlotte Regional Championships==, du 24 au 26 mars 2023. La date écrite sur la carte tombe le dernier jour de ce tournoi Pokémon.
-![[6D_Forum.png|500]]
+![[6D_Forum.webp|500]]
 La réponse est donc **==Kagemaru Himeno Charlotte Regional Championships==**.
 
 ## Question bonus
@@ -51,7 +51,7 @@ La réponse est donc **==Kagemaru Himeno Charlotte Regional Championships==**.
 Cette question n'a pas de case de réponse : le challenge invite à en discuter sur le Discord d'OSINT-FR ou d'OSINT4FUN.
 
 Comme le suggère l'énoncé, on ouvre le code source de la fiche (Cmd+Option+U sur Mac, Ctrl+U sur Windows). Il faut le faire depuis la fiche elle-même. Une recherche de `createdOn` mène au JSON `images`, qui décrit les deux scans de la carte. Il se trouve juste après le fil d'Ariane de la page, qui confirme qu'on est sur la bonne carte : « 2007 Pokemon Pop Series 6 », puis « Pikachu-Holo #9 ».
-![[6D_Source.png|500]]
+![[6D_Source.webp|500]]
 Une fois remis en forme, l'extrait utile donne :
 ```json
 "images": [

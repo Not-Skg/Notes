@@ -34,10 +34,10 @@ Vous lui demandez donc si elle peut vous transmettre son contact de la police, a
 Une fois de retour chez vous, vous contactez la Police et expliquez à l'officière que vous avez au téléphone tout ce que vous avez pu obtenir dans cette affaire. Celle-ci semble ravie, elle vous indique que cela lui rappelle plusieurs autres affaires dont elle a déjà entendu parler.
 
 Pendant ce temps : 
-![[LAF_C2_A1_TDL_A.png]]
+![[LAF_C2_A1_TDL_A.webp]]
 
 Quelque temps après, votre téléphone émet un bruit familier :
-![[LAF_C2_A1_TDL_CB.png]]
+![[LAF_C2_A1_TDL_CB.webp]]
 
 Et la pièce jointe : PV_interrogatoire.pdf : 
 ![[LAF_C2_A1_TDL_PV.png]]
@@ -56,7 +56,7 @@ Avant toute chose, synthétisons les informations que nous apporte le procès-ve
 
 Le catnapper est donc ce « Virgata ».
 Étant donné que Joseph a été contacté sur Instagram, passons en revue son compte et ses publications.
-![[LAF_C1_P_MB_CIV.png]]
+![[LAF_C1_P_MB_CIV.webp]]
 On peut retrouver sur [un post instagram de Joseph](https://www.instagram.com/p/DWyNL1XDMZR/?img_index=1) comportant des photos de Malo, un commentaire d’un compte nommé `petosint`, qui signe son commentaire par « Virgata »
 On tient donc [le compte Instagram](https://www.instagram.com/petosint/) par lequel Virgata a approché Joseph.
 Malheureusement, le compte est vide : pas de photo de profil, pas de publications, pas de stories.
@@ -65,7 +65,7 @@ Il va donc falloir pivoter sur le nom d'utilisateur `petosint` via un outil comm
 ![[LAF_C2_A1_TDL_M.png]]
 Ces outils peuvent nous donner en résultat [un compte X](https://x.com/PetOsint) avec le même nom d'utilisateur.
 Étant donné que c’est le seul résultat exploitable parmi ceux renvoyés par ce type d’outil, on va partir du principe qu’il s’agit bien de la même personne, puis le prouver plus tard à l’aide des autres recherches.
-![[LAF_C2_A1_TDL_CX.png]]
+![[LAF_C2_A1_TDL_CX.webp]]
 Ce compte ne contient que quatre posts, tous orientés OSINT, sauf un qui précise qu’il a 33 ans le jour de la publication de [ce post](https://x.com/PetOsint/status/2038693656106881426).
 
 Le post ayant été publié le 30 mars 2026, sa date de naissance est donc le **==30/03/1993==**
@@ -78,7 +78,7 @@ Le post ayant été publié le 30 mars 2026, sa date de naissance est donc le **
 >_📳 Bling 📳_
 >Ça n'en finira donc jamais ? 
 >Vous ouvrez votre téléphone pour constater un message, non pas de la policière mais de votre partenaire : 
->![[LAF_C2_A1_LCI_P.png]]
+>![[LAF_C2_A1_LCI_P.webp]]
 >Ça ne vous réjouit pas forcément de donner ce genre d'information gratuitement, mais c'est grâce à lui que Malo a retrouvé sa maîtresse, et vous pourrez sûrement obtenir d'autres informations de sa part par la suite.
 >
 >>Quels sont le Prénom et le Nom de la personne ayant pris contact avec Joseph Delamare afin de dérober Malo ?
@@ -93,7 +93,7 @@ La seule source non encore exploitée liée à PetOsint, c’est sa photo de pro
 En bas à droite de cette photo de profil, on peut apercevoir la chaîne de caractères `OsintTheAnimals`. Comme elle ne contient aucun espace entre les trois mots qui la composent, on peut en déduire qu’il s’agit soit d’un nom de domaine, soit d’un nom d’utilisateur.
 ![[LAF_C2_A1_LCI_RG.png]]
 En cherchant cette chaine de caractère sur Google, on peut trouver [un blog](https://blog-de-osinttheanimals.xyz).
-![[LAF_C2_A1_LCI_B.png]]
+![[LAF_C2_A1_LCI_B.webp]]
 Ce blog a l’air d’être le blog personnel d’un osinter utilisant « OsintTheAnimals » comme pseudonyme.
 ![[LAF_C2_A1_LCI_BPP.png]]
 Dans l’onglet Présentation de ce blog, on peut trouver le nom et le prénom de cet osinter : Steven Pichon, ainsi que son âge : 33 ans.
@@ -101,12 +101,12 @@ On pourrait penser qu’il s’agit de la même personne que PetOsint, mais le s
 
 ![[LAF_C2_A1_LCI_PX.png]]
 PetOsint [avait posté](https://x.com/PetOsint/status/2053076077291966602) sur son compte X qu’il avait rejoint « pas mal de communautés OSINT ».
-![[LAF_C2_A1_LCI_AB.png]]
+![[LAF_C2_A1_LCI_AB.webp]]
 Et OsintTheAnimals a publié un article sur "Oscar Zulu" sur son blog.
 Oscar Zulu est une grosse communauté OSINT en France, notamment axée sur la protection et la sauvegarde des animaux, d’où leur logo : un rhinocéros.
 
 Cette communauté possède un discord, ça vaut toujours le coup d'aller vérifier si un PetOsint ou un OsintTheAnimals a rejoint leur serveur.
-![[LAF_C2_A1_LCI_D.png]]
+![[LAF_C2_A1_LCI_D.webp]]
 Bingo !
 Un compte Discord nommé `PetOsint`, avec pour alias `osinttheanimals` et comme photo de profil l’image de profil d’OsintTheAnimals sur son blog, s’y est présenté sous le prénom Steven
 ![[LAF_C2_A1_LCI_DCD.png]]

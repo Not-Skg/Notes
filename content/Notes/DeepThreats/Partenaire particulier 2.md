@@ -20,7 +20,7 @@ Partie Précédente : [[En eaux troubles 2]]
 ## Poupées russes
 
 ### Énoncé
-> ![[DT_PP_PR_E.png]]
+> ![[DT_PP_PR_E.webp]]
 > Vous avez pu vous rendre compte qu'Aquaventis Partners n'est française que par son siège social et qu'elle appartient en réalité à un fonds d'investissement européen. Pour autant, vous avez appris, la preuve en est ici, que les apparences peuvent être trompeuses et il n'y a rien de plus opaque qu'un fond d'investissement. Damned ! Il vous faut vérifier que ce n'est pas un meuble à tiroirs.
 >
 >> Quelle entreprise possède réellement Aquaventis Partners ?
@@ -63,7 +63,7 @@ Ce recoupement donne enfin du sens à toute l'action de Chen Rong observée jusq
 
 
 On a voulu pousser la vérification un cran plus loin en allant regarder directement le site d'Hydronix Marine Corporation, sur sa page "About".
-![[DT_PP_PR_4.png]]
+![[DT_PP_PR_4.webp]]
 
 Et la page l'affiche noir sur blanc : Hydronix Marine Corporation est elle-même détenue à 51 % par le fonds souverain national du Lianhua, le reste se répartissant entre 34 % de flottant boursier et 15 % d'investisseurs institutionnels. Ce n'est donc pas juste une entreprise privée qui a discrètement repris le contrôle de Marinatech par une chaîne de sociétés écrans : au bout de cette chaîne, l'actionnaire majoritaire, c'est littéralement l'État du Lianhua. Ça change la nature des conséquences : on ne parle plus d'une simple opération capitalistique menée par un groupe industriel opportuniste, mais d'une prise de participation indirecte d'un État étranger dans une PME de la Base Industrielle et Technologique de Défense française, exactement le genre de scénario que les contrôles des investissements étrangers sont censés empêcher.
 
@@ -71,7 +71,7 @@ Et la page l'affiche noir sur blanc : Hydronix Marine Corporation est elle-même
 ## Le pacte
 
 ### Énoncé
-> ![[DT_PP_LP_E.png]]
+> ![[DT_PP_LP_E.webp]]
 > Vous le saviez !! Cela fait un moment que vous avez senti qu'un truc n'était pas clair avec Aquaventis et finalement, vous découvrez que cette soi-disant structure française appartient à Hydronix Marine Corporation.
 >
 > Pour boucler votre enquête, il faudrait néanmoins trouver une preuve irréfutable du mandat réel d'Aquaventis et de la raison pour laquelle cette entreprise a réellement été créée. Mais avec tout ce que vous êtes déjà parvenu à trouver jusqu'ici, il ne fait aucun doute que vous y arriverez.
@@ -85,7 +85,7 @@ Dans Poupées russes, on vient de découvrir qu'Aquaventis Partners appartient e
 
 Pour trouver cette preuve, on a d'abord fouillé tous les sites liés à l'histoire accessibles via le VPN, sans succès. On est même allé jusqu'à éplucher la base de données des lois, dans l'espoir qu'un texte encadre spécifiquement ce genre de montage, mais toujours rien. On a donc fini par se concentrer sur le site d'Hydronix Marine Corporation lui-même, via le VPN.
 
-![[DT_PP_LP_1.png]]
+![[DT_PP_LP_1.webp]]
 Étant donné que nous ne pouvons utiliser aucun outil ni extension via le VPN, nous sommes obligés de faire nos recherches à la main. Le robots.txt révèle qu'il existe toute une partie d'administration, mais en demandant au support du CTF, on apprend que c'est hors scope. On a tenté aussi les sitemap.xml, mais rien de probant non plus.
 
 On a bloqué très longtemps là-dessus, avant de finir par utiliser un indice :
@@ -161,7 +161,7 @@ Le plus gros problème que l'on a eu avec ce challenge, en dehors du fait que c'
 Et pire, les documents à lire via la misconfiguration ne voulaient pas charger non plus. On avait donc la solution sous les yeux, mais impossible de l'exploiter à cause d'un problème technique.
 ![[DT_PP_LP_21.png]]
 Il n'était donc pas possible non plus de télécharger le fichier à ce moment-là. Normalement, d'après le write-up officiel des admins, la page aurait dû s'afficher comme suit :
-![[DT_PP_LP_22.png]]
+![[DT_PP_LP_22.webp]]
 avec même un bouton qui nous aurait permis de télécharger le document directement...
 
 Et en prime, j'ai voulu laisser un message du type : "C'est chiant de se faire ban juste avant la fin, ça veut dire que t'as plus aucune possibilité de continuer" sur le serveur communautaire du CTF. Mais un bot a vu mon message, l'a pris pour un message à contenu invectivant ou autre, et m'a banni du Discord pendant 24h. Je ne pouvais donc ni envoyer de message, ni réagir aux autres messages, ni envoyer des mèmes, ni discuter avec le support. C'était une sensation bizarre d'avoir été mis à l'écart d'un challenge pour lequel on avait donné beaucoup de notre temps et de notre énergie.
@@ -173,7 +173,7 @@ Et en prime, j'ai voulu laisser un message du type : "C'est chiant de se faire b
 ## Conclusion
 
 ### Énoncé
-> ![[DT_EET2_C_E.png]]
+> ![[DT_EET2_C_E.webp]]
 >>  Fin du compteur
 >>  En validant ce challenge, vous arrêtez définitivement le chronomètre lié à votre temps de résolution de l’enquête. En cas d’égalité de points entre plusieurs équipes, ce temps de résolution sera utilisé comme critère pour vous départager.
 >

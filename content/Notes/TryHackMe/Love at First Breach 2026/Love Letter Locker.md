@@ -16,9 +16,9 @@ tags:
 Cette fois-ci, on doit analyser un site qui archive en secret des lettres, j'imagine qu'il faudra donc en trouvé une sensible.
 
 Sur le site, on peut se créer un compte. Et quand on le créer, on a accès à une interface qui nous dit même le nombre de lettres qui ont été archivées et apparemment, il en a deux.
-![[content/Notes/TryHackMe/Love at First Breach 2026/Love Letter Locker/lettre_caches.png|500]]
+![[content/Notes/TryHackMe/Love at First Breach 2026/Love Letter Locker/lettre_caches.webp|500]]
 Et vu qu'on ne peut rien faire d'autre, on va en créé une.
-![[content/Notes/TryHackMe/Love at First Breach 2026/Love Letter Locker/Faille.png|500]]
+![[content/Notes/TryHackMe/Love at First Breach 2026/Love Letter Locker/Faille.webp|500]]
 Quand on l'ouvre, on voit un indice (le petit `3`) dans l'URL, c'est donc la faille.
 
 > Pourquoi c'est une faille ? 

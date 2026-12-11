@@ -26,7 +26,7 @@ Pour ce challenge, j’utilise une **machine virtuelle isolée**, spécialement
 Mon premier réflexe est de **découvrir mon environnement** : j’ai accès à un terminal, mais aucun fichier disponible en local.  
 Je remarque aussi la présence d’une plateforme appelée **DocIntel / PandaProb**, qui semble être notre outil de ticketing interne.  
 Un **ticket est déjà disponible**.
-![[THM_FO_ticket.png|500]]
+![[THM_FO_ticket.webp|500]]
 **Le ticket explique qu’un possible RAT a été découvert**, et qu’il aurait déjà infecté plus de **9 000 systèmes**.  
 Dans le descriptif, plusieurs fichiers suspects sont partagés dans une archive ZIP protégée par le mot de passe suivant : `Panda321!`
 

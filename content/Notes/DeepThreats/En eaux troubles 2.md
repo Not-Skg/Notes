@@ -21,7 +21,7 @@ Prochaine partie : [[Partenaire particulier 2]]
 ## Oh la boulette !
 
 ### Énoncé
-> ![[DT_EET2_OLB_E.png]]
+> ![[DT_EET2_OLB_E.webp]]
 > Marc-Olivier Chasseneuil enrage de n’avoir pas été informé de la cession des parts de Marinatech à Blue Current par Aquaventis. Pour autant, le service juridique de Marinatech pourrait avoir du mal à contester cette cession si l’entreprise a été négligente dans la protection de ses actifs.
 > 
 >> Quel détail justifie qu’Aquaventis ait pu agir de la sorte sans risquer un procès ? 
@@ -32,7 +32,7 @@ Prochaine partie : [[Partenaire particulier 2]]
 On pouvait déjà résoudre ce challenge plus tôt dans l'enquête, mais je préfère le placer ici pour ne pas laisser un seul challenge isolé sur sa propre page.
 
 Comme pour Aquaventis Partners un peu plus tôt, on peut chercher [Marinatech Industries sur papiers.business](https://papiers.business/entreprise.php?siren=824517963).
-![[DT_EET2_OLB_1.png]]
+![[DT_EET2_OLB_1.webp]]
 La fiche de l'entreprise référence 4 documents, et celui qui nous intéresse est l'acte constitutif et les statuts de Marinatech Industries.
 
 ![[DT_EET2_OLB_2.pdf]]
@@ -65,7 +65,7 @@ C'est donc bien l'**==Article 10 – Transmission des actions==** des statuts de
 ## Courrier indésirable 2/2
 
 ### Énoncé
->![[DT_EET2_CI2_E.png]]
+>![[DT_EET2_CI2_E.webp]]
 >L'adresse IP d'origine du mail de menaces ne débouche sur rien pour l'instant. Il va vous falloir déployer tout votre savoir faire pour tirer quelque chose des autres éléments du mails. Mais c'est dans vos cordes bien sûr !
 >
 >> Qui se cache derrière ce mail ? Quel élément d'identification permet de confirmer l'identité de l'auteur ?
@@ -74,11 +74,11 @@ C'est donc bien l'**==Article 10 – Transmission des actions==** des statuts de
 ### RETEX
 
 Pour rappel, l'analyse des headers du mail de menace, dans le challenge précédent, nous avait donné son adresse IP d'origine.
-![[DT_EET_CI1_1.png]]
+![[DT_EET_CI1_1.webp]]
 On peut y retrouver l'adresse mail de destination : `e.riesmeyer@marinatech-industries.eu` mais aussi l'adresse IP d'origine : `47.242.108.213`.
 
 On avait déjà croisé cette IP par le passé, sur le wiki du Lianhua, dans un article consacré à l'architecture de son réseau national.
-![[DT_EET2_CI2_1.png]]
+![[DT_EET2_CI2_1.webp]]
 Pour résumer simplement : le Lianhua ne laisse sortir tout son trafic Internet que par une poignée d'adresses IP publiques (des passerelles), qui redirigent ensuite vers une plage d'adresses internes bien précise. Une corrélation réalisée en août 2026 donne notamment cette table :
 - `47.242.108.213` ↔ `192.168.0.0/18` (VLAN 0 à 63)
 - `47.242.181.127` ↔ `192.168.64.0/18` (VLAN 64 à 127)
@@ -110,14 +110,14 @@ C'est là qu'on a mis pas mal de temps sur ce challenge : `jlekt.eu` ne répond 
 On était donc sur la bonne piste, on n'avais juste pas la bonne méthode.
 
 Un outil comme web-check garde quand même en cache les informations DNS déclarées pour le domaine.
-![[DT_EET2_CI2_3.png]]
+![[DT_EET2_CI2_3.webp]]
 Dans son enregistrement TXT lié aux mails, on trouve un SPF :
 ```
 v=spf1 include:trkmipxl.xyz ~all
 ```
 En clair, un enregistrement SPF liste les serveurs autorisés à envoyer des mails "au nom" d'un domaine. Ici, `jlekt.eu` autorise `trkmipxl.xyz` à le faire, ce qui veut dire que les deux domaines sont liés et probablement gérés par la même personne. On pivote donc vers ce nouveau domaine.
 
-![[DT_EET2_CI2_4.png]]
+![[DT_EET2_CI2_4.webp]]
 `trkmipxl.xyz`, lui, répond normalement (hébergé à Paris, chez Gandi), et son enregistrement TXT contient à la fois un SPF et un DMARC :
 ```
 v=spf1 include:_mailcust.gandi.net ?all
@@ -126,7 +126,7 @@ v=DMARC1;p=quarantine;adkim=s;aspf=s;rua=mailto:easy684020@easydmarc.com!10m;ruf
 ```
 Un enregistrement DMARC dit à un serveur de mail quoi faire des mails suspects (ici, les mettre en quarantaine), et surtout où envoyer les rapports d'erreurs. Le champ `ruf=` (le rapport détaillé, "forensic report") pointe ici vers `ruf@lotustrack.xyz`. Encore un nouveau domaine, avec un nom qui rappelle furieusement l'Institut Lotus croisé plus tôt dans l'enquête.
 
-![[DT_EET2_CI2_5.png]]
+![[DT_EET2_CI2_5.webp]]
 `lotustrack.xyz` non plus ne répond pas directement, mais son enregistrement TXT (toujours en cache) est limpide, il dit littéralement : `link to pxltrakln.int`.
 
 On se souvient que les domaines en `.int` sont, d'après le wiki du Lianhua, les services du pays volontairement exposés sur l'Internet public (contrairement aux `.ln`, internes, et aux `.gouv.ln`, gouvernementaux) :

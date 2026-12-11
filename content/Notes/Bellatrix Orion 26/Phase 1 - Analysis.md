@@ -13,7 +13,7 @@ tags:
 >Voici les retex de tous les challenges de cette première journée de l'opération Bellatrix !
 >Ils étaient tous sympa, pas très difficile et plutôt réaliste.
 >Le Comcyber a fait fort avec ce CTF !
->![[P1_Challs.png]]
+>![[P1_Challs.webp]]
 
 ---
 ## Un message d'alerte (intrigue principale)
@@ -36,7 +36,7 @@ Il suffit donc de chercher `global-news-maq` sur un moteur de recherche.
 On trouve rapidement le blog en question, qui se trouve être un wordpress.
 Son adresse complète est donc la suivant : ==global-news-maq.info==.
 
-![[P1_gnm.png|500]]
+![[P1_gnm.webp|500]]
 Le blog se présente comme une source d'informations sérieuses et vérifiées en provenance d'Aquilon. En regardant les extrait des articles disposé en première page, un détail nous choque : tous les articles ont un point de vue anti-France ou produit Français.
 
 ---
@@ -57,7 +57,7 @@ Le blog se présente comme une source d'informations sérieuses et vérifiées e
 ### RETEX
 Cette fois-ci, nous devons découvrir l'origine d'une vidéo.
 Pour trouver cette vidéo nous pouvons faire une recherche du mot clé "vidéo" sur le blog.
-![[P1_vid.png|500]]
+![[P1_vid.webp|500]]
 Seul deux résultats apparaissent.
 Le premier ne comporte pas de vidéo malgré le titre de l'article>.
 Le [deuxième](https://global-news-maq.info/massacre-golfe-gascogne-crime-guerre/) par contre en contient une.
@@ -65,12 +65,12 @@ Le [deuxième](https://global-news-maq.info/massacre-golfe-gascogne-crime-guerre
 Cette vidéo montre 2 avions de chasse se percutant, une pilote s'échouer en mer puis se faire sortir de l'eau par deux marin sur ce qui ressemble à un bateau de pêche.
 L'article qui présente cet extrait comme la suite d'un "acte de barbarie inqualifiable" dans lequel l'armée française aurait mitraillé trois chalutiers Aquiloniens via leur Rafales, sans sommation ni avertissement.
 Les mots utilisés sont dur, menaçant et fortement exposés (gras + majuscule)
-![[P1_vid_art.png|500]]
+![[P1_vid_art.webp|500]]
 En inspectant la page, plus précisément le code source qui implémente la vidéo, on apprends que la vidéo est hébergé sur un autre site.
-![[P1_vid_art_2.png|500]]
+![[P1_vid_art_2.webp|500]]
 Et cet autre autre site (==passion-video.tech==) se présente comme un forum de vidéo généraliste avec des catégories Tech, Nature, Voyages et "Militaire", ce qui explique la présence de cette vidéo sur ce site.
 En cherchant "vidéo.mp4", qui est le nom du fichier vidéo hébergé sur ce site et réutilise sur le site "d'information", on trouve une publication, qui met en avant cette vidéo avec le titre "Drôle de pêche - Récupération d'une pilote de Rafale".
-![[P1_vid_pass.png|500]]
+![[P1_vid_pass.webp|500]]
 Pour l'instant rien de choquant. Mais sous ce post, un commentaire nous attire l'oeil.
 ![[P1_vid_pass_comm.png|500]]
 Il indique que la vidéo semble avoir été repris vers un autre site. 
@@ -96,10 +96,10 @@ Ce qui signifie qu'un autre site s'en sert aussi, probablement dans un article.
 ### RETEX
 
 D'après le commentaire trouvé dans le dernier challenge, la vidéo a aussi été repris sur le site : ==le-mercurien-victorieux.info==
-![[P1_cause_mercurien.png|500]]
+![[P1_cause_mercurien.webp|500]]
 Ce site se définit comme un média d'information "mercurien".
 La vidéo est elle aussi utilisé dans un article décrivant un crime de guerre dans le Golfe de Gascogne, il y décrit la même chose que l'autre article, avec des éléments de langage choquant, et mot en gras, et toujours cette même façon de dénigrer l'armée Française.
-![[P1_cause_mercurien_art.png|500]]
+![[P1_cause_mercurien_art.webp|500]]
 
 ---
 ## Rétablir la véracité des faits (intrigue principale)
@@ -127,7 +127,7 @@ Il explique aussi que la pilote en question est "lynx", la pilote que l'on cherc
 Ça impliquerai donc, si tant est que cette information est vrai, que 2 médias d'informations promouvoient de la désinformation, et incite les gens a hair l'armée Française.
 Ce site de debunk, est un site gouvernementale, le Ministères Français l'utilise pour debunker des campagnes de désinformations.
 Les informations données par le commentaire sont confirmées dans un communiqué officiel du Ministère des armées.
-![[P1_veracite_ministere.png|500]]
+![[P1_veracite_ministere.webp|500]]
 
 ---
 ## Identifier le primo-diffuseur (intrigue principale)
@@ -157,7 +157,7 @@ Généralement, les primo-diffuseurs d'information narguent les média d'informa
 Ici, celui qui correspond parfaitement à ces critères, c'est un certain ==Marc Veylanne==.
 Il nous donne même un lien vers son [blog personnel](https://verite-veylanne.blog/) et un autre vers son [Amstramgram](https://amstramgram.net/profile.php?username=veylanne), réseau social très en vogue chez les jeunes.
 
-![[P1_primo_Ams.png|500]]
+![[P1_primo_Ams.webp|500]]
 En inspectant son profil sur Amstramgram, on apprend qu'il avait bien communiqué sur ce "faux" évènement avant la sortie des articles sur les média d'informations rencontrés plus tôt.
 Et après une recherche avancé sur le réseau social, on comprends qu'il est le premier de la plateforme a en avoir parlé, un peu comme un lanceur d'alerte.
 
@@ -205,11 +205,11 @@ C'est le même logo, les couleurs ont juste été inversé. D'ailleurs, l'outil 
 ### RETEX
 Pour décrédibiliser l'armée française, ce média a fait appel a un expert. Cet expert "révèle des défaillances majeures" sur le Griffon, véhicule tactique blindé de l'armée française.
 Tout cela se passe dans un [article exclusif](https://global-news-maq.info/expertise-accablante-sur-le-griffon-nouveau-blinde-de-larmee-francaise/).
-![[P1_expert.png|500]]
+![[P1_expert.webp|500]]
 Un rapport d'expertise de 2 pages y est même affiché.
 ![[P1_doc.pdf]]
 L'expert en question serait "Dr. Pierre Martin", ingénieur en armement diplômé de l'école de l'armement du cap d'Adge et consultant DPLG.
-![[P1_expert_caduq.png|500]]
+![[P1_expert_caduq.webp|500]]
 Le problème avec cette présentation c'est que ==consultant DPLG== c'est pour les architectes donc rien a voir avec l'armement. L'expert n'en est donc pas un d'office, et le rapport d'expertise est caduc.
 
 ---
@@ -234,9 +234,9 @@ Le problème avec cette présentation c'est que ==consultant DPLG== c'est pour l
 ### RETEX
 On doit donc analyser un article du média de désinformation global-news-maq datant de 17h00.
 Pour m'assurer que c'est le bon article je vais regarder tous les articles de la journée jusqu'à trouver celui qui possède un timestamp de publication indiquant 17h00. Je suis obligé de procéder de la sorte parce que les articles ne donne pas ouvertement l'heure de publication.
-![[P1_disarm.png|500]]
+![[P1_disarm.webp|500]]
 Celui qui nous intéresse est donc [celui-ci](https://global-news-maq.info/mobilisation-generale-contre-france/).
-![[P1_disarm_art.png|500]]
+![[P1_disarm_art.webp|500]]
 On peut y lire des mots durs, un vocabulaire qui attise la haine et la violence. Mais aussi et surtout un appel a la manifestation.
 Ce qui colle parfaitement avec technique ==T0126== de le framework Disarm, qui aide a analyser des attaques informationnelles. Et donc la tactique TA10 (mais malgré l'énoncé, le flag est composé du code de la Technique)
 ![[P1_disarm_T0126.png|500]]
@@ -265,11 +265,11 @@ D'ailleurs on pourrait décrire le but de cette campagne via la technique T0138.
 ### RETEX
 On va donc analyser les images qui nous paraissent suspectes, pour voir si on peut en extraire des informations intéressantes.
 La première image qui m'est venue a l'esprit est celle-ci :
-![[P1_meta.png|500]]
+![[P1_meta.webp|500]]
 Elle est tirée d'un [article](https://global-news-maq.info/video-choc-pilote-rafale-recuperation-mer/) sur global-news-maq qui parlais du sauvetage de Lynx.
 Cette image parait suspicieuse parce qu'elle ne colle pas avec la direction artistique des autres images d'articles. Et puis, ce canard jaune a l'air beaucoup trop hors contexte à mon goût.
 
-![[P1_meta_data.png|500]]
+![[P1_meta_data.webp|500]]
 En analysant les méta-données, on trouve des détails intéressant :
 - `Software : ComfyUI 0.2.2` → ComfyUI est un front-end / workflow manager pour modèles de diffusion (Stable Diffusion, SDXL, etc.).
 - `User Comment : Steps: 35, Sampler: DPM++ 2M Karras, CFG scale: 7.5, Seed: 1847392056, Size: 1024x1024, Model: juggernautXL_v9, Clip skip: 2`

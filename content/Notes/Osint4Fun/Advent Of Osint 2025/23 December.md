@@ -23,5 +23,5 @@ On vérifie avec `ghunt gaia 102786079115098093662` et ça match.
 On peut donc chercher les avis/photo Google Maps laissé par ce compte et voir si on peut en tirer quelque chose : `https://www.google.com/maps/contrib/102786079115098093662/` 
 
 On trouve cette photo : 
-![[23 Decembre.3.png|500]]
+![[23 Decembre.3.webp|500]]
 On a donc l'heure **==15:54:19==** et le nombre de pas : **==1247==**

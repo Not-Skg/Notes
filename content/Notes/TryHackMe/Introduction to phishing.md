@@ -122,7 +122,7 @@ True Positive alert must be escalated if additional actions or remediation are r
     
 
 Voici l'annuaire de l'entreprise avec l'identifiant des postes pour chaque utilisateur.
-![[THM_intro-phishing_info_compagnie.png]]
+![[THM_intro-phishing_info_compagnie.webp]]
 On peut aussi préciser le sous réseau utilisé : Office Network → 10.20.2.0/24
 
 ---

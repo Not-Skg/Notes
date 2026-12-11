@@ -77,7 +77,7 @@ Le fichier contient deux lignes de chiffres : c'est un TLE (Two-Line Element), l
 Sur la première ligne, on lit le numéro de catalogue du satellite, 98194, et sa désignation internationale, 26229B : le deuxième objet (B) du 229e lancement de 2026.
 
 En cherchant cette désignation dans le [catalogue de CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-229), on trouve que l'objet B est CPSAT, un satellite sud-coréen.
-![[MQB_SD1_1.png|650]]
+![[MQB_SD1_1.webp|650]]
 La base communautaire [SatNOGS DB](https://db.satnogs.org/satellite/AMZY-1477-5767-9442-4222) répertorie les émetteurs des satellites amateurs. Sur la fiche de CPSAT, l'émetteur principal s'appelle "Mode U - BPSK9k6 - AX.25 G3RUH" : il émet en BPSK, à 9600 bauds.
 ![[MQB_SD1_2.png|550]]
 Le flag est donc **==BPSK_9600==**.
@@ -113,7 +113,7 @@ Le flag est donc **==-104.5_dBm==**.
 La vidéo montre, un immense paquebot. Son nom n'est lisible nulle part, mais la cheminée porte, éclairé en bleu, le logo à la couronne et à l'ancre de la compagnie Royal Caribbean, et l'arrière du navire est couvert de toboggans. On met la vidéo en pause sur une image nette, on fait une capture du navire et on la passe dans Google Lens.
 
 L'onglet "Correspondances visuelles" propose plusieurs paquebots géants de Royal Caribbean. Un résultat de Cruise Hive ressemble beaucoup à notre vidéo : le navire est photographié de nuit, à côté d'un bâtiment éclairé en rose. L'article porte sur Icon of the Seas, à Miami.
-![[MQB_VI_1.png|500]]
+![[MQB_VI_1.webp|500]]
 Il reste à trouver son MMSI, l'identifiant que le navire transmet par AIS, le système d'identification automatique des navires. Une recherche Google `"Icon of the Seas" MMSI` suffit : le résultat de MarineTraffic l'affiche directement, avec son numéro IMO, 9829930, et son pavillon, les Bahamas.
 ![[MQB_VI_2.png|500]]
 Le flag est donc **==311001178==**.
@@ -176,7 +176,7 @@ Le flag est donc **==RUS2239==**.
 
 ### RETEX
 La fiche GUR du navire résume tout son historique de sanctions dans la partie "Justification". Le Royaume-Uni est le premier à le sanctionner, le 17 octobre 2024. L'Union européenne et la Suisse suivent en décembre 2024, en citant la résolution A.1192(33) de l'Assemblée générale de l'Organisation maritime internationale, qui décrit les pratiques de navigation irrégulières et à haut risque.
-![[MQB_TVI_5.png|650]]
+![[MQB_TVI_5.webp|650]]
 Le flag est donc **==United_Kingdom_A.1192(33)==**.
 
 
@@ -216,7 +216,7 @@ Le flag est donc **==Lundavrex_Portalis_Ltd==**.
 
 ### RETEX
 Le registre du GUR est repris par [OpenSanctions](https://www.opensanctions.org/entities/NK-cfWFCgJ7etMfnZSJx4xSsb/), qui agrège les listes de sanctions et attribue à chacune un code de programme. Dans les données brutes de la fiche du navire (lien "raw data explorer"), la ligne `programId` de la source `ua_war_sanctions`, c'est-à-dire le registre du GUR, vaut UA-WS-MARE.
-![[MQB_TVI_7.png|650]]
+![[MQB_TVI_7.webp|650]]
 Le flag est donc **==UA-WS-MARE==**.
 
 

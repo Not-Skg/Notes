@@ -38,7 +38,7 @@ Nous avons participé à quatre avec Heiden, avec qui j'ai déjà fait quelques 
 
 Le point fort du CTF reste une mécanique que je n'avais jamais rencontrée auparavant : à un certain stade de l'histoire, l'accès à un VPN nous a permis de nous infiltrer dans le réseau privé interne du pays visé, normalement fermé de l'extérieur, afin de le cartographier et d'en extraire les preuves de l'ingérence étrangère. Cette connexion était surveillée via un score de détection : toute action jugée suspecte, comme un dump de données ou un accès à des fichiers restreints, pouvait entraîner un bannissement temporaire du VPN. Cette immersion technique, couplée à un scénario crédible, a largement contribué à la qualité de l'expérience.
 
-![[DT_STATS.png]]
+![[DT_STATS.webp]]
 
 Nous avons résolu l'intégralité des challenges de la trame principale, à l'exception du tout dernier : un problème de connexion au VPN de la plateforme nous a bloqués dans les toutes dernières minutes du CTF, si bien que nous ne l'avons flaggé que quelques minutes après la deadline officielle. Au final, nous avons terminé 49e sur 489 équipes, soit le top 11 %.
 
@@ -51,4 +51,4 @@ Voici, en un coup d'œil, l'ensemble des ramifications que notre enquête a perm
 En dehors de cet épisode d'intrusion évoqué plus haut, j'ai vraiment apprécié cette expérience et la performance de toute l'équipe. Le CTF est complet et technique, surtout sur la fin, ce qui explique sans doute que seulement 49 équipes sur 489 soient allées jusqu'au bout de la trame principale. Le côté histoire, avec ses découvertes et ses retournements de situation, renforcé par la pression du VPN et des bannissements, a beaucoup contribué à l'ambiance, tout comme la communauté : sur le support comme sur le Discord, admins et participants étaient à fond dans une super ambiance. J'y ai beaucoup appris, et je ne peux que le recommander aux amoureux de l'OSINT en quête de nouveautés. Merci aux admins, qui ont très bien géré le support malgré la charge, toujours dans la bonne humeur et avec beaucoup de pédagogie.
 
 Le certificat officiel : 
-![[certificat_2026-09-21.png]]
+![[certificat_2026-09-21.webp]]

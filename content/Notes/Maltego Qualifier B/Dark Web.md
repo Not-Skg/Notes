@@ -38,9 +38,9 @@ description: RETEX des challenges de la catégorie "Dark Web" du Maltego Communi
 
 ### RETEX
 La note ne cite aucun nom de groupe : elle ne donne qu'une adresse .onion, tronquée par un "[snip]". On cherche donc une de ses phrases entre guillemets sur Google, "Your network is encrypted, and currently not operational". Plusieurs résultats parlent de BlackMatter. D'autres citent LockBit 3.0, qui a repris une partie du code de BlackMatter, ou d'autres familles qui réutilisent le même texte.
-![[MQB_BRN1_1.png|500]]
+![[MQB_BRN1_1.webp|500]]
 Pour trancher, on compare avec les notes de rançon que collecte [RansomLook](https://www.ransomlook.io/notes/blackmatter), un site de suivi des groupes de rançongiciels. La note de BlackMatter est identique mot pour mot à celle de l'énoncé, jusqu'à l'adresse .onion et son "[snip]".
-![[MQB_BRN1_2.png|480]]
+![[MQB_BRN1_2.webp|480]]
 Le flag est donc **==BlackMatter==**.
 
 
@@ -62,7 +62,7 @@ Le flag est donc **==BlackMatter==**.
 RansomLook recense aussi les portefeuilles de cryptomonnaies des groupes. Sur la [page Crypto de BlackMatter](https://www.ransomlook.io/crypto/blackmatter), on trouve un seul portefeuille Bitcoin, issu de la base ransomwhe.re.
 ![[MQB_BRN2_1.png|550]]
 On ouvre cette adresse sur un explorateur de blocs comme [blockchain.com](https://www.blockchain.com/explorer/addresses/btc/bc1q2855268hg3lm34qwk5jvnnjm762ef8rkdvyjez). Le portefeuille a reçu une seule grosse somme, 96,386 BTC, dans la transaction 12be…4ef3 du 30 juillet 2021.
-![[MQB_BRN2_2.png|650]]
+![[MQB_BRN2_2.webp|650]]
 Cette transaction a trois entrées, dans la colonne "De" : la troisième fait 86,63876577 BTC, la somme de l'énoncé, et l'argent part bien vers le portefeuille de BlackMatter.
 ![[MQB_BRN2_3.png|650]]
 En cliquant sur l'icône à côté de l'adresse de cette entrée, blockchain.com affiche son Pkscript : OP_0, suivi de l'empreinte de la clé publique.

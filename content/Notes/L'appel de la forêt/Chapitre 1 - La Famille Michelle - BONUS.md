@@ -40,7 +40,7 @@ On a donc accès à un premier nom d'utilisateur lié à Sarah : `michelle.sarah
 On peut donc utiliser un outil comme Sherlock pour essayer de pivoter à partir de ce nom d’utilisateur.
 ![[LAF_C1_LFM_CP_UN.png]]
 Parmi les résultats de Sherlock, on peut trouver un [compte Instagram](https://instagram.com/michelle.sarah2003).
-![[LAF_C1_LFM_CP_CI.png]]
+![[LAF_C1_LFM_CP_CI.webp]]
 On peut y retrouver Sarah en photo de profil, avec “Sarah Michelle” et la même citation de Simone de Beauvoir en description que sur son compte Facebook : « Se vouloir libre, c’est aussi vouloir les autres libres ».
 On est donc bien sûr d’être sur un compte de Sarah Michelle, la petite-fille de notre voisine.
 On peut aussi trouver en description la ligne : "AKA : @UnderTheVeil03 😊"
@@ -123,7 +123,7 @@ On obtient le résultat suivant :
 On y retrouve cette fois une photo de profil similaire à celle de son compte Facebook. Ce choix de serveur Mastodon concorde avec ses abonnements Twitter pro-LGBT et ses t-shirts aux couleurs du drapeau LGBT.
 ![[LAF_C1_LFM_GG_XS.png]]
 On est donc certain que c'est bien le compte de Sarah Michelle.
-![[LAF_C1_LFM_GG_M.png]]
+![[LAF_C1_LFM_GG_M.webp]]
 
 En regardant rapidement le contenu de chacun de ses comptes, on peut trouver [un post](https://gaygeek.social/@UnderTheVeil03/116629547663802510) sur son compte Mastodon qui explique qu’elle part le 3 juillet (date à laquelle Malo a été kidnappé) pour le week-end à **==Limoges==**, afin de faire du bénévolat dans un refuge.
 ![[LAF_C1_LFM_GG_MP.png]]
@@ -159,7 +159,7 @@ Maintenant que l’on connaît la présence de Sarah sur les réseaux sociaux, o
 On va donc devoir se rabattre sur le lien entre les posts Instagram et le post sur X.
 Le post sur X a été réalisé le 4 juillet, et elle dit précisément : « Ça fait aujourd’hui 2 mois ».
 On est donc au jours près, et [cette publication sur Instagram](https://www.instagram.com/p/DWtIGSzDN1_/) a été postée exactement deux mois avant ce post X.
-![[LAF_C1_LFM_GRT_I.png]]
+![[LAF_C1_LFM_GRT_I.webp]]
 Le contexte du post semble être une visite de la Cité de l’espace, promouvant le fait de devenir **==Astronaute==**.
 On peut donc en déduire que sa soeur y a découvert le métier de ses rêves.
 
@@ -186,7 +186,7 @@ Les voici dans l'ordre de publication :
 6. Explique qu'elle part le weekend du 03/07/2026 pour une virée avec sa meilleure amie dans l'hôtel où elle a fêté ses 40 ans.
 
 On connait sa date de naissance via le `1.`, on sais donc qu'elle a eu 40 ans le 03/01/2022, soit au moment du [post](https://www.facebook.com/photo?fbid=122094262130914430&set=a.122094253400914430) `2.`.
-![[LAF_C1_LFM_CP_PF.png]]
+![[LAF_C1_LFM_CP_PF.webp]]
 Pour trouver le nom de la résidence dans laquelle elle loge en ce moment, on peut s'aider de ces points sur la photo : 
 1. La façade en contrebas avec des motifs atypiques
 2. L'intersection vers une autre ruelle
@@ -199,16 +199,16 @@ Personnellement je préfère la deuxième option.
 En lançant une recherche d’image inversée via Google Lens en se focalisant sur la façade aux motifs, on peut trouver en résultat deux endroits cohérents :
 1. Palazzo di Bianca Capello
 2. Palazzo Guicciardini
-![[LAF_C1_LFM_CP_GGL.png]]
+![[LAF_C1_LFM_CP_GGL.webp]]
 Mais en vérifiant via Google Street View, on s'aperçoit que le premier s'y rapproche mais n'est pas exactement pareil que sur la photo.
-![[LAF_C1_LFM_CP_GSV.png]]
+![[LAF_C1_LFM_CP_GSV.webp]]
 Tandis que pour le deuxième, on colle parfaitement à la photo.
-![[LAF_C1_LFM_CP_GSV2.png]]
+![[LAF_C1_LFM_CP_GSV2.webp]]
 On peut donc passer sur Google Earth pour confirmer tout ça en essayant d'avoir la même vue que sur la photo. 
-![[LAF_C1_LFM_CP_GE.png]]
+![[LAF_C1_LFM_CP_GE.webp]]
 Google Earth ne nous permet malheureusement pas d’avoir une vue panoramique aussi basse, mais il est quand même possible d’avoir une vue un peu plus haute, tout en gardant les quatre points de la photo initiale en vue.
 La tour/horloge que nous voyons de loin sur la photo initiale est donc la tour de l’horloge du Palazzo Vecchio.
-![[LAF_C1_LFM_CP_CGSV.png]]
+![[LAF_C1_LFM_CP_CGSV.webp]]
 En comparant la photo initiale avec les vues disponible via Google Street View, on peut même trouver approximativement la fenêtre d'où a été prise la photo.
 ![[LAF_C1_LFM_GMC.png]]
 Puis via Google Maps, on peut trouver le nom de l'hôtel lié à ce bâtiment : **==Residenza Benizzi==**
@@ -229,9 +229,9 @@ Ce qui confirme donc que Lucia Michelle est en Italie à l'heure actuelle et ne 
 ### RETEX
 Aucune information de ce type n'est disponible sur le compte Facebook de Lucia, il va donc falloir chercher autre part.
 Commençons par [le compte Facebook de son mari](https://www.facebook.com/profile.php?id=61579482161478).
-![[LAF_C1_LFM_CC_PF.png]]
+![[LAF_C1_LFM_CC_PF.webp]]
 Ce dernier avait partagé le 24 mai 2008 [un post avec une photo de mariage](https://www.facebook.com/permalink.php?story_fbid=pfbid0D6c8CGveMPVyvpBk11RVPJtrs9q34VtZ9Hej557K6QsdKnDf96iRYyqoykDDPPVWl&id=61579482161478) avec sa femme Lucia. Sur ce post, il n'y a qu'une description apparente : "Min kärlek" qui signifie "Mon amour".
-![[LAF_C1_LFM_CC_II.png]]
+![[LAF_C1_LFM_CC_II.webp]]
 À première vue, rien de bien concluant, mais en inspectant l’image, on peut voir un attribut alt : « Le jour où Mlle Karlson est devenue Mme Michelle ».
 L’alt de l’image a probablement été renseigné manuellement par Jean suite au [post Facebook de sa fille](https://www.facebook.com/michelle.sarah2003/posts/pfbid031EUJCpYPq9MKKsJZ9gjJxprwEdmQ3a5GY1DMMYEN3Ht2gnNtUzGTRRFjJERneRH1l) sur le sujet.
 On a donc trouvé son nom de jeune fille : **==Karlson==**
@@ -251,7 +251,7 @@ On a donc trouvé son nom de jeune fille : **==Karlson==**
 ### RETEX
 Le [compte Facebook de Jean](https://www.facebook.com/profile.php?id=61579482161478) ne comporte pas grand chose, il ne va pas être facile d'avancer dans nos recherches uniquement avec ce dernier.
 La seule information réellement intéressante qui en ressort, c'est qu'il aime la course à pied.
-![[LAF_C1_LFM_BZ_CF.png]]
+![[LAF_C1_LFM_BZ_CF.webp]]
 Heureusement, nous avons accès aux réseaux de sa famille.
 En relisant attentivement chaque interaction de tous les comptes précédemment trouvés, on peut trouver ce post Mastodon de sa fille le concernant :
 ![[LAF_C1_LFM_BZ_PM.png]]
@@ -261,13 +261,13 @@ Il a donc potentiellement un compte sur une plateforme à ce propos.
 La plateforme de course à pied la plus connue est Strava, donc commençons par là.
 
 En recherchant Jean Michelle Jr sur Strava on peut trouver un compte avec une photo de profil qui semble être le Jean Michelle Jr que l'on connait.
-![[LAF_C1_LFM_BZ_CS.png]]
+![[LAF_C1_LFM_BZ_CS.webp]]
 Sur ce compte, il y a une localisation approximative : Saint-Martin-Terressus, Haute-Vienne, et un post qui explique qu'il fera une course non officielle avec un ami dans la Haute-Vienne lors du weekend du 03/07. Une photo accompagne le post, essayons de localiser le point de vue pour savoir où il est exactement ce weekend. Il est aussi précisé dans le post que la photo date un peu.
 
 Il y a plusieurs façons de faire. Je vais décrire ici la méthode que nous avons utilisée pour flag ce challenge, celle que j’ai tentée infructueusement, et celle prévue initialement par les challmakers.
 
 **Méthode 1 :** Par Heiden (le crack)
-![[LAF_C1_LFM_BZ_M1_1.png]]
+![[LAF_C1_LFM_BZ_M1_1.webp]]
 Sur la photo on peut distinguer :
 1. Un lampadaire
 2. Une route qui vire à droite en arc de cercle
@@ -277,11 +277,11 @@ Ensuite, on peut se rappeler que le post précisait Haute-Vienne comme lieu de c
 Il faut savoir qu'en France, l’éclairage public est une compétence des communes, qui lancent des marchés publics pour acheter des luminaires auprès de fabricants en spécifiant leurs besoins. Il n’est donc pas rare de voir une petite commune avec exactement les mêmes lampadaires dans toute la commune, surtout après un programme de rénovation homogène,  lampadaires qui seront potentiellement différents de ceux d’autres communes.
 
 Donc concrètement, si l’on a une photo d’un lampadaire d’une commune et le nom de la région liée, pour trouver le nom de la commune en question, on peut vérifier rapidement un lampadaire de chaque commune de la région via Google Street View pour voir s’il est identique à celui de la photo.
-![[LAF_C1_LFM_BZ_M1_2.png]]
+![[LAF_C1_LFM_BZ_M1_2.webp]]
 Ensuite, pour trouver l'emplacement de la photo, il suffit de trouver une intersection en "Y" comme sur la photo.
-![[LAF_C1_LFM_BZ_M1_3.png]]
+![[LAF_C1_LFM_BZ_M1_3.webp]]
 Enfin, il suffit de jouer avec les dates des prises de vue pour trouver celle qui fait correspondre le décor à la photo.
-![[LAF_C1_LFM_BZ_M1_4.png]]
+![[LAF_C1_LFM_BZ_M1_4.webp]]
 C'est une méthode qui marche très bien pour les petites communes mais devient vite inutilisable pour les plus grosses communes, puisqu'elles sont plus souvent sujet à des rénovations et ont donc potentiellement plusieurs lampadaires différents dans la même commune.
 
 **Méthode 2 :** par moi - non abouti 
@@ -302,7 +302,7 @@ Le problème, c’est que j’en ai sorti beaucoup trop de données, et ça a é
 
 **Méthode 3 :** par les Challmakers
 Cette méthode était celle prévu par les créateurs de ce challenge, d'après [leur RETEX](https://github.com/Tacosint/Write-up_L-appel-de-la-foret_2026), il fallait bien utiliser Overpass-Turbo et le panneau stop de la photo, mais il fallait surtout repérer la petite fontaine à eau sur le côté à droite.
-![[LAF_C1_LFM_BZ_M2_FE.png]]
+![[LAF_C1_LFM_BZ_M2_FE.webp]]
 En se faisant, on pouvait tout simplement faire une requête pour trouver tous les panneaux stop à moins de 15 m d’une fontaine à eau dans la Haute-Vienne.
 ```json
 [out:json][timeout:60];
@@ -322,7 +322,7 @@ out body;
 out skel qt;
 ```
 
-![[LAF_C1_LFM_M3_OT.png]]
+![[LAF_C1_LFM_M3_OT.webp]]
 
 Overpass-Turbo nous renvoie ensuite sept résultats qu’il suffit de vérifier un par un pour trouver le lieu de la prise de photo : **==45.835361, 1.490293==**
 

@@ -23,7 +23,7 @@ order: 17
 ### Énoncé
 >_📳 Bling 📳_
 >Il semblerait que votre nouvelle amie policière ait vraiment besoin de vous sur cette affaire. Vous recevez un nouveau message avec une nouvelle piste :
->![[LAF_C3_P_CM_1.png]]
+>![[LAF_C3_P_CM_1.webp]]
 >Ainsi, l'identité de Péhuson est Guillaume Calidur. Bon, vous voilà avec un nouveau fil à tirer !
 >
 >> Où a-t-il travaillé pour son dernier poste ?
@@ -35,7 +35,7 @@ order: 17
 En recherchant "Guillaume Calidur" sur Google, on trouve très rapidement un [compte LinkedIn](https://www.linkedin.com/in/guillaume-calidur-29b3313b8/).
 ![[LAF_C3_P_CM_3.png]]
 Ce compte possède une photo de profil avec la même veste que sur la caméra de surveillance.
-![[LAF_C3_P_CM_4.png]]
+![[LAF_C3_P_CM_4.webp]]
 Et dans le CV présent sur ce compte, on apprend que Guillaume Calidur est un enquêteur OSINT spécialisé dans la protection animale, et son compte précisait qu'il était basé à Orléans. C'est donc bien Péhuson.
 
 Et on peut voir que son dernier post était un post d'enquêteur à **==La SPA_Refuge de Chilleurs-Aux-Bois==**.
@@ -56,14 +56,14 @@ D'après son CV, de 2021 à 2025, Guillaume Calidur travaillait en tant que bén
 ![[LAF_C3_P_PT_1.png]]
 Et d'après son unique post sur LinkedIn, ça lui avait vraiment tenu à cœur, et il précise que même si l'association n'existe plus, le site existe encore. Essayons de le trouver.
 Après de longues tentatives manuelles infructueuses, on a fini par demander à une IA, qui nous a donné le site en question : https://lessoulevementsdegaia.xyz
-![[LAF_C3_P_PT_2.png]]
+![[LAF_C3_P_PT_2.webp]]
 
 Mais grâce au WU des TACOSINT, je viens d'apprendre que la façon propre de le faire est d'utiliser l'outil [dotdb](https://dotdb.com/search?keyword=soulevement&position=any), un outil de recherche de nom de domaine par mots-clés.
 ![[LAF_C3_P_PT_3.png]]
 Ainsi, en cherchant le mot-clé « soulèvement », on pouvait trouver facilement le site.
 
 Avant même de regarder qui compose cette association, l'onglet « Projet Savior » nous intrigue : il est autant mis en avant que l'accueil, les membres ou même l'onglet Actions, ça doit donc être très important.
-![[LAF_C3_P_PT_4.png]]
+![[LAF_C3_P_PT_4.webp]]
 Sur cet onglet, on apprend que c'est un projet qui a pour objectif de concevoir un outil capable d’identifier et d’anticiper les zones sensibles de passage des animaux, afin de prévenir plus efficacement les activités de braconnage.
 
 En décembre 2024, ils annoncent lancer le mois suivant l'opération de terrain **==Ahosu==**, et pour cette opération, le but est de suivre des Culpeos (ce qui nous rappelle étrangement le Culpéo enlevé quelques challenges plus tôt par la meute rouge).
@@ -98,14 +98,14 @@ On y apprend donc que l'opération a échoué à cause d'un élément extérieur
 
 ### RETEX
 Bon, il est temps d'analyser les membres de l'association.
-![[LAF_C3_P_LT_1.png]]
+![[LAF_C3_P_LT_1.webp]]
 On peut trouver sur l'onglet « Membres » le prénom de tous ceux qui la composent, avec une photo et une petite description.
-![[LAF_C3_P_LT_2.png]]
+![[LAF_C3_P_LT_2.webp]]
 D'ailleurs, une personne nous intrigue, « Maxime » : déjà, c'est le seul à avoir son prénom et son nom indiqués dans le nom de fichier de sa photo, et en plus son prénom et sa fonction (Logisticien) nous font penser à la meute rouge.
 D'ailleurs, on y découvre que les photos de cette page sont hébergées sur un sous-domaine : https://pehuson.lessoulevementsdegaia.xyz
 
 En mettant côte à côte les photos de profil des deux hommes, on s'aperçoit que c'est en fait la même personne.
-![[LAF_C3_P_LT_3.png]]
+![[LAF_C3_P_LT_3.webp]]
 Maxime Dubois est donc un alias de Maximus, aka **==Jean Charpentier==** : c'était donc la taupe infiltrée dans l'association, et c'est grâce à lui que la meute rouge a su où et quand chercher le culpeo.
 D'ailleurs, sur le sous-domaine, on peut trouver un fichier nommé Takiri.png qui présente le profil Animaltracker de l'animal enlevé par la meute rouge.
 ![[LAF_C3_P_LT_4.png]]
@@ -118,7 +118,7 @@ Et un article d'un journal d'investigation sur l'opération Ahosu qui nous en ap
 ![[scandale-au-cœur-de-l’equateur-l’opération-ahosu-et-les-ombres-des-soulèvements-de-gaïa.pdf]]
 Des braconniers ont bien enlevé la famille de Takiri (les culpéos), mais étant donné que seule l'association connaissait leur emplacement, les soupçons se sont portés sur elle, et tous ses partenaires (SPA, Les Animaux Avant Tout, et même les aides du ministère de l'Intérieur) ont coupé les ponts (les mails qui en parlent sont disponibles sur le sous-domaine).
 Et les donateurs ont gelé leurs financements, ce qui explique pourquoi l'association n'existe plus.
-![[LAF_C3_P_LT_6.png]]
+![[LAF_C3_P_LT_6.webp]]
 Aussi, on peut y trouver un poster de l'organisation de la meute rouge, ce qui prouve que Guillaume enquêtait sur eux depuis un certain temps.
 
 ---
@@ -127,12 +127,12 @@ Aussi, on peut y trouver un poster de l'organisation de la meute rouge, ce qui p
 > [!challmaker] Eldwiin
 ### Énoncé
 >Vous informez votre contact de la police des doutes qui se sont inscrits dans votre esprit au fur et à mesure de votre enquête. Vous soupçonnez fortement Péhuson d'avoir un lien avec cette affaire sordide et en informez la Policière en charge de l'affaire :
->![[LAF_C3_P_HT_1.png]]
+>![[LAF_C3_P_HT_1.webp]]
 >La policière vous appelle et vous lui expliquez ce que vous avez trouvé, et vos doutes. Elle vous indique qu'à l'aide de l'identification précédente, il y a une adresse de facturation, et qu'elle va se rendre sur place tout de suite.
 >Vous patientez ce qui vous semble être une éternité, impossible de vous reposer. Vous vous demandez sans cesse comment vous avez bien pu être dans ce pétrin, tout en estimant que ce genre d'expérience est vraiment incroyable et que vous vous sentez vraiment utile.
 >
 >_📳 Bling 📳_
->![[LAF_C3_P_HT_2.png]]
+>![[LAF_C3_P_HT_2.webp]]
 >Quelques instants plus tard, vous recevez les photos et la chanson évoquées par la policière dans son message.
 >![[hors_taniere_image_1.jpg]]
 >![[hors_de_la_taniere_image_2.jpg]]
@@ -147,7 +147,7 @@ La musique est vraiment sympa, mais elle ne nous aide en rien dans notre enquêt
 
 On peut voir sur ses tableaux en liège que Guillaume a réussi à retracer l'identité de toute la meute rouge (probablement grâce aux informations qu'on lui a partagées). Mais à la base, il avait quand même des doutes sur Isabelle et Maxime : comme quoi il avait une bonne intuition.
 D'ailleurs, on peut noter que sur sa liste de courses, il ne prend que des aliments vegan, ce qui est un souci de détail dans la cohérence de l'histoire que j'apprécie énormément.
-![[LAF_C3_P_HT_3.png]]
+![[LAF_C3_P_HT_3.webp]]
 Mais ce qui nous intéresse le plus, c'est qu'avant de partir de chez lui, il a recherché la planque idéale et n'a pas pris le temps d'effacer les post-it de ses recherches.
 
 Ce qui nous permet donc de comprendre ce qui suit : 
@@ -165,9 +165,9 @@ Globalement, on a tout ce qu'il nous faut pour le retrouver, sauf l'adresse de s
 Après de longues recherches infructueuses, on en a conclu que sa mère n'avait pas de compte sur les réseaux sociaux ; il faut donc chercher autrement.
 
 On s'est dit qu'elle était peut-être présente sur des sites d'arbres généalogiques.
-![[LAF_C3_P_HT_4.png]]
+![[LAF_C3_P_HT_4.webp]]
 En recherchant Guillaume Calidur sur [Geneanet](https://gw.geneanet.org/jucalidur?lang=fr&n=calidur&p=guillaume), on peut trouver une fiche à son nom, et la date de naissance coïncide avec celle de l'ordonnance : c'est donc bien Péhuson.
-![[LAF_C3_P_HT_5.png]]
+![[LAF_C3_P_HT_5.webp]]
 Et sa mère y a aussi une fiche, encore plus exhaustive puisqu'elle précise sa résidence : « Marigny-les-Usages, 45197, Loiret, Centre-Val de Loire, France ».
 ![[LAF_C3_P_HT_6.png]]
 On remerciera donc la sœur de Guillaume, qui a renseigné toute sa famille sur ce site et a même précisé l'adresse de leur mère...
@@ -178,15 +178,15 @@ Première méthode : je n'utilise Overpass Turbo que pour extraire les points d'
 
 On peut commencer par tracer un cercle de 8 km autour de l'adresse de la mère de Péhuson.
 Puis importer les aéroports à moins de 20 km (compris dans ce cercle).
-![[LAF_C3_P_HT_7.png]]
+![[LAF_C3_P_HT_7.webp]]
 
 Puis on peut ajouter les postes de police et les crèches, en mettant à chaque fois des cercles de tailles adéquates.
 
-![[LAF_C3_P_HT_8.png]]
+![[LAF_C3_P_HT_8.webp]]
 Et pour finir, on cherche les endroits qui coïncident.
-![[LAF_C3_P_HT_9.png]]
+![[LAF_C3_P_HT_9.webp]]
 Avec cette méthode, j'ai trouvé les coordonnées : **==47.93678274973762, 1.911696195602417==**
-![[LAF_C3_P_HT_10.png]]
+![[LAF_C3_P_HT_10.webp]]
 Les coordonnées renvoient vers un bâtiment un peu caché, qui permettrait d'y laisser une voiture au cas où, comme le voulait Péhuson.
 On en a discuté avec le support : ce n'était pas le lieu prévu, mais ça fonctionne quand même.
 
@@ -196,7 +196,7 @@ L'autre problème, ce sont les différences entre nos requêtes (qui utilisaient
 On a donc pu récupérer des points d'intérêt qu'ils n'avaient pas, et inversement.
 
 Donc, si l'on reste uniquement sur Overpass Turbo avec les mêmes tags qu'eux, on trouve le lieu suivant : **==47.9300060309747, 1.922275588959997==**
-![[LAF_C3_P_HT_11.png]]
+![[LAF_C3_P_HT_11.webp]]
 
 Via la requête : 
 ```json
@@ -245,9 +245,9 @@ out;
 >Vous profitez de ce train de pensées pour préparer un dossier avec tous les éléments que vous avez recueillis, que ce soit à l'encontre de Péhuson, mais aussi de la Meute Rouge afin de le fournir aux autorités.
 >
 >En parlant d'autorités : _📳 Bling 📳_
->![[LAF_C3_P_F_1.png]]
+>![[LAF_C3_P_F_1.webp]]
 >Cette dernière vous transmet même une image exclusive concluant votre enquête : 
->![[LAF_C3_P_F_2.png]]
+>![[LAF_C3_P_F_2.webp]]
 >Vous fermez votre ordinateur, les doigts encore tremblants. Le silence qui suit est étrange, presque trop calme après des jours de tension.  
 >Vous vous levez, étirez vos membres endoloris par des heures passées devant l'écran, et regardez par la fenêtre. Dehors, la ville s'agite, indifférente à ce que vous venez d'accomplir.  
 >Vous repensez à tous ces indices, ces nuits blanches, ces doutes. Vous avez tenu bon. Vous avez suivi la piste jusqu'au bout, sans vous laisser décourager. Et maintenant, c'est terminé. L'enquête est bouclée, le coupable est sous les verrous, et vous, vous pouvez enfin souffler.  

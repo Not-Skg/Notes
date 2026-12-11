@@ -16,17 +16,17 @@ tags:
 ### RETEX
 Pour cette première partie de challenge, il faut donc trouver la localisation de cette photo.
 Par habitude, je commence par regarder les méta-données de la photo.
-![[THM_DF_exif.png|500]]
+![[THM_DF_exif.webp|500]]
 Et cette dernière contient des coordonnées GPS : `26°12' 14.76", 28°2' 50.28"`. 
 Le problème, c'est qu'elle ne précise pas les points cardinaux. 
 Analysons un peu la photo pour essayer de les déduire.
-![[THM_DF_p1_a.png|500]]
+![[THM_DF_p1_a.webp|500]]
 Près de l'entrée, on peut voir un logo "ADT armed response"
 Et une rapide recherche Google nous apprend que c'est une entreprise sud-africaine spécialisée dans les services de sécurité.
-![[THM_DF_ADT.png|500]]
+![[THM_DF_ADT.webp|500]]
 On peut donc en déduire les points cardinaux et ainsi la localisation GPS exact : `26°12' 14.76"S, 28°2' 50.28"E`.
 Pour trouver le "E", j'ai juste testé "W" puis "E". Étant donné que "W" nous emmène en pleine mer, j'ai plus confiance sur la piste du E.
-![[THM_DF_city_map.png|500]]
+![[THM_DF_city_map.webp|500]]
 En recherchant les coordonnées sur Google Maps, on trouve la ville **==Johannesburg==**.
 On pourrait rechercher l'emplacement exact de la maison en partant des mots clés suivants : "Johannesburg The rectory" déduit de la photo et de nos précédentes recherches, mais ça serait une perte de temps, le flag ne demande que le nom de la ville.
 
@@ -53,7 +53,7 @@ On a donc la date de première publication : **==2016 02 10 à 22:46:02==**
 >>Submit the name of building translated into English as the flag.
 ### RETEX
 En faisant une recherche inversée via Google Lens, on apprend que la tour au centre de cette photo est : "Spire of Dublin"
-![[THM_DF_dublin.png|500]]
+![[THM_DF_dublin.webp|500]]
 Le seul bâtiment qui dénote aux alentours et qui fait ancien, c'est le **==General Post Office==**
 
 ---
@@ -83,7 +83,7 @@ All developers are reminded not to share interal documentation externally.
 
 Il dit qu'il va partager une vidéo, mais il ne précise ni comment ni où.
 On va donc analyser les méta-données de ce fichier pour espérer trouver un username créateur et pivoter sur ses réseaux.
-![[THM_DF_odt_exif.png|500]]
+![[THM_DF_odt_exif.webp|500]]
 On va donc pouvoir pivoter via `markwilliams7243`.
 ![[THM_DF_sherlock.png|500]]
 On trouve un compte YouTube via sherlock, ce qui colle avec son avis de publier une vidéo.

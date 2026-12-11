@@ -8,7 +8,7 @@ tags:
 ---
 ## Énoncé [1/2]
 >Cette photo, prise lors d'une cérémonie, montre l'un des signataires.
->![[24 Decembre.png|200]]
+>![[24 Decembre.webp|200]]
 >Quels sont les noms des trois personnes qui étaient présentes ?
 >>*Format de réponse :* Farsi Haddad Mansour
 
@@ -21,7 +21,7 @@ Sur le panneau derrière :
 On cherche donc une cérémonie de signature d'un papier sur l'agriculture en Égypte.
 
 Via la recherche suivante : `ICARDA EGYPT signatories` on trouve l'[article](https://icarda.org/media/news/icarda-and-egypt-unite-new-agreement-boost-research-sustainable-water-management)
-![[24 Decembre.2.png|500]]
+![[24 Decembre.2.webp|500]]
 On a le même panneau, mur, boite de mouchoir et petit drapeau sur le bureau. C'est donc bien le bon moment/endroit.
 Toujours via l'article, il y a ces trois personnes de présent :
 - [Hani **==Sewilam==**](https://en.wikipedia.org/wiki/Hani_Sewilam)

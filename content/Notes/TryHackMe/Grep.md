@@ -21,10 +21,10 @@ tags:
 
 Ce challenge consiste à faire de la recon sur une application web, on part du point de vue d'un membre d'une Red Team.
 La première chose que je fais, pour cerner le challenge, c'est vérifier si une page y est associée ou pas.
-![[THM_Grep_page.png|500]]
+![[THM_Grep_page.webp|500]]
 On tombe sur une page standard Apache2.
 Je décide donc de lancer un nmap pour voir ce qu'il en est coté port ouvert.
-![[THM_Grep_nmap_A.png|500]]
+![[THM_Grep_nmap_A.webp|500]]
 On peut voir que les 3 ports suivants sont ouverts : 
 - p22 : ssh
 - p80 : http → c'est pour la page vuau-dessuss
@@ -86,18 +86,18 @@ Le code source sur GitHub déclare que seuls les `jpg`, `jpeg`, `png` et `bmp` s
 On va donc essayer un reverse shell. Je vais utiliser le classique : https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
 
 Pour être sûr que le reverse shell ne se fasse pas bloquer, on va même le cacher en changeant ses données via hexedit (ffd8ffe0 pour jpg).
-![[Grepqq.png|500]]
+![[Grepqq.webp|500]]
 Puis je peux vérifier qu'il est bien considéré comme un jpg via file. Et enfin je l'upload.
 ![[THM_Grep_RS_upload.png|500]]
 Maintenant, on voudrait pouvoir l'activer. 
 Pour ça on peut utiliser gobuster qui va nous trouver la page `uploads`.
-![[THM_Grep_gobuster_uploads.png|500]]
+![[THM_Grep_gobuster_uploads.webp|500]]
 Dessus, on pourra cliquer sur notre fichier, mais avant ça, il faut lancer un netcat en écoute sur le port choisit dans le reverse shell.
-![[THM_Grep_shell.png|500]]
+![[THM_Grep_shell.webp|500]]
 On a donc accès à la machine.
 ![[THM_Grep_RS_ls.png]]
 En me baladant un peu dans les dossiers, je trouve une base sql utilisateurs.
-![[THM_Grep_users_sql.png|500]]
+![[THM_Grep_users_sql.webp|500]]
 On y trouve l'adresse mail de l'admin (==admin\@searchme2023cms.grep.thm==), mais aussi à son MdP chiffré.
 
 ---

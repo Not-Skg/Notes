@@ -46,7 +46,7 @@ Mais assurons-nous qu’il existe bien et que ce n’est pas juste une fausse  i
 Généralement, les développeurs ont un compte GitHub qui leur sert aussi de portfolio professionnel.
 ![[LAF_C2_A2_DV_ME_RG.png]]
 Un seul compte résulte de la recherche d’un utilisateur GitHub nommé Dave Renault. Et il fait du développement web.
-![[LAF_C2_A2_DV_ME_CG.png]]
+![[LAF_C2_A2_DV_ME_CG.webp]]
 La description de son profil contient aussi une recommandation du CEO d’Into-Tacs, qui dit qu’il a fait un super travail avec le site et qu’ils en sont fiers. 
 On vient donc de confirmer qu’il existe bien.
 
@@ -56,7 +56,7 @@ On vient donc de confirmer qu’il existe bien.
 > [!challmaker] Eldwiin, Zmondy
 ### Énoncé
 >Son nom est donc Dave Renault. Vous en informez votre partenaire d'enquête dont la réponse ne tarde pas : 
->![[LAF_C2_A2_DV_ND_P.png]]
+>![[LAF_C2_A2_DV_ND_P.webp]]
 >
 >>Comment s'appelle le développeur ? 
 >
@@ -96,7 +96,7 @@ Sur [sa page de contribution en.wikipedia](https://en.wikipedia.org/wiki/User:Re
 Sur [sa page de contribution commons.wikimedia.org](https://commons.wikimedia.org/wiki/Special:Contributions/RenDavePet), on apprend qu’il a posté l’image d’une « Chappe tower ».
 ![[LAF_C2_A2_DV_FI_CW.png]]
 La même que celle de la partie [[Chapitre 2 - Acte 2 - Droit]], celle de Baccon.
-![[LAF_C2_A2_DV_FI_CT.png]]
+![[LAF_C2_A2_DV_FI_CT.webp]]
 
 En récupérant [la photo originale](https://upload.wikimedia.org/wikipedia/commons/7/73/Chappe_tower.jpg) que le développeur a ajoutée, on peut analyser ses données EXIF.
 ![[LAF_C2_A2_DV_FI_EX.png]]

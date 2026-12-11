@@ -50,6 +50,6 @@ Un moment notable reste notre recours à un indice personnalisé (coût : 50 poi
 
 L’immersion narrative est également un point fort du CTF. L’histoire, à la fois réaliste et engageante, donnait envie de s’investir pleinement dans l’enquête et contribuait fortement à la qualité globale de l’expérience.
 
-![[LAF_STATS.png]]
+![[LAF_STATS.webp]]
 Au final, nous terminons 22e sur 202 équipes, avec 65 challenges résolus sur 67. Nous faisons partie des 30 équipes ayant complété la trame principale, ce qui nous permet d’obtenir le badge _Finisher_, ainsi que le badge _Survivor_, attribué aux 69 équipes ayant dépassé le chapitre clé.
 ![[badge-a284b2b9eaf3b6ff.png]]![[badge-6208beaf12143c0e.png]]

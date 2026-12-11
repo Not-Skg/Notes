@@ -35,7 +35,7 @@ En cherchant les éléments de l'énoncé, `mémorial armée d'Afrique 15 août 
 Le premier, sur aerosteles.net, précise qu'il a été inauguré le 15 août 1975 à Saint-Raphaël. Le second, [la fiche Liberation Route Europe](https://www.liberationroute.com/fr/pois/1453/memorial-de-l-armee-d-afrique), confirme qu'il s'agit du monument national en hommage à l'Armée d'Afrique, un corps créé dès les années 1830, comme dans l'énoncé.
 ![[PLFNV2_MMF_HCF_LR.png|500]]
 L'énoncé demande ce qui est inscrit **exactement** en gros sur le monument. Le plus simple est d'aller voir les photos du « Monument de l'Armée d'Afrique » sur Google Maps :
-![[PLFNV2_MMF_HCF_GM.png|500]]
+![[PLFNV2_MMF_HCF_GM.webp|500]]
 On lit en grosses lettres : « À L'ARMÉE D'AFRIQUE », puis « LA FRANCE RECONNAISSANTE ».
 
 Le piège, c'est le mot **exactement** : nos premières tentatives avec les accents (`À L'Armée D'Afrique...`) ont été refusées. En zoomant sur la photo, on voit qu'il n'y a aucun accent gravé dans la pierre. Le flag attendu était donc **==A L'Armee D'Afrique La France Reconnaissante==**.
@@ -54,13 +54,13 @@ Le piège, c'est le mot **exactement** : nos premières tentatives avec les acce
 
 ### RETEX
 On commence par une recherche par image inversée de la photo de l'énoncé avec Google Lens.
-![[PLFNV2_MMF_MP_GL.png|500]]
+![[PLFNV2_MMF_MP_GL.webp|500]]
 Le premier résultat est exactement notre image : l'inauguration du monument aux pigeons voyageurs de Lille, en avril 1936. Le monument ne rend donc pas hommage à des soldats, mais aux pigeons voyageurs qui ont transporté des messages pendant la Première Guerre mondiale.
 
 Pour savoir qui a demandé sa construction, on cherche `monument pigeons voyageurs Lille commande`.
 ![[PLFNV2_MMF_MP_G.png|500]]
 [L'article de Good Morning Lille](https://www.goodmorninglille.org/blog/monument-pigeons-guerre-lille) nous apprend que le monument a été réalisé suite à une commande de la Fédération nationale des sociétés colombophiles de France, et qu'il a été inauguré le 13 avril 1936.
-![[PLFNV2_MMF_MP_GML.png|500]]
+![[PLFNV2_MMF_MP_GML.webp|500]]
 
 Il faut maintenant trouver la date de création de cette fédération... et c'est là que le challenge s'est transformé en cauchemar.
 
@@ -75,15 +75,15 @@ Refusé aussi. Sur [Data-Asso](https://www.data-asso.fr/annuaire/association/W59
 Encore refusé. On a alors fouillé Gallica, la bibliothèque numérique de la BnF, pour remonter plus loin. Un ouvrage sur la colombophilie raconte que le congrès du Trocadéro de juillet-août 1889 a donné naissance au **projet** d'une « Fédération des sociétés colombophiles de France » :
 ![[PLFNV2_MMF_MP_GA.png|500]]
 On a aussi retrouvé, dans le Bulletin municipal officiel de Paris de juin 1931, la demande d'emplacement faite par la fédération pour élever un monument aux pigeons voyageurs, à l'origine prévu à Paris. C'est la preuve qu'on parle bien de la bonne organisation :
-![[PLFNV2_MMF_MP_BMO.png|250]]
+![[PLFNV2_MMF_MP_BMO.webp|250]]
 Mais toutes les dates autour de ce projet de 1889-1890 (réunions, congrès, publication des statuts) ont elles aussi été refusées.
 
 Bloqués, on a fini par écrire aux organisateurs, qui nous ont donné un indice :
-![[PLFNV2_MMF_MP_MAIL.png|400]]
+![[PLFNV2_MMF_MP_MAIL.webp|400]]
 Un site de l'administration publique qui recense les associations françaises, c'est le [Journal officiel des associations](https://www.journal-officiel.gouv.fr/pages/associations-recherche/) (JOAFE). On y cherche « Fédération Nationale des Sociétés Colombophiles de France », et en triant par date, on trouve l'annonce de création d'origine, parue le 3 mai 1906 :
 ![[PLFNV2_MMF_MP_JO.png|500]]
 Le justificatif de publication permet même de voir l'annonce dans le Journal officiel de l'époque :
-![[PLFNV2_MMF_MP_JO2.png|500]]
+![[PLFNV2_MMF_MP_JO2.webp|500]]
 La fédération a donc été déclarée le **==25/04/1906==**.
 
 Leçon retenue : pour la date de création d'une association française, le premier réflexe doit être le Journal officiel des associations, qui remonte jusqu'aux déclarations du début du XXe siècle. C'est une source bien plus fiable que le site de l'association elle-même ou que les bases qui en reprennent les informations : une association peut se tromper, simplifier ou embellir son histoire sur son propre site, alors que le Journal officiel publie la déclaration officielle, qui est censée avoir été vérifiée par l'administration. Ici, le site de la fédération donnait une date fausse.
@@ -105,26 +105,26 @@ Leçon retenue : pour la date de création d'une association française, le prem
 
 ### RETEX
 L'énoncé dit que l'image dissimule un indice dont « la base de l'opération serait 64 » : c'est une référence au **base64**. L'image doit donc cacher quelque chose, et le premier endroit où regarder, ce sont les métadonnées. On les affiche avec `exiftool` :
-![[PLFNV2_MMF_UEBL_EX.png|500]]
+![[PLFNV2_MMF_UEBL_EX.webp|500]]
 Le champ `XP Keywords` contient une chaîne en base64 : `NDYuNzc3NDUgLTU2LjE3ODEyNA==`. Une fois décodée, elle donne des coordonnées GPS : `46.77745 -56.178124`.
 
 Cacher une information dans une image, c'est de la stéganographie, et ce n'est pas vraiment de l'OSINT. Mais le CTF ne se présentait pas comme 100 % OSINT, donc ça ne me dérange pas plus que ça.
 
 En les collant dans Google Maps, on arrive au Monument aux Morts de Saint-Pierre, à Saint-Pierre-et-Miquelon. On comprend mieux le titre du challenge.
-![[PLFNV2_MMF_UEBL_GM.png|500]]
+![[PLFNV2_MMF_UEBL_GM.webp|500]]
 La fiche Google Maps du monument renvoie vers le site [monuments-aux-morts.fr](https://www.monuments-aux-morts.fr), qui recense les monuments aux morts et les noms qui y sont inscrits.
-![[PLFNV2_MMF_UEBL_GM2.png|500]]
+![[PLFNV2_MMF_UEBL_GM2.webp|500]]
 Sur la fiche du monument de Saint-Pierre, la liste des noms se termine par VICTOR Eugène.
 ![[PLFNV2_MMF_UEBL_MAM.png|300]]
 Pour vérifier qu'il est bien « Mort pour la France », on le cherche sur [MemorialGenWeb](https://www.memorialgenweb.org/memorial3/html/fr/resultcommune.php?idsource=9063) : Eugène Paul Jules Victor, marsouin du 33e RIC, tué à l'ennemi le 25 septembre 1915 à Souain, avec la mention « Mort pour la France ».
-![[PLFNV2_MMF_UEBL_MGW.png|500]]
+![[PLFNV2_MMF_UEBL_MGW.webp|500]]
 La dernière personne honorée sur la liste est donc **==Eugène Victor==**.
 
 ---
 ## Sur la route de la libération
 
 ### Énoncé 
->![[PLFNV2_MMF_RL_E.png]]
+>![[PLFNV2_MMF_RL_E.webp]]
 >En 2004, de nombreux monuments sont inaugurés dans de nombreuses villes et villages du nord de la France.
 >Ces derniers visent à retracer la route de l’épopée d’une célèbre unité blindée des Forces Françaises Libres qui a activement participé à la libération de la France. 
 >
@@ -134,9 +134,9 @@ La dernière personne honorée sur la liste est donc **==Eugène Victor==**.
 
 ### RETEX
 On commence par une recherche par image inversée de la photo de l'énoncé avec Google Lens.
-![[PLFNV2_MMF_RL_GL.png|500]]
+![[PLFNV2_MMF_RL_GL.webp|500]]
 Le premier résultat est exactement notre image, publiée sur Wikipédia sous le nom « 2e DB ». En creusant les autres résultats, on retrouve aussi la photo sur [chars-francais.net](https://www.chars-francais.net/index.php/classement-individuel/m4-sherman?view=article&id=1435:valserine-12rca&catid=31), avec une légende plus précise : c'est le Sherman « Valserine » du 12e RCA, de la 2e division blindée du général Leclerc.
-![[PLFNV2_MMF_RL_CF.png|500]]
+![[PLFNV2_MMF_RL_CF.webp|500]]
 
 L'unité blindée est donc la 2e DB. Pour trouver les monuments inaugurés à partir de 2004, on cherche `2e DB monuments inaugurés 2004 route`.
 ![[PLFNV2_MMF_RL_G.png|500]]
@@ -145,7 +145,7 @@ Il s'agit des bornes du Serment de Koufra, qui jalonnent la [Voie de la 2e DB](h
 Pour compter celles des Vosges, on a d'abord utilisé la page Wikipédia [Liste des bornes de la voie de la 2e DB](https://fr.wikipedia.org/wiki/Liste_des_bornes_de_la_voie_de_la_2e_DB), qui nous donnait seulement cinq bornes inaugurées avant fin octobre 2014. Mais elle n'est pas complète : la source la plus fiable est [l'index des bornes](https://2db.forumactif.com/t976-voie-de-la-2eme-db-bornes-du-serment-de-koufra-index) du forum dédié à la 2e DB, qui liste les bornes par commune :
 ![[PLFNV2_MMF_RL_IDX.png|500]]
 Chaque commune renvoie vers un sujet qui donne la date d'inauguration de la borne. Par exemple pour Vrécourt et Bocquegney, deux bornes qui manquaient à notre décompte Wikipédia :
-![[PLFNV2_MMF_RL_FV.png|500]]
+![[PLFNV2_MMF_RL_FV.webp|500]]
 ![[PLFNV2_MMF_RL_FB.png|500]]
 En ne gardant que les bornes inaugurées avant fin octobre 2014, on en trouve huit :
 
@@ -193,7 +193,7 @@ Et [la page Wikipédia de la bataille de Verdun](https://fr.wikipedia.org/wiki/B
 La clé est de bien lire la question : elle porte sur les **ouvrages** modernisés par **bétonnage**, et pas sur les forts. On cherche donc `ouvrages béton armé place forte de Verdun 1914`.
 ![[PLFNV2_MMF_BAA_G.png|500]]
 Le deuxième résultat, [l'article de Fortif'Séré](https://fortifsere.fr/la-place-forte-ou-le-camp-retranche-de-verdun/) sur la place forte de Verdun, reprend justement ces deux notions dans son extrait. Dans la partie « Le renforcement de la place forte de Verdun 1900-1914 », on trouve la liste des ouvrages intermédiaires en béton armé :
-![[PLFNV2_MMF_BAA_F.png|500]]
+![[PLFNV2_MMF_BAA_F.webp|500]]
 - en rive droite, cinq ouvrages : Froideterre, Thiaumont, La Laufée, Déramé et Saint-Symphorien ;
 - en rive gauche, trois ouvrages : La Falouse, Chana et Charny.
 
@@ -205,7 +205,7 @@ En additionnant les deux listes, on obtient **==8==** ouvrages.
 ## Pour ne pas oublier
 
 ### Énoncé 
->![[PLFNV2_MMF_PPO_E.png]]
+>![[PLFNV2_MMF_PPO_E.webp]]
 >Au niveau de mes fondations, un hommage à des millions de personnes. Parmi huit, j’ai été sélectionné, mais ce lieu ne m’était pas initialement destiné. Chaque jour à 18h30, le même évènement se reproduit depuis fort longtemps au pied de ce monument. 
 >
 >>Que trouve-t-on aux fondations de cet édifice ? 
@@ -225,17 +225,17 @@ Chaque indice pointe vers le même lieu :
 - « ce lieu ne m'était pas initialement destiné » : le Soldat inconnu devait au départ reposer au Panthéon, avant d'être inhumé sous l'Arc de Triomphe.
 
 On le vérifie sur [la page Wikipédia de la Tombe du Soldat inconnu](https://fr.wikipedia.org/wiki/Tombe_du_Soldat_inconnu_(France)). On y lit que l'idée d'origine était de l'inhumer au Panthéon :
-![[PLFNV2_MMF_PPO_W1.png|500]]
+![[PLFNV2_MMF_PPO_W1.webp|500]]
 Et que le Soldat inconnu a bien été choisi parmi huit corps :
-![[PLFNV2_MMF_PPO_W2.png|500]]
+![[PLFNV2_MMF_PPO_W2.webp|500]]
 Le panorama est d'ailleurs cohérent avec la vue depuis la terrasse de l'Arc de Triomphe, d'où l'on voit la verrière du Grand Palais, le dôme des Invalides et la tour Montparnasse.
 On peut le vérifier via la [visite virtuelle](http://timographie360.fr/nos-realisations/arc-de-triomphe-80) de l'Arc de Triomphe en 360°.
-![[PLFNV2_MMF_PPO_W3.png]]
+![[PLFNV2_MMF_PPO_W3.webp]]
 
 Pour l'événement et la personne qui en a eu l'idée, on va sur [la page du ravivage de la Flamme](https://www.paris-arc-de-triomphe.fr/enseignants/la-ceremonie-du-ravivage-de-la-flamme) du site officiel de l'Arc de Triomphe. On y apprend que l'idée d'une flamme symbolique vient du journaliste Gabriel Boissy :
-![[PLFNV2_MMF_PPO_A1.png|500]]
+![[PLFNV2_MMF_PPO_A1.webp|500]]
 Et que la cérémonie du ravivage a lieu chaque soir à 18h30 :
-![[PLFNV2_MMF_PPO_A2.png|500]]
+![[PLFNV2_MMF_PPO_A2.webp|500]]
 Le format du flag (`statue de la liberté - ouverture au public - Gustave Eiffel`) ne colle pas parfaitement à la tournure de la réponse, mais en suivant sa structure, on obtient **==tombe du soldat inconnu - ravivage de la flamme - Gabriel Boissy==**.
 
 ---

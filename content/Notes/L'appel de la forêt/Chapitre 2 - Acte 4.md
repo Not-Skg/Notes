@@ -39,7 +39,7 @@ Dans l'ordre attendu :
 - adresse crypto : **==0x3D8B1dAc8556a66c2A2280eaAA153C9b026e2585==**
 
 Pour la valeur du montant, on peut utiliser le graphe de ChainMap créé quelques parties plus tôt ; on peut aussi en profiter pour vérifier l'adresse en question.
-![[LAF_C2_A4_PA_2.png]]
+![[LAF_C2_A4_PA_2.webp]]
 On a donc la valeur : **==0.031==**
 
 
@@ -47,7 +47,7 @@ On a donc la valeur : **==0.031==**
 ## La hiérarchie de la meute
 
 ### Énoncé
->![[LAF_C2_A4_HM.png]]
+>![[LAF_C2_A4_HM.webp]]
 >Au vu de l'ampleur qu'a cette enquête, vous lui communiquez les informations sur les membres que vous avez identifiés dans cette organisation ainsi que les informations pouvant aider à leur capture :
 >![[LAF_C2_A4_HM_Q.png]]
 >>Les pseudos attendus sont ceux utilisés sur le canal de communication de l'organisation, sans les numéros ajoutés automatiquement par l'application utilisée, et qui sont présents sur les profils des membres
@@ -65,12 +65,12 @@ Pareil, on a déjà presque tout :
 - Ville : **==Orléans==**
 
 Pour son adresse, on avait trouvé l'emplacement de son appart, mais on n'avait pas récupéré le numéro de rue.
-![[LAF_C2_A4_HM_1.png]]
+![[LAF_C2_A4_HM_1.webp]]
 En utilisant Street View aux coordonnées trouvées la dernière fois (47.9000918, 1.9089714), Google attribue le numéro **==215==** à cet emplacement.
 
 ![[LAF_C2_A4_HM_2.png]]
 Pour son nom de famille, on peut trouver une conversation sur Keybase où Tigris annonce avoir trouvé un portefeuille après la dernière réunion ; il va même jusqu'à poster une photo de ce dernier.
-![[LAF_C2_A4_HM_3.png]]
+![[LAF_C2_A4_HM_3.webp]]
 Et Lycaon annonce ensuite que c'est le sien.
 Et sur une des cartes de fidélité présentes dedans, on peut lire **==Durand==**, son nom de famille.
 
@@ -78,7 +78,7 @@ Et sur une des cartes de fidélité présentes dedans, on peut lire **==Durand==
 ## Noctua
 
 ### Énoncé
->![[LAF_C2_A4_HM.png]]
+>![[LAF_C2_A4_HM.webp]]
 >Vous décidez de commencer par la branche Noctua :
 >![[LAF_C2_A4_N_Q.png]]
 >>Les pseudos attendus sont ceux utilisés sur le canal de communication de l'organisation, sans les numéros ajoutés automatiquement par l'application utilisée, et qui sont présents sur les profils des membres
@@ -94,7 +94,7 @@ Le repo qui nous intéresse particulièrement, c'est celui nommé "Discord_weath
 Un [commit du 11 février 2026](https://github.com/RenDavePet/Discord_weather_station/commit/cca94cc1962acc2ef7747f9d2a88c055a017ce09) est nommé "Move home location to .env for privacy", ça m'a l'air d'être super intéressant pour trouver ce que l'on cherche.
 ![[LAF_C2_A4_N_3.png]]
 On peut trouver dans ce commit la suppression des coordonnées suivantes : 47.7793, 1.8742.
-![[LAF_C2_A4_N_4.png]]
+![[LAF_C2_A4_N_4.webp]]
 Et ces coordonnées nous renvoient vers une maison du village nommé **==Ardon==**.
 
 Pour Virgata, on n'avait jamais vraiment pris le temps de lire ses articles.
@@ -105,7 +105,7 @@ Et dans [celui sur Oscar Zulu](https://blog-de-osinttheanimals.xyz/posts/oscar-z
 ## Tusko
 
 ### Énoncé
->![[LAF_C2_A4_HM.png]]
+>![[LAF_C2_A4_HM.webp]]
 >Vous décidez de commencer par la branche Tusko :
 >![[LAF_C2_A4_T_Q.png]]
 >>Les pseudos attendus sont ceux utilisés sur le canal de communication de l'organisation, sans les numéros ajoutés automatiquement par l'application utilisée, et qui sont présents sur les profils des membres
@@ -113,16 +113,16 @@ Et dans [celui sur Oscar Zulu](https://blog-de-osinttheanimals.xyz/posts/oscar-z
 ### RETEX
 Pour celui-ci, il nous manque encore une fois l'adresse, mais on a déjà l'identité : **==Maximus==** est **==Jean Charpentier==**.
 L'asset le concernant que l'on n'a pas encore exploité, c'est ses [avis sur Google Maps](https://www.google.com/maps/contrib/101301989685559340667/reviews/@47.9011262,1.9009994,406m/data=!3m1!1e3!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D).
-![[LAF_C2_A4_T_1.png]]
+![[LAF_C2_A4_T_1.webp]]
 Et on a de la chance, car il explique, dans un commentaire adressé à un magasin de jeux, qu'il habite juste à côté.
-![[LAF_C2_A4_T_2.png]]
+![[LAF_C2_A4_T_2.webp]]
 Et la porte à côté, c'est le **==12 Rue des Carmes==**, à **==Orléans==**.
 
 ---
 ## Panthera
 
 ### Énoncé
->![[LAF_C2_A4_HM.png]]
+>![[LAF_C2_A4_HM.webp]]
 >Vous décidez de commencer par la branche Panthera :
 >![[LAF_C2_A4_P_Q.png]]
 >>Les pseudos attendus sont ceux utilisés sur le canal de communication de l'organisation, sans les numéros ajoutés automatiquement par l'application utilisée, et qui sont présents sur les profils des membres
@@ -152,21 +152,21 @@ On peut trouver sur Keybase une conversation où Uncia explique avoir passé la 
 
 On a donc un indice visuel supplémentaire, mais qui ne nous avance pas beaucoup plus.
 On avait trouvé un peu plus tôt son compte Strava, et puisqu'elle y enregistre régulièrement des courses, on peut exporter toutes ses courses et voir si elles se terminent ou commencent souvent dans la même zone.
-![[LAF_C2_A4_P_3.png]]
+![[LAF_C2_A4_P_3.webp]]
 
 Toutes les courses commencent ou finissent dans l'encadré rouge.
 À partir de maintenant, il suffit de se déplacer sur Street View dans cette zone pour trouver une maison qui correspond à nos critères.
-![[LAF_C2_A4_P_4.png]]
+![[LAF_C2_A4_P_4.webp]]
 Finalement, on peut trouver au **==23 rue Kléber==** à **==Fleury-les-Aubrais==**, [une maison](https://www.google.com/maps/@47.9232338,1.9098282,3a,64.3y,322.16h,103.15t/data=!3m7!1e1!3m5!1swZ9Hzg_ZpGyj7nXvgBWhBA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-13.151644646834654%26panoid%3DwZ9Hzg_ZpGyj7nXvgBWhBA%26yaw%3D322.16190395363566!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D) avec une grosse masse de lierre, des volets et un portail bleus, ainsi qu'une porte bleue.
 
 D'ailleurs, petite astuce : pour s'assurer du numéro d'une maison, la vue OSM peut être intéressante :
-![[LAF_C2_A4_P_B.png]]
+![[LAF_C2_A4_P_B.webp]]
 
 ---
 ## Scorpiox
 
 ### Énoncé
->![[LAF_C2_A4_HM.png]]
+>![[LAF_C2_A4_HM.webp]]
 >Vous décidez de commencer par la branche Scorpiox :
 >![[LAF_C2_A4_S_Q.png]]
 >>Les pseudos attendus sont ceux utilisés sur le canal de communication de l'organisation, sans les numéros ajoutés automatiquement par l'application utilisée, et qui sont présents sur les profils des membres
@@ -212,11 +212,11 @@ Pour ce qui est du nombre d'animaux destinés à la vente lors de cette soirée,
 En additionnant le nombre d'individus par espèce contenant le tag Bellerophon, on trouve le nombre : **==56==**.
 
 On peut ensuite compléter cette liste via le carrousel du .onion, qui contient le prix des individus.
-![[LAF_C2_A3_C_LDA_O.png]]
+![[LAF_C2_A3_C_LDA_O.webp]]
 Le carrousel ne contient que 10 animaux, et ne propose donc que 10 prix, mais son contenu change à chaque rafraîchissement de page. Une autre technique consiste à modifier la limite d'animaux sur la requête faite par le site à l'API.
 
 Attention, le fichier Excel fait foi, donc même si un individu est noté comme réservé sur le .onion, on le considère quand même comme faisant partie de ceux destinés à la vente.
-![[LAF_C2_A4_NP_2.png]]
+![[LAF_C2_A4_NP_2.webp]]
 On arrive donc à la somme de **==407 100==** € après avoir réalisé le calcul démontré sur la capture d'écran.
 
 ---
@@ -233,7 +233,7 @@ On arrive donc à la somme de **==407 100==** € après avoir réalisé le calc
 > [!challmaker] Eldwiin
 ### Énoncé
 >Suite à votre dernier message, Péhusson vous a remercié avant de retourner vaquer à ses occupations :  
->![[LAF_C2_F.png]]
+>![[LAF_C2_F.webp]]
 >Vous en profitez donc pour vous accorder un repos bien mérité. Ce n'est pas tous les jours qu'on parvient à remonter toute une organisation criminelle, et là vous n'avez pas chômé. Vous espérez aussi que la police va parvenir à mettre la main sur ces malfrats, cela vous permettra de dormir plus sereinement en sachant que tous ces animaux ne seront plus victimes de cette organisation.
 
 ### RETEX

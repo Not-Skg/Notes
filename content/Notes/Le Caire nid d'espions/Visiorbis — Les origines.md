@@ -70,11 +70,11 @@ On sait donc que Marc a commenté à **==23:47==**.
 ### RETEX
 
 En analysant le pdf avec un outil comme `exiftool`, on peut trouver les mots clés : "bsky" et "zi-nay".
-![[LC_OG_SPD.png]]
+![[LC_OG_SPD.webp]]
 
 "bsky" est le nom de domaine de **==bluesky==**, **==zi-nay==** doit donc être le username de la personne qui a rédigé ce document.
 [Le compte](https://bsky.app/profile/zi-nay.bsky.social) existe bien !
-![[LC_OG_B1.png|500]]
+![[LC_OG_B1.webp|500]]
 On peut aussi noter que le nom de l'auteur apparaît même clairement dans les données exifs.
 Et un post du compte bluesky nous confirme que c'est bien son nom :
 ![[LC_OG_B2.png]]

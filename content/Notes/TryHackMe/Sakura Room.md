@@ -17,7 +17,7 @@ tags:
 
 ### Retex
 Il faut donc commencer ce challenge en analysant la photo nommé : `sakurapwnedletter.svg`
-![[sakurapwnedletter.png|300]]
+![[sakurapwnedletter.webp|300]]
 Cette image a l'air d'une image classique que laisserait un attaquant.
 Le binaire derrière veut surement dire quelque chose, mais ça doit être une phrase sans importance du style "une image, c'est beau, mais ce qu'elle renferme encore plus".
 En inspectant la page tout bêtement, on a accès à plein d'information, mais la plus importante, c'est que le `.svg` a été créé via l'outil `Inkscape` et a été exporté à partir du chemin : `/home/SakuraSnowAngelAiko/Desktop/pwnedletter.png`. Son nom d'origine était donc `pwnedletter.png` mais surtout, elle était présente sur le bureau de l'utilisateur **==SakuraSnowAngelAiko==**
@@ -35,16 +35,16 @@ En inspectant la page tout bêtement, on a accès à plein d'information, mais l
 
 On va donc devoir rechercher les comptes avec le même username qu'à la question précédente.
 Via l'outil `sherlock` on en trouve une petite trentaine.
-![[SR_sherlock.png|500]]
+![[SR_sherlock.webp|500]]
 On y reconnait un profil plutôt lié à l'informatique et au code. Le site qui nous intéresse donc le plus dans ce résultat, c'est ==Github==.
-![[SR_github.png|500]]
+![[SR_github.webp|500]]
 Son [compte](https://github.com/SakuraSnowAngelAiko) n'est plus du tout actif, mais un nom se dégage de ce compte : ==Aiko==.
 Sur son compte, un repos attire mon regard : ==PGP==. Il contient une clé publique et d'après le site keys.openpgp.org, elle appartient bien a notre attaquant.
 ![[SR_Public.png|500]]
 Et en prime, on a son adresse mail : **==sakurasnowangel83[@]protonmail[.]com==**
 Essayons de trouver son nom/prénom via ses autres comptes.
 Les résultats de sherlock ne nous donne pas grand-chose d'intéressant de ce côté, essayons donc de chercher directement sur Google.
-![[SR_GG.png|500]]
+![[SR_GG.webp|500]]
 On retrouve très facilement son [twitter](https://x.com/SakuraLoverAiko).
 ![[SR_2acc.png|500]]
 Et dessus, il a posté un message en donnant son compte secondaire nommé ==AikoAbe3==. On peut en déduire son nom et prénom **==Aiko Abe==**.
@@ -89,7 +89,7 @@ On va donc retourner sur le compte twitter **==SakuraLoverAiko==**
 En regardant un peu ses posts, on trouve quelques posts sympa comme celui-ci ou le hacker insiste sur les mots ==Deep== et ==Paste==.
 ![[SR_DP.png|500]]
 Et celui-ci, où il a l'air de donnée une adresse `b2b37b3c106eb3f86e2340a3050968e2`.
-![[SR_Wifi.png|500]]
+![[SR_Wifi.webp|500]]
 Il voulait donc qu'on cherche un site sur le darkweb nommé ==DeepPaste==.
 *(Ce site n'existe plus, mais c'est un équivalent de pastbin)*
 ![[SR_DPV3.png|500]]
@@ -107,19 +107,19 @@ On retrouve donc le BSSID suivant : **==84:AF:EC:34:FC:F8==**.
 ### Retex
 On va donc essayer de retrouver sa localisation.
 Son premier tweet est une photo qui va nous aider puisqu'elle dit qu'elle part de là pour aller à la maison.
-![[SR_blossom.png|500]]
+![[SR_blossom.webp|500]]
 Sur cette photo en fond, on peut y voir le ==washington monument==.
-![[SR_map.png|500]]
+![[SR_map.webp|500]]
 On peut donc en conclure qu'elle n'était pas très loin de l'aéroport Donald Reagan (**==DCA==**).
 
 Ensuite, on peut prendre son post qui parle de sa dernière escale : 
-![[SR_JAL.png|500]]
+![[SR_JAL.webp|500]]
 On y voit d'inscrit "First Class Lounge Sakura Lounge", en cherchant sur Google on apprend que c'est au Japon au Tokyo International Airport avec l'abréviation : **==HND==**
 
 Maintenant, on peut s'attaquer au dernier post :
-![[SR_mappy.png|500]]
+![[SR_mappy.webp|500]]
 Via ce qu'on a trouvé précédemment, on peut croire que l'attaquant vient du Japon, et cette photo le confirme puisqu'on le retrouve au Japon sur Google map :
-![[SR_lac.png|500]]
+![[SR_lac.webp|500]]
 Le lac qu'on voit sur la carte est le **==Lake Inawashiro==**  et sur le DeepPaste, la ville notée était **==Hirosaki==**.
 
 L'attaquant est donc un japonais qui visitait l'Amérique.

@@ -19,7 +19,7 @@ Prochaine partie : [[En eaux troubles 2]]
 ## Geoguessr level 1
 
 ### Énoncé
-> ![[DT_IM_GL1_E.png]]
+> ![[DT_IM_GL1_E.webp]]
 > Décidément, le nom de la République du Lianhua ressort beaucoup dans cette enquête. Vos cours de géographie sont loin alors il va falloir trouver des informations sur ce pays.
 > 
 >> Quelle est sa capitale ?
@@ -29,21 +29,21 @@ Prochaine partie : [[En eaux troubles 2]]
 ### RETEX
 On avait découvert, il y a quelque temps, le wiki dédié au Lianhua.
 On peut y trouver toutes les informations que l'on cherche sur la situation géographique du Lianhua.
-![[DT_IM_GL1_1.png]]
+![[DT_IM_GL1_1.webp]]
 D'après la [page Géographie](https://lianhua.wiki/page/geographie-du-lianhua), le Lianhua est situé :
 - au sud de la Chine continentale ;
 - à l'ouest de l'île de Luçon (Philippines) ;
 - à l'est du Viêt Nam ;
 - au nord de Bornéo.
 
-![[DT_IM_GL1_2.png]]
+![[DT_IM_GL1_2.webp]]
 C'est un État insulaire dont la capitale se nomme **==Xinhai==**, qui se trouve aussi être le nom de la province dans laquelle elle est située.
 
 ---
 ## French Touch
 
 ### Énoncé
-> ![[DT_IM_FT_E.png]]
+> ![[DT_IM_FT_E.webp]]
 >Vous ignoriez à quel point le Lianhua est technologiquement mature. Pourtant, d'après ce que vous lisez en creusant plus loin, le pays n'a de cesse de chercher à développer sa souveraineté dans de nombreux domaines, à commencer par le maritime. Pour cela, il cherche à établir des partenariats avec des pays qu'il considère posséder un avantage technologique dans certains secteurs.
 > 
 >> Quel est le premier domaine dans lequel la France est reconnue pour son expertise selon l'auteur d'un article au Lianhua ?
@@ -52,7 +52,7 @@ C'est un État insulaire dont la capitale se nomme **==Xinhai==**, qui se trouve
 
 ### RETEX
 Nous avions aussi trouvé la principale source d'information du pays : [LNN](https://lianhuanews-network.info/index.html).
-![[DT_IM_FT_1.png]]
+![[DT_IM_FT_1.webp]]
 En fouillant le site d'actualité, on peut trouver dans l'onglet "Top Stories", [un article](https://lianhuanews-network.info/article/hydronix-marine-lorii-investment.html) qui fait mention de la France en tant que partenaire stratégique.
 ![[DT_IM_FT_2.png]]
 Et la France y est reconnue comme un expert international en **==architecture navale==**.
@@ -62,7 +62,7 @@ Et le LORII y est aussi mentionné, annonçant une série d'initiatives visant �
 ## Connexion établie
 
 ### Énoncé
->![[DT_IM_CE_E.png]]
+>![[DT_IM_CE_E.webp]]
 > **Accès au Lianhua**
 >
 >Vous êtes désormais prêt.
@@ -91,9 +91,9 @@ Le seul point négatif que j'ai à son égard, c'est qu'il empêche l'équipe d'
 
 Avant de se connecter, recherchons des infos sur le réseau interne du pays.
 La [page wiki dédiée à son réseau informatique](https://lianhua.wiki/page/reseau-informatique-du-lianhua) peut nous aider.
-![[DT_IM_CE_1.png]]
+![[DT_IM_CE_1.webp]]
 Elle permet notamment de pivoter vers la page dédiée à ses extensions de domaines.
-![[DT_IM_CE_2.png]]
+![[DT_IM_CE_2.webp]]
 On y apprend que les sites accessibles uniquement depuis le réseau interne utilisent l'extension .ln, les services gouvernementaux utilisent l'extension .gouv.ln et certains services destinés à être accessibles depuis l'Internet public utilisent une extension .int.
 
 On va donc pouvoir réaliser une liste des sites que l'on voudrait visiter via ce VPN afin de ne pas perdre de temps.
@@ -140,23 +140,23 @@ Une fois connecté, nous n'avons accès à rien, juste une page d'accueil qui pr
 
 Voici une liste des seuls domaines qui ont fonctionné suite à nos premiers essais :
 - gouv.ln
-![[DT_IM_CE_5.png]]
+![[DT_IM_CE_5.webp]]
 
 - lums.ln
-![[DT_IM_CE_6.png]]
+![[DT_IM_CE_6.webp]]
 
 - lorii.ln
-![[DT_IM_CE_7.png]]
+![[DT_IM_CE_7.webp]]
 
 - hydronix-marine-corporation.ln
-![[DT_IM_CE_8.png]]
+![[DT_IM_CE_8.webp]]
 
 
 On peut aussi noter que gouv.ln renvoie vers 4 sous-domaines via son footer.
 ![[DT_IM_CE_9.png]]
 
 On peut aussi les retrouver dans l'onglet "Official Registries"
-![[DT_IM_CE_10.png]]
+![[DT_IM_CE_10.webp]]
 
 - ipo.gouv.ln, la base de données de dépôt de brevet du Lianhua.
 ![[DT_IM_CE_11.png]]
@@ -175,7 +175,7 @@ On peut aussi les retrouver dans l'onglet "Official Registries"
 ## Un homme occupé
 
 ### Énoncé
-> ![[DT_IM_UHO_E.png]]
+> ![[DT_IM_UHO_E.webp]]
 > Vous avez découvert que Zhou Wenjie, le professeur et mentor de Wuan est pleinement impliqué dans les manoeuvres destinées à s'approprier la technologie de Marinatech. Mais quel est son véritable rôle officiel au Lianhua ?
 > 
 >> À quelle entité appartient-il et quelle est sa fonction ? 
@@ -184,9 +184,9 @@ On peut aussi les retrouver dans l'onglet "Official Registries"
 
 ### RETEX
 Étant donné que l'on suspecte une ingérence étrangère, donc à un niveau étatique, on va commencer par chercher si Zhou Wenjie fait partie du gouvernement actuel.
-![[DT_IM_UHO_1.png]]
+![[DT_IM_UHO_1.webp]]
 Dans l'onglet Gouvernement de gouv.ln, on peut retrouver Zhou dans la partie Strategic Agencies & Directorates.
-![[DT_IM_UHO_2.png]]
+![[DT_IM_UHO_2.webp]]
 
 Il y est référencé comme étant **==Directeur==** du **==National Innovation Council==**.
 
@@ -194,7 +194,7 @@ Il y est référencé comme étant **==Directeur==** du **==National Innovation 
 ## Contrôle total
 
 ### Énoncé
-> ![[DT_IM_CT_E.png]]
+> ![[DT_IM_CT_E.webp]]
 > Comme vous avez pu le constater, l'institut Lotus a beaucoup d'influence à l'extérieur, mais également au sein même du Lianhua par l'intermédiaire du conseil national de l'innovation. Ainsi, la doctrine déguisée en recommandations prônant la souveraineté sur le Lantrium semble avoir porté ses fruits en matière d'influence puisque le gouvernement Lianhuanais a fait voter une loi sur les minerais stratégiques pour entre autres, assurer un contrôle des exportations sur ce métal en particulier.
 >
 > Marc-Olivier Chasseneuil est persuadé que la nouvelle technologie développée par Marinatech est concernée mais pouvez-vous retrouver cette loi et l'article précis qui permet d'en être certain ?
@@ -218,11 +218,11 @@ On parcourt donc chacun de ces domaines à la recherche d'une loi qui pourrait c
 - Advendec Materials Research Coordination Act
 
 Après avoir feuilleté chacune d'elles, on trouve finalement l'article qui nous intéresse dans une loi classée du côté un peu inattendu du droit de l'énergie : « Strategic Minerals and Materials Act of the Republic of Lianhua ».
-![[DT_IM_CT_2.png]]
+![[DT_IM_CT_2.webp]]
 Cette loi porte la référence **LH-ENE-2026-082**, elle est en vigueur depuis le 1er septembre 2026 et comporte 20 articles répartis en 5 chapitres.
 
 En parcourant le chapitre IV, consacré au contrôle des exportations, on tombe sur l'article qui cite explicitement le Lantrium :
-![[DT_IM_CT_3.png]]
+![[DT_IM_CT_3.webp]]
 ```
 Art. 15 Enhanced Control of Lantrium
 
@@ -247,7 +247,7 @@ La référence de l'article est la suivante **==LH-ENE-2026-082 - Art. 15==**.
 ## Made in France
 
 ### Énoncé
-> ![[DT_IM_MIF_E.png]]
+> ![[DT_IM_MIF_E.webp]]
 > Maintenant que vous vous êtes familiarisés avec l'écosystème internet du Lianhua, il est temps de creuser cette histoire de brevet.
 > 
 >> Quel est l'identifiant du brevet déposé dans la base de données nationale avec la technologie de Marinatech ?
@@ -265,7 +265,7 @@ Le brevet est nommé "Lantrium Phononic Damping Composite (LPDC)" et son identif
 ## Non négociable
 
 ### Énoncé
-> ![[DT_IM_NN_E.png]]
+> ![[DT_IM_NN_E.webp]]
 > Ce confetti au milieu de la mer de Chine vous fait finalement un peu penser à Taïwan par son niveau de développement technologique. En revanche, il semble d'après ce que vous avez lu, que le Lianhua ait une conception un peu particulière des droits de ses citoyens. Dans certains pays, les lois sur le renseignement peuvent être particulièrement coercitives.
 > 
 >> Quelle est la référence de l'article de loi évoquant le refus de coopérer ?
@@ -279,7 +279,7 @@ Contrairement au challenge précédent, la loi qui nous intéresse ici se devine
 La recherche renvoie 5 résultats, dont un décret d'application et plusieurs articles isolés. Celui qui nous intéresse est le texte principal, le « **==National Intelligence Act==** of the Republic of Lianhua » (référence LH-INT-2020-001), dont la description annonce directement la couleur : « This Act regulates intelligence activities, cooperation duties, overseas obligations of Lianhua citizens and the protection of strategic State interests, including a strict provision on refusal to cooperate in national security matters. ». En clair, une loi sur le renseignement qui prévoit justement une clause stricte sur le refus de coopérer, exactement ce que cherche l'énoncé
 
 On ouvre donc la fiche complète de cette loi.
-![[DT_IM_NN_2.png]]
+![[DT_IM_NN_2.webp]]
 Elle comporte 12 articles répartis en 4 chapitres, dont un « **==Chapter III== — Duties of Cooperation** » qui semble particulièrement prometteur.
 
 En l'ouvrant, on y trouve bien l'article qui nous intéresse :
@@ -301,7 +301,7 @@ Autrement dit, un ressortissant du Lianhua ne peut pas se réfugier derrière le
 ## Mon précieux
 
 ### Énoncé
-> ![[DT_IM_MP_E.png]]
+> ![[DT_IM_MP_E.webp]]
 > A ce stade, nous avons compris que Zhou _(prenom)_ Wenjie _(nom)_ joue un rôle important dans la stratégie du Lianhua pour son développement technologique. Dans un média, Zhou Wenjie évoque le cas de Marinatech en parlant de l'usage du Lantrium par les entreprises étrangères.
 > 
 >> Quel "droit" évoque-t-il quand il parle de bénéficier de la valeur crée ? (attention, flag en français)
@@ -311,11 +311,11 @@ Autrement dit, un ressortissant du Lianhua ne peut pas se réfugier derrière le
 ### RETEX
 
 Dans un précédent challenge, nous avions débloqué un accès à la messagerie chiffrée sur un .onion.
-![[DT_IM_MP_1.png]]
+![[DT_IM_MP_1.webp]]
 Dans une conversation avec Cheryl Lin, Zhou précise que le podcast d'une interview pour LNN est dès à présent en ligne, et que ce podcast couvre le sujet de la souveraineté technologique.
-![[DT_IM_MP_2.png]]
+![[DT_IM_MP_2.webp]]
 Dans l'[onglet "Podcasts"](https://lianhuanews-network.info/podcast/index.html) du site de LNN, on peut trouver un unique podcast gratuit, le reste est bloqué par un paywall (fictif).
-![[DT_IM_MP_3.png]]
+![[DT_IM_MP_3.webp]]
 En analysant le code source de la page, on peut contourner le paywall et récupérer d'autres podcasts.
 Pour ce faire, on peut juste ajouter les URL liées à https://lianhuanews-network.info/podcast/.
 
@@ -327,7 +327,7 @@ En écoutant le podcast jusqu'au bout, on entend le conseil suivant : `Find all 
 
 Ce qui signifie qu'ils ont une présence sur d'autres plateformes.
 En recherchant les mots clés "Lianhua Podcasts" sur Spotify, Deezer, SoundCloud etc., on finit par trouver [le compte Spotify de LNN](https://open.spotify.com/show/0340957ArCHOS1oG0SJFKm?si=110bf8d0ee9045b7).
-![[DT_IM_MP_4.png]]
+![[DT_IM_MP_4.webp]]
 Sur le podcast "Lianhua National Podcasts", on peut retrouver les podcasts de LNN comme `How Haidong built a marine research powerhouse` mais aussi et surtout un podcast nommé `From Research to National Capability` qui cite en description "Professor Zhou Wenjie".
 ![[DT_IM_MP_5.mp3]]
 Voici le transcript traduit de la partie qui nous intéresse: 

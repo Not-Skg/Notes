@@ -8,7 +8,7 @@ order: 4
 ---
 
 >Pour sortir un album, il faut bien des finances...
-![[M3_MFN.png]]
+![[M3_MFN.webp]]
 
 ***Les autres parties du CTF :***
  · | · [[Here we go again]]
@@ -28,7 +28,7 @@ order: 4
 
 ### RETEX [1/2]
 On avais trouvé lors du challenge `Love me tender` de `Here we go again` les comptes lié au pseudo **==gizemreid==**. Et Ko-Fi en faisait parti.
-![[M3_Hwga_LmT_OnC.png|500]]
+![[M3_Hwga_LmT_OnC.webp|500]]
 **==Ko-Fi==** est une plateforme qui propose de soutenir financièrement des personnes ou des groupes, comme la OZ par exemple. Et pour ce faire, on peut leur payer un café ou plutôt la somme nécessaire pour un café en terrasse a Paris Centre, soit 5$.
 
 ### Énoncé [2/2]
@@ -40,7 +40,7 @@ On avais trouvé lors du challenge `Love me tender` de `Here we go again` les co
 
 ### RETEX [2/2]
 
-![[M3_MFN_IDC_KF.png|500]]
+![[M3_MFN_IDC_KF.webp|500]]
 On peut voir qu'une seule personne a offert de l'argent à Gizem via Ko-FI, cette personne a offert 1 café soit **==5$==**.
 ![[M3_MFN_IDC_KFT.png|500]]
 Le compte qui lui a offert cet argent est **==couleraoul==** et la traduction du message rédigé en grec nous apprend qu'il serait son plus grand fan.
@@ -61,13 +61,13 @@ On a commencé par retracer tous les déplacements de Raoul et Gizem, à localis
 On hésitait donc énormément avec la Bruyère, mais on n'avait aucune preuve concrète de sa récolte par Raoul.
 On a aussi essayé de pivoter sur le username couleraoul via des outils comme sherlock mais aucun site intéressant n'en ressortait.
 Jusqu'à ce que l'un de nous se rappelle que OsintIsNotACrime analysait plus de site depuis le début du Medileak 3.
-![[M3_MFN_AR_ONC.png|500]]
+![[M3_MFN_AR_ONC.webp|500]]
 Grace a cet outil, on a découvert le site Inaturalist, sur lequel de nombreuses personnes identifient et partage de nombreuses espèces de faunes et de flores. Dont un certain [couleraoul](https://www.inaturalist.org/people/couleraoul), qui a contribué à l'observation de 2 espèces sur l'île de Skye.
-![[M3_MFN_AR_IN.png|500]]
+![[M3_MFN_AR_IN.webp|500]]
 Les [Callunes](https://www.inaturalist.org/taxa/119451), qui n'ont malheureusement pas les propriétés recherchées.
-![[M3_MFN_AR_C.png|500]]
+![[M3_MFN_AR_C.webp|500]]
 Et la [Achillée Millefeuille](https://www.inaturalist.org/taxa/52821) qui elle a les propriété que l'on recherche.
-![[M3_MFN_AR_MF.png|500]]
+![[M3_MFN_AR_MF.webp|500]]
 Raoul a donc profité de son escapade à Flodigarry pour récolter des **==Achillées Millefeuille==**.
 
 ### Énoncé [2/2]
@@ -76,7 +76,7 @@ Raoul a donc profité de son escapade à Flodigarry pour récolter des **==Achil
 ### RETEX [2/2]
 On a pu voir sur le screen ci-dessus que les Achillées observées par Raoul sont étiquetées **==Medideal24==**. Et pour rappel, c'est le nom de la société sur le certificat de livraison de colis trouvé dans la poubelle lors de la partie `Voyage Voyage`.
 En recherchant tout simplement `medideal24` sur Google, on peut trouver le site **==hxxps://medideal24.eu==** qui nous en apprends plus sur leur activités et sur leur localisation.
-![[M3_MFN_AR_MDD.png|500]]
+![[M3_MFN_AR_MDD.webp|500]]
 Ils sont donc basés à Ljubljana en **==Slovénie==**.
 
 ---
@@ -88,7 +88,7 @@ Ils sont donc basés à Ljubljana en **==Slovénie==**.
 
 ### RETEX [1/3]
 En allant sur la page "About us" du site, on peut retrouver une photo de groupe des gens derrière Medideal24, et sur cette photo, on peut retrouver notre cher Raoul Reidid à présent sous le poste de **==Senior Herbal Advisor==**
-![[M3_MFN_MFE_PC.png|500]]
+![[M3_MFN_MFE_PC.webp|500]]
 Société fondée par la personne à sa droite : **==Ludvik Ogrizek==**.
 
 ### Énoncé [2/3]
@@ -96,7 +96,7 @@ Société fondée par la personne à sa droite : **==Ludvik Ogrizek==**.
 
 ### RETEX [2/3]
 Pour ce challenge, il fallait lire le WU des premiers Medileak, on pouvait retrouver le CV de Raoul et le comparer à celui de Ludvikk.
-![[M3_MFN_MFE_LO.png|500]]
+![[M3_MFN_MFE_LO.webp|500]]
 On y apprend donc qu'ils ont fréquenté en même temps l'**==Université internationale de Chypre==**.
 Ils ont donc dû se rencontrer là-bas.
 

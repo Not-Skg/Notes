@@ -20,12 +20,12 @@ Pour nous aider dans nos analyses, on a reçu un evtx et un pcap.
 > What external domain was contacted during script execution?
 
 Pour commencer, j'ai voulu regarder le contenu de l'evtx, pour ce faire j'ai utiliser un outil en ligne sympa développé par Omer Benamram, et sobrement nommé evtx.
-![[THM_Masquerade_evtx1.png]]
+![[THM_Masquerade_evtx1.webp]]
 Il n'y a pas beaucoup d'entrée, je peux donc les regarder une à une. 
 Une entrée en particulier retient mon attention, elle contient un script.
 Dans la deuxième ligne de ce script, je distingue une sorte de lien mais éparpiller et avec pleins de caractères dedans (`+`, `,`, `'`).
 
-![[THM_Masquerade_cc_evtx1.png]]
+![[THM_Masquerade_cc_evtx1.webp]]
 En utilisant CyberChef, on peut facilement les retirer.
 
 Ce qui nous donne donc deux strings intéressants : 
@@ -45,12 +45,12 @@ Il en a déduit que c'est du ==RC4==, et ça on aime bien parce que ça utilise 
 > What key was used to decrypt the second-stage payload?
 
 Pour s'assurer que c'était bien la bonne clé, on peut essayer de déchiffrer le fichier.
-![[THM_Masquerade_WS_amd.png]]
+![[THM_Masquerade_WS_amd.webp]]
 Pour ça il faut d'abord extraire le fichier comme suit :
 File -> Export Objects -> HTTP -> amd.bin -> Save
 
 Enfin, on peut l'ajouter sur CyberChef, lui préciser que c'est de l'Hex, qu'on veut le déchiffrer via RC4 et la clé **==`X9vT3pL2QwE8xR6ZkYhC4s`==**
-![[THM_Masquerade_CC2.png]]
+![[THM_Masquerade_CC2.webp]]
 Et en téléchargeant le fichier résultant, on trouve bien un fichier considéré comme virus...
 ![[THM_Masquerade_DL.png]]
 
@@ -70,7 +70,7 @@ On apprend donc que le serveur attaquant fonctionne sous python 3.11.2 et le tim
 > What is the SHA-256 hash of the extracted and decrypted payload?
 
 Pour avoir le SHA-256 on peut juste demander à CyberChef d'ajouter un SHA256 sur le fichier qu'il nous a sorti plus tôt.
-![[THM_Masquerade_CC_SHA.png]]
+![[THM_Masquerade_CC_SHA.webp]]
 On obtient donc : **==`e3d39d42df63c6874780737244370ba517820f598fd2443e47ff6580f10c17cb`==**
 
 ---
@@ -127,7 +127,7 @@ En déchiffrant l'aes, on obtient donc : magic_hostname=DESKTOP-I6C5C7M
 C'est donc bien le canal utilisé pour exfiltrer les infos de la machine compromise.
 
 En déchiffrant les autres :
-![[THM_Masquerade_Clear2.png]]
+![[THM_Masquerade_Clear2.webp]]
 ```
 DESKTOP-I6C5C7M::::
 USER INFORMATION
@@ -170,7 +170,7 @@ SeTimeZonePrivilege           Change the time zone                 Disabled
 
 ```
 
-![[THM_Masquerade_Clear3.png]]
+![[THM_Masquerade_Clear3.webp]]
 ```
 DESKTOP-I6C5C7M::::
 Windows IP Configuration

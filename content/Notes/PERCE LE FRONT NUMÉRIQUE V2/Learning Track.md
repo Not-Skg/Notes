@@ -45,7 +45,7 @@ Petit piège quand même : le point qui suit le texte souligné ne fait pas part
 ---
 ## Que portent-ils ?
 ### Énoncé 
->![[PLFNV2_LN_QP_E.png]]
+>![[PLFNV2_LN_QP_E.webp]]
 >En 2019, ce monument a été construit pour rendre hommage à certains soldats français morts pour la France, mais qui ne disposaient alors d’aucun monument en leur honneur. 
 >
 >>Quel est le nom du concepteur de ce monument ? 
@@ -54,7 +54,7 @@ Petit piège quand même : le point qui suit le texte souligné ne fait pas part
 
 ### RETEX
 Comme souvent sur ce CTF, on commence par une recherche par image inversée de la photo de l'énoncé avec Google Lens.
-![[PLFNV2_LN_QP_GL.png|500]]
+![[PLFNV2_LN_QP_GL.webp|500]]
 Le premier résultat des correspondances visuelles est exactement notre image. Elle vient d'[une page du Ministère des Armées](https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/operations-exterieures/memoire-opex/monument-national) sur le **Monument aux morts pour la France en opérations extérieures** (OPEX), dans le parc André-Citroën à Paris.
 
 Cela colle avec l'énoncé : le monument a été inauguré le 11 novembre 2019 et rend hommage aux soldats morts en OPEX, qui n'avaient jusque-là aucun monument national.
@@ -79,7 +79,7 @@ On remarque au passage que le monument se trouve dans le jardin Eugénie-Djendi 
 
 ### RETEX
 Encore une fois, on lance une recherche par image inversée de la photo de l'énoncé avec Google Lens.
-![[PLFNV2_LN_C_GL.png|500]]
+![[PLFNV2_LN_C_GL.webp|500]]
 Le premier résultat des correspondances visuelles est exactement notre image. Elle vient de l'article « Se fondre dans le décor » de [la revue _Modes pratiques_ de l'INHA](https://devisu.inha.fr/modespratiques/420), qui retrace l'histoire du camouflage.
 
 Dans la partie « Été, caméléon », la photo de l'énoncé est présentée avec le nom de la tenue :
@@ -108,7 +108,7 @@ En cherchant `sous-lieutenante Merlinette Ravensbrück`, on tombe sur Eugénie-M
 Tout en bas de la même fiche :
 ![[PLFNV2_LN_PH_D2.png|500]]
 Le jardin en question est celui du monument OPEX du challenge `Que portent-ils ?`. On peut le retrouver sur Google Maps :
-![[PLFNV2_LN_PH_M.png|500]]
+![[PLFNV2_LN_PH_M.webp|500]]
 
 Petite hésitation sur le flag, car on trouve deux noms selon les sources :
 - `Jardin Sous-lieutenante Eugénie-Malika Djendi` (par exemple sur [mypacer](https://www.mypacer.com/parks/102638/jardin-sous-lieutenante-eugenie-malika-djendi-paris))

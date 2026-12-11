@@ -21,7 +21,7 @@ Nous allons pouvoir nous appuyer dessus pour poursuivre nos recherches dans la s
 > [!challmaker] Tab
 ### Énoncé
 >_📳 Bling 📳_
->![[LAF_C2_A3_O_TT_P.png]]
+>![[LAF_C2_A3_O_TT_P.webp]]
 >
 >En effet, il est probable que le groupe possède un stockage en ligne qu'il utilise afin de conserver ses documents les plus importants. Et vu leur organisation, vous êtes persuadé qu'ils auront un mot de passe pour accéder à celui-ci.
 >
@@ -43,7 +43,7 @@ Après avoir cherché partout sur Keybase et tenté de pivoter sur le nom d’ut
 Dans la page « Contact », on a la possibilité de remplir un formulaire de satisfaction.
 ![[LAF_C2_A3_O_TT_OFS.png]]
 C’est un Framaform classique.
-![[LAF_C2_A3_O_TT_FF.png]]
+![[LAF_C2_A3_O_TT_FF.webp]]
 On a même la possibilité de contacter l’auteur du formulaire via le bouton en bas à droite.
 ![[LAF_C2_A3_O_TT_CFF.png]]
 Et l’adresse de contact est `tuskontheroad@tacosint.fr`
@@ -54,14 +54,14 @@ On obtient donc le [calendrier Google](https://calendar.google.com/calendar/u/0/
 On obtient donc quelques infos sympas, mais rien qui nous permette d’aller plus loin que ce que l’on a déjà. Cela nous sert quand même à valider que le compte Google appartient bien à Maximus, puisque l’identité du compte est référencée comme Jean Charpentier, comme sur la fiche RH.
 
 Par contre, on n’a pas encore pivoté sur ce qui compose l’adresse mail, à savoir `tuskontheroad`.
-![[LAF_C2_A3_O_TT_WMN.png]]
+![[LAF_C2_A3_O_TT_WMN.webp]]
 Un outil comme WhatsMyName nous permet de trouver un avis Google déjà repéré via Epieos, ainsi qu’un [post reddit](https://www.reddit.com/r/3Dprinting/comments/1u1v09x/3d_viewer/?solution=cb48703fa4805c2ecb48703fa4805c2e&js_challenge=1&token=7afd7253fec22262ff1c52b1703fe9ec70f898469f934821b3a3ec4855b91bc9&jsc_orig_r=&tl=fr) d’un compte nommé tuskontheroad.
 ![[LAF_C2_A3_O_TT_PR.png]]
 Le post porte sur un logiciel 3D à utiliser avec une imprimante 3D. Cela nous rappelle qu’il avait dit qu’il allait « imprimer quelque chose » : on est donc peut-être sur la bonne piste.
 ![[LAF_C2_A3_O_CR.png]]
 [Sur son compte](https://www.reddit.com/user/tuskontheroad/), il poste deux fois au sujet de ses créations de modèles 3D, et il dit même publier sur Thingiverse.
 Sur l’une des captures d’écran qu’il partage, on peut même trouver la licence qu’il utilise pour partager ses créations : CC BY-NC, ainsi que le tag lié au fichier : `Low Poly Animal`, et le nom du fichier : `perroquet.stl`. Cela nous permet donc de lancer [une recherche filtrée](https://www.thingiverse.com/search?page=1&type=things&q=Low+Poly+Animal+perroquet&license=cc-nc) sur Thingiverse.
-![[LAF_C2_A3_O_TT_T.png]]
+![[LAF_C2_A3_O_TT_T.webp]]
 Cela nous permet de trouver [le fichier qu'il a partagé](https://www.thingiverse.com/thing:7357453), ainsi que son [compte sur la plateforme](https://www.thingiverse.com/MaximusJC3D/designs), sous le pseudo `MaximusJC3D`.
 
 Sur son compte, un fichier a été partagé le 2 mai 2026, donc le jour où il a dit qu’il allait imprimer quelque chose. En utilisant la fonction 3D, on peut visualiser le modèle d’éléphant qui compose le fichier.
@@ -83,11 +83,11 @@ Cela a fortement l’air d’être un mot de passe, et en le testant sur le driv
 
 ### RETEX
 Le drive renferme deux fichiers GPX nommés « Traque_Famille_Culpeo_1 » et « Traque_Famille_Culpeo_2 ».
-![[LAF_C2_A3_O_TF_DGPX.png]]
+![[LAF_C2_A3_O_TF_DGPX.webp]]
 Ces fichiers renferment des tracés GPS datant du 26 et du 27 janvier 2025, ce qui correspond parfaitement à l’énoncé puisque [les culpeos](https://fr.wikipedia.org/wiki/Culpeau) sont une famille d’animaux provenant d’Amérique du Sud, donc de l’étranger.
-![[LAF_C2_A3_O_TF_WC.png]]
+![[LAF_C2_A3_O_TF_WC.webp]]
 En important les GPX dans CaseBandit, on peut visualiser les deux tracés et se rendre compte qu’ils appartiennent bien à la zone d’habitat de cette famille d’animaux.
-![[LAF_C2_A3_O_TF_CB.png]]
+![[LAF_C2_A3_O_TF_CB.webp]]
 
 Puis nous avons bloqué longtemps sur ce challenge, vraiment longtemps. 
 On a essayé plein de méthodes pour trouver le prénom de l’animal traqué : 
@@ -98,7 +98,7 @@ On a essayé plein de méthodes pour trouver le prénom de l’animal traqué :�
 Mais rien, on ne trouvait strictement rien. 
 
 Puis Global a eu une idée de génie : chercher sur une application de tracking d’animaux, "[Animal Tracker](https://www.animaltracker.app/dashboard)".
-![[LAF_C2_A3_O_TF_TA.png]]
+![[LAF_C2_A3_O_TF_TA.webp]]
 Et à l’emplacement des traces GPX, on peut [trouver un animal](https://www.animaltracker.app/map/animals/d54e1887-eb67-4219-b54c-95420a026211) nommé **==Takiri==**, qui a désormais disparu mais qui avait été localisé à cet endroit à la même date que les GPX. 
 
 On vient donc de trouver l’animal qui a été kidnappé par la Meute Rouge, et, par la même occasion, son prénom.
@@ -109,7 +109,7 @@ On vient donc de trouver l’animal qui a été kidnappé par la Meute Rouge, et
 > [!challmaker] Zmondy
 ### Énoncé
 >Voilà donc comment ils procèdent pour obtenir de nouveaux animaux plus exotiques que Malo...
->![[LAF_C2_A3_O_CD_P.png]]
+>![[LAF_C2_A3_O_CD_P.webp]]
 >Vous sentez que ce sujet lui tient vraiment à coeur. Même si vous n'êtes pas autant remonté que lui, cette pratique révoltante doit être stoppée au plus vite !
 >Vous décidez donc que vous mènerez à bien votre enquête, pour sauver ces animaux innocents.
 >
@@ -125,7 +125,7 @@ Le challenge n’en est pas vraiment un : il sert surtout à faire avancer l’h
 ### Énoncé
 >Ce drive est une vraie mine d'informations ! En regardant de plus près, vous pensez pouvoir trouver des informations sur les membres et leurs clients.
 >Vous informez votre acolyte de votre trouvaille, et vous vous lancez dans l'exploration du contenu de celle-ci.
->![[LAF_C2_A3_O_RCS.png]]
+>![[LAF_C2_A3_O_RCS.webp]]
 >
 >>Où la rencontre avec un client le 15/06/2025 a-t-elle eu lieu ? 
 >
@@ -157,11 +157,11 @@ Par contre, en bruit de fond, on peut entendre un chant d’oiseau.
 ![[crop_appel_Uncia_15-06-2025.wav]]
 
 En utilisant un outil comme [birdnet](https://birdnet.cornell.edu/demo/?lang=fr), on peut essayer de reconnaître le chant de l’oiseau.
-![[LAF_C2_A3_O_RCS_BD.png]]
+![[LAF_C2_A3_O_RCS_BD.webp]]
 L’outil reconnaît l’oiseau « Corsican Nuthatch », aussi appelé « Sitta whiteheadi », la sittelle corse.
 
 On peut vérifier cela en cherchant le chant de cet oiseau sur [oiseaux.net](https://www.oiseaux.net/oiseaux/sittelle.corse.html)
-![[LAF_C2_A3_O_RCS_ON.png]]
+![[LAF_C2_A3_O_RCS_ON.webp]]
 On y retrouve exactement le même chant, enregistré par Fernand Deroussen.
 ![[XC134311 - Sittelle corse - Sitta whiteheadi.mp3]]
 
@@ -174,7 +174,7 @@ Uncia se trouvait donc forcément en Corse le 15/06/2025.
 > [!challmaker] Zmondy
 ### Énoncé
 >Vous commencez enfin à voir plus clair dans l'organisation du groupe. Après un court échange avec votre acolyte, vous orientez vos recherches sur la personne qui semble chapeauter toute cette organisation.
->![[LAF_C2_A3_O_EFO_P.png]]
+>![[LAF_C2_A3_O_EFO_P.webp]]
 >Vous avez déjà pu glaner quelques informations sur celle-ci, mais pour transmettre le cas à votre contact de la police, comme cela a été le cas pour le pet-sitter, il vous manque encore l'information la plus important : 
 >
 >>Où réside la personne qui est considérée comme chef de l'organisation ? 
@@ -185,19 +185,19 @@ Uncia se trouvait donc forcément en Corse le 15/06/2025.
 En relisant attentivement les canaux sur Keybase, on peut trouver une conversation dans le canal « Membres uniquement » sur la dégustation de bière artisanale.
 ![[LAF_C2_A3_O_EFO_GE1.png]]
 Lycaon y partage la photo ci-dessous en précisant qu’elle déguste la bière depuis son appartement.
-![[LAF_C2_A3_O_EFO_GE2.png]]
+![[LAF_C2_A3_O_EFO_GE2.webp]]
 Donc, si l’on arrive à localiser le point de vue de cette photo, alors on trouve son appartement.
 
 En utilisant Google Lens sur la cathédrale visible sur la photo, on peut reconnaître la cathédrale Sainte-Croix d’Orléans.
-![[LAF_C2_A3_O_EFO_GE3.png]]
+![[LAF_C2_A3_O_EFO_GE3.webp]]
 En prenant en compte le placement des deux tours de la cathédrale et de la flèche, on peut déjà avoir une idée de l’endroit où la photo a été prise (on regarde vers le nord-est lorsque la cathédrale est devant nous).
 
 En regardant de plus près la photo, on peut voir un bout de toit rond. Ce sera notre point de repère (un toit rond au sud-ouest de la cathédrale).
-![[LAF_C2_A3_O_EFO_GE4.png]]
+![[LAF_C2_A3_O_EFO_GE4.webp]]
 On peut ensuite s’approcher via la vue sur Google Earth en utilisant certains éléments clés de la photo.
-![[LAF_C2_A3_O_EFO_GE5.png]]
+![[LAF_C2_A3_O_EFO_GE5.webp]]
 Enfin, on peut s’assurer de l’emplacement exact via l’angle de la photo et les repères visibles en vue satellite.
-![[LAF_C2_A3_O_EFO_GE6.png]]
+![[LAF_C2_A3_O_EFO_GE6.webp]]
 Lycaon habite donc aux coordonnées : **==47.9000918, 1.9089714==**
 
 ---

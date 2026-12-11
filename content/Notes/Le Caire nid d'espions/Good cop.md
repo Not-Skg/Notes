@@ -45,9 +45,9 @@ Blueksy qui possède un logo en forme de papillon, nous avons donc déjà le fla
 En recherchant le nom prénom de l'auteur de l'appel d'offre sur un moteur de recherche, on peut trouver facilement [son compte Facebook](https://www.facebook.com/profile.php?id=61579465497079&sk=likes).
 ![[LC_GC_GL.png|500]]
 Sur son compte, on peut trouver qu'il like 2 pages avec un nom complet en arabe. Mais celle qui a pour illustration un enquêteur paraît plus intéressante au vu de l'énoncé.
-![[LC_GC_F.png|500]]
+![[LC_GC_F.webp|500]]
 Le thème de la corruption est présent sur cette page, elle doit donc être celle qu'il nous fallait. 
-![[LC_GC_FE.png|500]]
+![[LC_GC_FE.webp|500]]
 Le flag est donc : **==إفشاء مصري==**
 
 ---
@@ -62,12 +62,12 @@ Le flag est donc : **==إفشاء مصري==**
 
 ### RETEX
 Étant donné que le challenge précédent portait sur une page Facebook spécifique, ce challenge doit aussi y être lié.
-![[LC_GC_FEA.png|500]]
+![[LC_GC_FEA.webp|500]]
 On peut y trouver un post, avec la photo de profil complète de cette page. Sur la photo de profil, on trouve pleins de référence à l'Égypte : pyramide, bateau du Caire, sphinx. La tour doit donc être celle que l'on cherche. 
-![[LC_GC_TC.png|500]]
+![[LC_GC_TC.webp|500]]
 Après avoir utilisé Google Lens, on apprend que cette tour est la tour du caire.
 [Sa page Wikipédia](https://fr.wikipedia.org/wiki/Tour_du_Caire) nous apprennent que l'architecte est **==Naoum Shebib==**, mais il faut faire attention pour le flag parce qu'il est aussi nommé Naoum Chebib.
-![[LC_GC_TA.png|500]]
+![[LC_GC_TA.webp|500]]
 
 ---
 ## LE MESSAGER

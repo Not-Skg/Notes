@@ -28,13 +28,13 @@ order: 5
 
 ### RETEX
 Lors du dernier challenge de la catégorie [[La tempete]], on avait découvert [un compte TikTok](https://www.tiktok.com/@karahiyafaransa9812/photo/7643826667655302432) lié à un blog qui dénigrait Visiorbis et la France.
-![[LC_LB_T.png|500]]
+![[LC_LB_T.webp|500]]
 Pour les curieux voici la traduction de sa définition : 
 `Je suis ici uniquement pour révéler la vérité sur la situation en France`
 Et voici celle du nom du compte : `La haine de la France 9812`.
 
 Nous avons d'abord épluché les vidéos en détail de ce compte en détail, puis au bout d'un long moment l'un d'entre nous a découvert qu'un tag était présent sur l'une des vidéos.
-![[LC_LB_TT.png|500]]
+![[LC_LB_TT.webp|500]]
 Le tag est en fait un lien vers un Telegram : `https://t.me/thinktank_karahiyafaransa`
 Le nom du thinktank recherché est donc karahiyafaransa qui est aussi l'écriture littérale du nom du compte TikTok mais avec l'alphabet commun.
 Sur ce canal Telegram, un lien vers une annonce d'ouverture de [post sur linkedin](https://www.linkedin.com/posts/nathalie-zhou-0068503a8_hazy-%E6%9C%A6%E8%83%A7-strategic-communications-activity-7456699151666458624-hc7w?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEEYH0QBJoJNIHzZlh-euJLzJ2LJFH_DcqU) a été posté. 

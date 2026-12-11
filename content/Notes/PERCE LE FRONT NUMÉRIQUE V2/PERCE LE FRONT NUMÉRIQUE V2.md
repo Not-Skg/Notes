@@ -26,7 +26,7 @@ Les histoires (vraies) abordées par les challenges étaient vraiment sympas, et
 
 Et le jeu en valait la chandelle : nous avons terminé 2ᵉ sur 234 équipes, en jouant à trois, et nous faisons partie des 12 seules équipes à avoir résolu au moins 75 % du CTF selon le [classement partagé par l'AEGE](https://lnkd.in/p/eccENwc3), que nous avions en réalité bouclé en intégralité.
 
-![[PLFNV2_classement.png|500]]
+![[PLFNV2_classement.webp|500]]
 
 Un bémol tout de même sur l'organisation, qui m'a semblé un peu en retrait par rapport à ce qu'un évènement de cette ampleur peut proposer. Plusieurs indices m'ont donné l'impression que le CTF n'avait pas été suffisamment beta-testé avant son lancement : des formats de réponse trop évasifs, voire trompeurs, ont fait buter des flags qui auraient dû passer (par exemple `Honneur Courage et Fraternité` ou `Sur la route de la libération`), d'autres challenges demandaient carrément une réponse erronée (`Une dénomination plus technique`, `Merlinettes`), et certains ignoraient des réponses alternatives pourtant valables. Plus largement, j'ai eu le sentiment que certains challenges reposaient sur une seule source sans recoupement, ce qui laisse passer des erreurs et ouvre la porte à des rabbit holes qui n'auraient pas dû exister.
 

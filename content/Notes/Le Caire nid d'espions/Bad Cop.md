@@ -39,10 +39,10 @@ Mais il y avait aussi une mention d'un autre site : [wodegereoke.com](https://wo
 Malheureusement, c'est un site entièrement en chinois, il faudra donc faire très attention aux caractères si l'on veut en utiliser pour nos recherches.
 ![[LC_BC_WRT.png|500]]
 En traduisant le site, on peut voir qu'il y a un article taggué "vie" et le titre implique une "réflexion du week-end", tout ce qui peut mener à des réflexions sur la vie.
-![[LC_BC_WRT_RWT.png|500]]
+![[LC_BC_WRT_RWT.webp|500]]
 Je vous laisse lire le contenu de l'article, mais en tout cas, il se finit par la phrase : `La vie n'est pas seulement une question de code et de rapports de vulnérabilité.`.
 Ça doit être la philosophie dont parle l'énoncé.
-![[LC_BR_WR_RW.png|500]]
+![[LC_BR_WR_RW.webp|500]]
 En repassant sur [la page originelle](https://wodegereoke.com/blog/weekend-thoughts), on peut récupérer le flag : **==生活不只有代码和漏洞报告==**
 
 ---
@@ -96,7 +96,7 @@ On a donc accès à la page de son compte Reddit, et son pseudo possède le cara
 
 Ce compte ne possède qu'[un post sur reddit](https://www.reddit.com/user/Lei_Huan/comments/1rucng0/%E5%9C%A8%E4%B9%90%E6%B8%85%E5%8F%91%E7%8E%B0%E4%B8%80%E4%B8%AA%E5%BA%9F%E5%BC%83%E7%9A%84%E5%9C%B0%E6%96%B9%E8%80%83%E8%99%91%E6%8A%8A%E5%AE%83%E6%94%B9%E9%80%A0%E6%88%90_h_%E5%8A%9E%E5%85%AC%E5%AE%A4%E6%9C%89%E4%BB%80%E4%B9%88%E6%83%B3%E6%B3%95%E5%90%97/).
 Et sur ce post, il n'y a qu'une personne qui ait laissé des commentaires.
-![[LC_BC_RC.png|500]]
+![[LC_BC_RC.webp|500]]
 On peut trouver sur son compte Reddit la date de sa création : 
 ![[LC_BC_RAC.png|500]]
 Il a donc été créé le **==17/05/2026==**.
@@ -125,11 +125,11 @@ L'énoncé demande de trouver une maison, il donne même des indications pour la
 
 L'énoncé doit se porter sur [le post Reddit](https://www.reddit.com/user/Lei_Huan/comments/1rucng0/在乐清发现一个废弃的地方考虑把它改造成_h_办公室有什么想法吗/) des derniers challenges.
 Revoici le en question :
-![[LC_BC_P_RFP.png|500]]
+![[LC_BC_P_RFP.webp|500]]
 Avant même de le traduire, on voit des images qui semblent être faites par IA, sur cette image, une maison abandonnée et très endommagé, en fond un décor qui semble être asiatique (grandes montagnes, tour/temple) et sur les côtés des villes dont une avec quelques buildings. 
 
 Regardons la traduction : 
-![[LC_BC_RFPT.png|500]]
+![[LC_BC_RFPT.webp|500]]
 Le post parle donc de la rénovation d'une maison abandonnée. Une localisation approximative y est donnée. Il y est expliqué que les images servent juste d'illustration pour s'imaginer un peu les rénovations à faire (elles ne servent donc a rien pour le challenge, mais dans le doute, on l'avait beaucoup analysé).
 
 La personne en commentaire explique qu'elle connait la maison dont parle de post, qu'il habite dans le même village, mais au Nord-Ouest, près d'une des maisons a toit rouge.
@@ -142,38 +142,38 @@ Aussi, étant donné que le post est en chinois, on ne va pas se fier à la trad
 On a donc le nom du gîte : `口吕品农家乐`
 Le nom de la province : `浙江`
 Le nom de la ville-district : `乐清`
-![[LC_BC_Fermes.png|500]]
+![[LC_BC_Fermes.webp|500]]
 Lorsque l'on recherche le gîte, on trouve deux résultats, mais un seul se trouve dans Yueqing (乐清).
-![[LC_BC_F.png|500]]
+![[LC_BC_F.webp|500]]
 On peut donc voir le lieu-dit du commentaire.
 D'ailleurs, ce lieu dît n'est pas vraiment visible sur la carte, et sur d'autres comme Baidu non plus. Et même si la carte de GG Maps n'est pas très qualitative sur cette région, c'est encore pire sur d'autres outils (j'ai testé), il vaut donc mieux rester sur GG Maps.
 
 On peut apercevoir des plans d'eau non loin du gîte.
-![[LC_BC_P_S.png|500]]
+![[LC_BC_P_S.webp|500]]
 Et ces plans d'eau ne sont visibles qu'en vue satellite, pas en vue "plan GPS". 
 ![[LC_BC_P_P.png|500]]
 Ça aurait pu être ce qu'entendait l'énoncé par : `plan d'eau non visible sur une carte` mais c'est juste une coïncidence.
-![[LC_BC_P_RH.png]]
+![[LC_BC_P_RH.webp]]
 Par contre, à côté du gîte, il y a des photos d'un cours d'eau qui sont localisées à une zone qui ne possède pas d'eau d'après la vue satellite, ce qui est donc une étape encore plus violente que juste pas d'eau sur la vue "Plan GPS".
-![[LC_BC_P_RH2.png]]
+![[LC_BC_P_RH2.webp]]
 Et lorsque l'on suit le chemin, on trouve un village avec une maison à toit rouge sur le bord du village au Nord-Ouest.
 On a longtemps cru que c'était le bon endroit, mais le problème, c'est qu'on n'arrivait pas à trouver de pécheurs.
 
 Après de longues recherches, on a fini par abandonner cet endroit et élargir notre zone.
-![[LC_BC_PT.png]]
+![[LC_BC_PT.webp]]
 On a fini par trouver un autre point d'eau non visible sur la carte, cette fois-ci vraiment en suivant la route. Et il y a encore un village au Nord-Ouest de ce point d'eau.
-![[LC_BC_P_PE.png]]
+![[LC_BC_P_PE.webp]]
 De plus, il y a aussi une maison à toit rouge.
 En lorsque l'on regarde une photo du point d'eau, on aperçoit des personnes qui pêchent, même si c'est avec des épuisettes plutôt qu'un filet. De plus, le point d'eau est entouré de falaises.
-![[LC_BC_P_EAU.png]]
+![[LC_BC_P_EAU.webp]]
 Après une petite vérification, on s'aperçoit que le commentaire parlait bien d'épuisettes, c'est juste la traduction qui n'est pas fidèle.
 ![[LC_BC_P_FT.png]]
 On a donc enfin un point d'eau complètement convaincant.
 
 Maintenant, il faut vérifier les maisons à toit rouge dans le village au Nord-Ouest.
-![[LC_BC_P_2OH.png]]
+![[LC_BC_P_2OH.webp]]
 Au premier abord on en voit une avec un toit bien rouge, et une autre entre le marron et le rouge bordeaux (personnellement, j'ai beaucoup de mal avec la teinte, du coup, on a beaucoup douté).
-![[LC_BC_P_2H.png]]
+![[LC_BC_P_2H.webp]]
 En regardant bien, on en trouve même une autre un tout petit peu plus à l'écart, mais plus proche de la montagne.
 
 Désormais, il ne reste plus qu'à joindre toutes les infos.

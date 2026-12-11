@@ -1,7 +1,20 @@
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
+
+import optimize_images
+
+# python3 generate_activity.py --poids        : rapport de poids du site (taille, marge, images inutilisées)
+# python3 generate_activity.py --sans-images  : génère l'activité sans convertir les images
+if "--poids" in sys.argv:
+    optimize_images.report()
+    sys.exit(0)
+
+# Convertit en WebP les nouveaux PNG lourds des retex (voir optimize_images.py) avant de générer l'activité.
+if "--sans-images" not in sys.argv:
+    optimize_images.optimize()
 
 JOURNAL_PATH = Path("./content/journal")
 PROFILS_PATH = Path("./content/Profil")

@@ -7,7 +7,7 @@ tags:
 ---
 ## Énoncé [1/3]
 >En ==1963==, les Beatles ont lancé la ==première édition== de leurs ==« flexi-disc » de Noël==. Ces éditions limitées, à la fois humoristiques et symbole de la créativité musicale et artistique du groupe, étaient distribuées aux membres du fan club britannique du groupe.
->![[7 Decembre.png]]
+>![[7 Decembre.webp]]
 >Dans le premier flexi-disc, l'un des garçons prend la parole à 4:05 et remercie trois personnes.
 >
 >Quels sont leurs noms de famille ?
@@ -37,7 +37,7 @@ On retrouve donc des remerciements pour : Ann **==Collingham==**, Bettina **==Ro
 >>*Format de réponse :* Paris France
 ## RETEX [2/3]
 On peut retrouver très facilement la bande-annonce en question. Et en la regardant attentivement, on peut voir l'enveloppe au timestamp : 0:43 
-![[7D_env.png|500]]
+![[7D_env.webp|500]]
 On peut voir dessus le tampon : **==Galati==** 2 Tranzit.
 Et après une rapide recherche, c'est une ville de **==Roumanie==**
 ## Énoncé [3/3]
@@ -49,6 +49,6 @@ Et après une rapide recherche, c'est une ville de **==Roumanie==**
 ## RETEX [3/3]
 En cherchant `beatles records 1965 permanent museum` on tombe sur le site du [musée nationnal de Liverpool](https://www.liverpoolmuseums.org.uk/artifact/beatles-third-christmas-record-1965).
 
-![[7D_Museum.png|500]]
+![[7D_Museum.webp|500]]
 
 Et il nous apprend que son numéro d'inventaire est le suivant : **==MLL.2005.41.28==**.

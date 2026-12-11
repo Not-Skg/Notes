@@ -41,7 +41,7 @@ description: RETEX des challenges de la catégorie "Threat Intelligence" du Malt
 Le seul point de départ est un hash SHA256. Pas besoin de récupérer l'échantillon : on regarde d'abord si des sandboxes publiques l'ont déjà analysé. C'est le cas sur ANY.RUN, qui en a une [analyse publique](https://app.any.run/tasks/f0e39539-4067-4f67-a6ed-38cee9f6733a/), classée AsyncRAT et DonutLoader.
 
 L'énoncé nous oriente vers l'arbre des processus (Processes).
-![[MQB_BS1_1.png|700]]
+![[MQB_BS1_1.webp|700]]
 L'échantillon lance, via `cmd.exe`, un faux `OneDrive.exe` placé dans `C:\ProgramData`. Ce faux OneDrive appelle ensuite deux fois `MpCmdRun.exe`, l'outil en ligne de commande de Windows Defender, avec l'option `-AddExclusion` : le dossier `C:\ProgramData` est exclu de l'analyse, et le malware peut y déposer ses exécutables sans être détecté.
 
 Le dossier exclu est donc **==C:\ProgramData==**.
@@ -108,7 +108,7 @@ Le rapport ne montre pas les paramètres de l'appel. Mais on sait depuis la part
 - le hook est installé avec `SetWindowsHookEx(WHKEYBOARDLL, …)` ;
 - `WHKEYBOARDLL` vaut 13 ;
 - la fonction est importée avec `CharSet = CharSet.Auto` : sous Windows, .NET appelle alors la version Unicode de la fonction, `SetWindowsHookExW`, d'où le W.
-![[MQB_BS4_2.png|700]]
+![[MQB_BS4_2.webp|700]]
 
 Il reste à retrouver le nom de la constante qui vaut 13. La [documentation Microsoft de SetWindowsHookExW](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setwindowshookexw) liste les identifiants possibles : 13 correspond à `WH_KEYBOARD_LL`, le hook qui surveille les frappes clavier "bas niveau".
 ![[MQB_BS4_3.png|600]]

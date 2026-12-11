@@ -8,7 +8,7 @@ tags:
 ---
 ## Énoncé [1/2]
 >Il y a un an et quelques jours, une association organisait une remise de prix, et le choix de ce lieu n’était pas anodin.
->![[19 Decembre.png|500]]
+>![[19 Decembre.webp|500]]
 >Sur le site internet de cette association, une image illustre cet héritage. Cette image était destinée à illustrer un ouvrage.
 >
 >Qui est représenté sur l'image et qui est l'auteur de l'ouvrage ?
@@ -17,18 +17,18 @@ tags:
 ## RETEX [1/2]
 Déjà le texte sur la pancarte parle d'une académie et ça a l'air d'être de l'italien.
 Via Google Lens, on trouve la photo suivante quand on se concentre sur la montagne au fond.
-![[19D_Napleds.png|500]]
+![[19D_Napleds.webp|500]]
 On est donc bien en Italie.
 
 Sur la pancarte, il y a ==club & event, ristorante, cocktail bar== de marqué et grâce à tout ça, on peut trouver la localisation exacte de la prise de photo : 
-![[19D_bar.png|500]]
+![[19D_bar.webp|500]]
 
 Maintenant cherchons l'association qui y a tenu une cérémonie vers décembre 2024.
 Vu qu'ils n'ont pas de site, on retrouve leur [insta](https://www.instagram.com/akademiacucina/?hl=fr) et leur [facebook](https://www.facebook.com/akademiacucina/?locale=it_IT)
 Dorks : `site:facebook.com/akademiacucina "Dicembre" 2024`
 Je ne trouve rien via les réseaux, par contre, je trouve un [article](https://www.pozzuolinews24.it/aiost-akademia-cucina-more-consegna-perle-professionisti-ostriche-pozzuoli/) via ce dork : `akademiacucina cerimonia dicembre 2024`. Qui fait mention de ==l’Associazione Italiana Ostricari==.
 
-Sur la page de présentation de leur association sur leur [site](https://associazioneitalianaostricari.it/associazione/) on peut voir cette image : ![[19 Decembre.2.png]]
+Sur la page de présentation de leur association sur leur [site](https://associazioneitalianaostricari.it/associazione/) on peut voir cette image : ![[19 Decembre.2.webp]]
 Via Google Lens, on apprend que la personne sur l'illustration est ==Gaius Sergius Orata==, l'écrivain, c'est ==Sextus Pompeius Festus== ce qui donne le flag : **==Caius Sergius Orata Valerius Maximus==** en français.
 
 ---

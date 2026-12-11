@@ -7,7 +7,7 @@ order: 8
 ---
 
 >Y'a pas à dire ! On est bien tous ensemble non ?
-![[M3_YF.png]]
+![[M3_YF.webp]]
 
 ***Les autres parties du CTF :***
  · | · [[Here we go again]]
@@ -47,7 +47,7 @@ Et le projet de la Veda nous le prouve encore via le document que nous a fourni 
 
 ### RETEX [3/3]
 La seule personne intéressante venant de [STAVROS & LYNCH PARTNERS LTD](https://stavroslynch.com) c'est **==Despina KYPARISSIDOU==**.
-![[Ya foyeaaa-1.png|500]]
+![[Ya foyeaaa-1.webp|500]]
 Et en cherchant un peu ses activités, on découvre qu'elle a fait **==une donation==** de parts entre vivant via la société **==SCI Nicosian Holding==**.
 ![[M3_YF_UP3.png|500]]
 On apprend en lisant le document, que la donataire est **==Gizem Ihanet==**, la fille de Despina Kyparissidou, et que la donation porte sur **==20 parts==**.
@@ -71,7 +71,7 @@ On l'avait déjà trouvé depuis longtemps : **==Crédit Briance & Vienne==**.
 
 ### RETEX [2/2]
 Pareil : **==hxxps://briancevienne.fr==**
-![[M3_YF_GD.png|500]]
+![[M3_YF_GD.webp|500]]
 
 ---
 ## Around the World
@@ -83,7 +83,7 @@ Pareil : **==hxxps://briancevienne.fr==**
 
 ### RETEX [1/6]
 On l'avait déjà trouvé dans la partie `Ecole du Micro D'argent`, le site est :  **==hxxps://datalake.labaurence.fr==**
-![[M3_YF_AW.png|500]]
+![[M3_YF_AW.webp|500]]
 
 ### Énoncé [2/6]
 >Les données sont anonymisées. C'est la moindre des choses pour un datalake de recherche orienté santé.
@@ -141,7 +141,7 @@ On a donc cette forme pour le code-barres : `LABO(6 caracteres) + DATE(8 caracte
 - 8  = chiffre de controle
 
 Pour recalculer le hash patient, on a besoin de la secret.key. En regardant l'historique du projet sur Gitea, on voit une maj ou une clé de test est retiré...
-![[M3_YF_AW4.png|500]]
+![[M3_YF_AW4.webp|500]]
 Et coup de bol, c'est notre secret.key.
 ![[M3_YF_AW5.png|500]]
 Elle vaut `801423438c04143903c48e7a3b8ed0a04dedd58bee66323a86255dbdd53284d2`
@@ -163,7 +163,7 @@ On sait donc maintenant que **==MARION Aurore==**, née le 20/12/1949, qui habit
 
 ### RETEX [4/6]
 On a déjà vu qu'un des profs de Tim est M. **==Lemourat==** et que le fichier qui permet de casser la pseudonymisation c'est **==secret.key==**.
-![[M3_YF_AW6.png|500]]
+![[M3_YF_AW6.webp|500]]
 On peut même le retrouver dans une note de cours.
 ![[M3_YF_AW7.png|500]]
 Il a donc oublié d'utiliser le package **==git-filter-repo==** pour supprimer la secret.key.
@@ -180,12 +180,12 @@ Il a donc oublié d'utiliser le package **==git-filter-repo==** pour supprimer l
 En utilisant la fonction d'exploration, on peut se rendre au siège de la banque Crédit Briance et Vienne.
 ![[M3_YF_AW8.png|500]]
 On peut donc voir la banque et les hommes en costards devant.
-![[M3_YF_AW9.png|500]]
+![[M3_YF_AW9.webp|500]]
 En cliquant sur la **==poubelle==** on peut récupérer un des documents sortis d'une déchiqueteuse.
-![[M3_YF_AW10.png]]
+![[M3_YF_AW10.webp]]
 Au final, une déchiqueteuse, c'est juste une usine à puzzle...
 Avec un peu de temps on peut facilement reconstruire les documents.
-![[M3_YF_AW11.png|500]]
+![[M3_YF_AW11.webp|500]]
 Si besoin, voici [un lien](https://excalidraw.com/#json=rs4aYuKa848spR7UHs_D5,W6aIqoUS3hJ7J0YPKNdC8A) vers le document complet recomposé.
 
 
@@ -209,7 +209,7 @@ On a donc le document référencé **==CBV/PRO/2026-03147==** qui présente un c
 
 ### RETEX [1/4]
 Lorsque l'on essaie de faire une **==simulation de prêt==** sur le site de la banque Crédit Briance & Vienne, un scoring est établi à partir de l **==https://briancevienne.fr/api/v1/score==**
-![[M3_YF_ICS1.png|500]]
+![[M3_YF_ICS1.webp|500]]
 On peut s'en apercevoir en regardant le code source de la page de simulation de prêt.
 ![[M3_YF_ICS2.png|500]]
 
@@ -222,7 +222,7 @@ On peut s'en apercevoir en regardant le code source de la page de simulation de 
 
 ### RETEX [2/4]
 On s'en était déjà aperçu dans la partie `Ecole du micro d'Argent`.
-![[M3_EMA_EPD_GITEA2.png|500]]
+![[M3_EMA_EPD_GITEA2.webp|500]]
 Sur le Gitea : **==hxxps://git.vedamedicaldataschool.eu==**, plus précisément sur le repos `lab-data-pipeline` on peut voir en dernier **==commit==** affectant **==data/resultats_labo.csv==** une correction de valeur a la demande de **==Raoul Reidid==**. On peut identifier le commit via le hash **==1815b2ea38a873d04a1e1a8699b374dd5fc1eb75==** (dispo dans l'URL).
 ![[M3_YF_ICS3.png|500]]
 Les données de H-P.G ont donc bien été modifiés, ce qui explique toutes ses craintes qu'il avait exprimées sur [son site](https://henripierregirolles.wordpress.com/2025/09/23/une-etrange-mention-sur-mon-compte-rendu-de-prise-de-sang/).
@@ -236,7 +236,7 @@ Je ne l'ai pas souvent précisé, mais un bon réflexe lorsque l'on découvre un
 Et lorsqu'on l'analyse, on peut trouver des pages qui sont un peu moins référencer sur son site, et donc plus dur à trouver lorsque l'on ne connait pas leur existence, comme la page **==hxxps://henripierregirolles.wordpress.com/ma-sante/==**.
 ![[M3_YF_ICS5.png|500]]
 Sur cette page, il explique qu'il a rencontré un **==stagiaire==** de **==Labaurence==** qui lui a conseillé de commander des traitements révolutionnaires sur **==medideal24.eu==**, et que ça l'aidera beaucoup pour ses problèmes de santé...
-![[M3_YF_ICS6.png|500]]
+![[M3_YF_ICS6.webp|500]]
 
 On peut trouver des commentaires de H-P.G sur 2 articles de la boutique, probablement les seuls qu'il a achetés.
 Sur [SomniHerb](https://medideal24.eu/product/somniherb-organic-evening-blend-30-sachets/) : 
@@ -250,7 +250,7 @@ Et sur [GlycoNatur](https://medideal24.eu/product/glyconatur-blood-sugar-balance
 >
 ### RETEX [4/4]
 L'arnaque dans laquelle H-P.G est tombé nous rappel fortement ce qui est arrivé à **==sa belle sœur==** **==Christine Daguerran==**, il en avait parlé dans [un article sur son site](https://henripierregirolles.wordpress.com/2024/10/10/ce-que-ma-belle-soeur-a-vecu-cette-annee-et-pourquoi-je-ne-peux-pas-me-taire/)
-![[M3_YF_ICS9.png|500]]
+![[M3_YF_ICS9.webp|500]]
 C'est à n'y rien comprendre, lui pourtant si attentionné sur tout ce qui touche ses données, il n'a pas réussi à voir que Raoul était visible sur une photo dans la page de présentation de la photo... Ce même Raoul qui avait arnaqué sa belle sœur.
 
 ---

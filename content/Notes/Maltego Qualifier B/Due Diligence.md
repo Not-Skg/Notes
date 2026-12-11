@@ -43,7 +43,7 @@ description: RETEX des challenges de la catégorie "Due Diligence" du Maltego Co
 
 ### RETEX
 On ne trouve la société ni au registre britannique (Companies House), ni dans les bases habituelles comme OpenCorporates. Une recherche Google avec le nom exact entre guillemets donne deux résultats utiles. Le premier est un avis paru en 2021 dans The BVI Beacon, un journal des îles Vierges britanniques : la société y est en liquidation volontaire, sous le numéro 2026087. Le second vient d'i-BVI, un service de recherche dans le registre des sociétés des îles Vierges britanniques.
-![[MQB_TCP_1.png|550]]
+![[MQB_TCP_1.webp|550]]
 En cherchant "Cyber Security Falcon" sur i-BVI, on trouve la fiche de la société, avec le même numéro et son ancien nom.
 ![[MQB_TCP_2.png|650]]
 Le flag est donc **==Yoroi_Falcon_Holding_Ltd==**.
@@ -70,7 +70,7 @@ Le flag est donc **==Yoroi_Falcon_Holding_Ltd==**.
 
 ### RETEX
 On cherche un CV de Fred Lerner ailleurs que sur LinkedIn. Beaucoup de dirigeants ont un site à leur nom : on regarde donc ce que la Wayback Machine a archivé sur le domaine `fredlerner.com`. L'onglet "URLs" liste toutes les adresses archivées du domaine, et on n'y trouve qu'un seul PDF : `fredlernercv.pdf`, capturé le 6 septembre 2013.
-![[MQB_THR_1.png|650]]
+![[MQB_THR_1.webp|650]]
 Le document archivé est bien le CV de Fred H. Lerner, le fondateur de MailPix (devenu 1HourPhoto) : il y détaille son parcours chez Ritz Interactive, Kodak Processing Labs ou Berkey Photo. Attention à l'homonyme : un autre Fred Lerner, bibliothécaire et historien, a son site sur `fredlerner.org`.
 
 Le flag est donc **==fredlernercv.pdf==**.
@@ -90,7 +90,7 @@ Le flag est donc **==fredlernercv.pdf==**.
 Le domaine est aujourd'hui parqué et mis en vente : le site d'origine n'existe plus. Pour voir à quoi il ressemblait, on cherche `chubert.fr` dans la Wayback Machine, qui l'a archivé 74 fois entre mai 2013 et avril 2026.
 ![[MQB_TDD_1.png|650]]
 On ouvre par exemple la capture du 21 juillet 2024. C'était le site de CHUBERT Formation, un centre de formation en informatique et en anglais à Vesoul. La mise en page ne se charge plus, mais le pied de page donne directement la réponse : "Fièrement propulsé par WordPress".
-![[MQB_TDD_2.png|600]]
+![[MQB_TDD_2.webp|600]]
 Le code source de la page archivée (clic droit, puis "Afficher le code source de la page") le confirme : la balise `<meta name="generator">` annonce WordPress 6.6, et les fichiers du site sont rangés dans les dossiers `wp-content` et `wp-includes`, propres à WordPress.
 
 Le flag est donc **==Wordpress==**.
@@ -107,7 +107,7 @@ Le flag est donc **==Wordpress==**.
 
 ### RETEX
 La société n'a pas de site web, et elle n'apparaît pas au registre britannique Companies House. Brennan étant un nom irlandais, on cherche du côté de l'Irlande : la société est sur CompanyCheck.ie, qui reprend les données du registre irlandais des sociétés (CRO). C'est bien elle : Brennan Cyber Services Ltd, n° 693811, enregistrée à Bantry, dans le comté de Cork.
-![[MQB_TID_1.png|600]]
+![[MQB_TID_1.webp|600]]
 Les dirigeants ne sont pas affichés gratuitement, mais la fiche donne accès aux comptes annuels déposés au CRO, en PDF et sans compte. Or les comptes d'une petite société sont signés par son directeur : on y lit "Mr Ian Brennan, Director".
 ![[MQB_TID_2.png|500]]
 Le flag est donc **==Ian_Brennan==**.

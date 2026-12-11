@@ -16,7 +16,7 @@ tags:
 >>*You can find the web application here:* `http://MACHINE_IP:5000`
 ## Retex
 Cette fois-ci c'est un site de note qui signe et chiffre chaque action par le système.
-![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/Home_page.png|500]]
+![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/Home_page.webp|500]]
 Mais d'après l'énoncé le système de confiance n'est pas top.
 ![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/Admin.png|500]]
 Déjà, on peut voir que même sans se créer de compte, on peut se connecter au compte admin sans mdp.
@@ -30,7 +30,7 @@ On y comprend donc que ce chall sera consacré au RSA et donc le jeu de public k
 ![[content/Notes/TryHackMe/Love at First Breach 2026/TryHeartMe/Gobuster.png|500]]
 Après un rapide `gobuster` on peut voir qu'il y a pleins de pages existantes, mais plus particulièrement une page "debug".
 
-![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/debug_page.png|500]]
+![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/debug_page.webp|500]]
 On peut y accéder même sans se connecter à un compte donc elle est accessible de l'extérieur.
 On y apprend aussi qu'au lieu d'utiliser de la vraie randomisation, les clés sont générées à partir d'un **seed prévisible basé sur un username**.
 
@@ -118,7 +118,7 @@ print(f"[!] Error: {e}")
 
 Afin de vérifier que le script fonctionne bien, on peut déjà comparer ce qu'il donne avec ce que nous donne le site lors de la création d'un compte : 
 ![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/create_account.png|500]]
-![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/keys.png|500]]
+![[content/Notes/TryHackMe/Love at First Breach 2026/Signed Messages/keys.webp|500]]
 
 Et en vérifiant la signature avec l'ancien message et le compte admin, on a accès au flag : **==THM{PR3D1CT4BL3_S33D5_BR34K_H34RT5}==**
 

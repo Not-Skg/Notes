@@ -16,7 +16,7 @@ tags:
 ## Retex
 Dans un premier temps, trouvons le nom de la personne sur la photo.
 Pour une fois, je ne trouve rien via Google Lens, et Bing non plus. Je passe donc à Yandex et grâce à ce dernier, je trouve la photo complète. 
-![[17 Decembre.2.png]]
+![[17 Decembre.2.webp]]
 Avec la photo, il y a le mot clé ==Dante== qui y est associé.
 Toujours sur Yandex, on trouve un nom : ==Kazuhisa Hashimoto==, vu que sur la photo, ils ont l'air d'être un groupe de musique, on peut donc chercher :`Kazuhisa Hashimoto music band`
 D'après le site [metal-archive](https://www.metal-archives.com/artists/Kazuhisa_Hashimoto/185055), il faisait partie du groupe ==Dante== et était le chanteur. Je comprends donc le mot clé associé avec. Toujours sur ce site en regardant la lineup du groupe, on trouve : 

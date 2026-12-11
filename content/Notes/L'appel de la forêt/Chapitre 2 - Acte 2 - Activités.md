@@ -22,7 +22,7 @@ Nous allons pouvoir nous appuyer dessus pour poursuivre nos recherches dans la s
 > [!challmaker] Tab, Zmondy
 ### Énoncé
 >Vous informez votre coéquipier de vos trouvailles sur Steven Pichon :
->![[LAF_C2_A2_A_PDD_P.png]]
+>![[LAF_C2_A2_A_PDD_P.webp]]
 >
 >Vous décidez de vous concentrer sur ce site web afin de dénicher cette potentielle erreur OPSEC.
 >
@@ -34,15 +34,15 @@ Nous allons pouvoir nous appuyer dessus pour poursuivre nos recherches dans la s
 Pour rappel, dans la dernière partie, nous avions découvert que le catnapper Steven Pichon possédait un blog qui partageait le même certificat SSL que le site into-tacs.shop.
 
 Ce site est donc lié au catnapper et devient notre nouveau pivot principal.
-![[LAF_C2_A2_A_PDD_ITS_A.png]]
+![[LAF_C2_A2_A_PDD_ITS_A.webp]]
 into-tacs.shop promeut les services de l'entreprise into-tacs en "entraînement canin", en "sécurisation de sites" et en "gestion de conflits", tout en promettant discrétion.
 
-![[LAF_C2_A2_A_PDD_ITS_E.png]]
+![[LAF_C2_A2_A_PDD_ITS_E.webp]]
 Trois personnes sont mises en avant sur le site : Martinezi, Morelos et Julietteae. 
 Maître Artaux est mentionné dans la FAQ comme conseiller externe. 
 
 En inspectant les photos de profil de la présentation de l'équipe, on peut s'apercevoir que celle de la membre Julietteae est nommée `emmapoirier1990.png`.
-![[LAF_C2_A2_A_PDD_ITS_J.png]]
+![[LAF_C2_A2_A_PDD_ITS_J.webp]]
 Ce nom de fichier ressemble étrangement à un nom d'utilisateur, on va donc pouvoir pivoter dessus via un outil comme Sherlock ou Maigret.
 ![[LAF_C2_A2_A_PDD_S.png]]
 Un résultat intéressant de ce type d'outil est [le compte X  emmapoirier1990](https://x.com/emmapoirier1990).
@@ -69,7 +69,7 @@ On peut reconnaître Julietteae en photo de profil, et en description : Emma Poi
 >Il faut savoir que pour les challenges "Les Traces de l'Ours" et "La chasse du guépard", nous avons passé beaucoup de temps à chercher la solution et avons fini par trouver un raccourci non prévu par les challmakers. Ce raccourci nous a fait sauter un asset très important pour un challenge ultérieur. Notre méthode, ainsi que ce raccourci, sont explicités dans la partie "Raccourcis Ours et Guépard".
 
 Pour ce challenge, il fallait chercher dans les listes X du compte d'Emma.
-![[LAF_C2_A2_A_TO_XE.png]]
+![[LAF_C2_A2_A_TO_XE.webp]]
 
 Plus précisément dans [les listes dont elle est membre](https://x.com/EmmaPoirier1990/lists/memberships).
 ![[LAF_C2_A2_A_TO_XEL.png]]
@@ -88,7 +88,7 @@ Morelos précise même dans la description de son compte X qu’il est bien More
 Maintenant qu’on a un nouveau nom d’utilisateur pour Morelos, on peut pivoter dessus via un outil comme Sherlock, qui nous permet de trouver son compte 9gag.
 ![[LAF_C2_A2_A_TO_9G.png]]
 Le fait qu’il possède un compte 9gag est cohérent puisqu’il partageait plusieurs posts provenant de 9gag sur son compte X.
-![[LAF_C2_A2_A_TO_XM.png]]
+![[LAF_C2_A2_A_TO_XM.webp]]
 La description de son compte 9gag contient [un lien pastebin](https://pastebin.com/YBwuJjLP).
 ![[LAF_C2_A2_A_TO_D9G.png]]
 
@@ -138,7 +138,7 @@ On remercie donc fortement le support, car apprendre est toujours un plaisir, et
 > [!challmaker] Eldwiin, Tab, Zmondy
 ### Énoncé
 >Hop, vous informez Péhuson de vos de vos avancées, et échangez un peu sur la suite de l'enquête :
->![[LAF_C2_A2_A_AL_P.png]]
+>![[LAF_C2_A2_A_AL_P.webp]]
 >
 >>Quel est le nom de domaine de l'autre site utilisé par ces individus ? 
 >
@@ -153,7 +153,7 @@ Le format du flag sous-entend très clairement qu’on cherche un .onion. Pour 
 Un asset que nous n’avons pas vraiment exploité jusqu’au bout est le compte Twitch de Martinezi. Sur son compte, Martinezi a posté plusieurs vidéos dans lesquelles on peut apercevoir son bureau et d’autres onglets, dont un onglet du gestionnaire de mots de passe KeePass. Nous allons donc pouvoir analyser ces vidéos pour y chercher un indice.
 
 On peut retrouver [dans une de ses vidéos](https://www.twitch.tv/videos/2802852167) un aperçu de l’un de ses mots de passe juste avant qu’il n’ouvre un autre onglet.
-![[LAF_C2_A2_A_AL_LT.png]]
+![[LAF_C2_A2_A_AL_LT.webp]]
 
 Le mot de passe est intitulé "MDP ONION", et le mot de passe en question est `ulysse`.
 ![[LAF_C2_A2_A_AL_FPC.png]]

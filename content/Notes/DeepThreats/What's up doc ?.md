@@ -19,7 +19,7 @@ Prochaine partie : [[Partenaire particulier 1]]
 ## Doctor who
 
 ### Énoncé
-> ![[DT_WUD_DW_E.png]]
+> ![[DT_WUD_DW_E.webp]]
 > Vous savez que le temps vous est compté et que vous devez multiplier vos axes de recherches pour avancer dans votre enquête.
 >
 > Vous cherchez donc maintenant à glaner des informations sur le doctorant qu'Enzo soupçonne.
@@ -42,7 +42,7 @@ Co-encadrement de 3 thèses CIFRE en partenariat avec l'Université Atlantique d
 On vient donc de trouver l'université en question, et dans la partie "Partenaires", de cette page, on peut trouver dans le carrousel, le logo d'UAL (Université Atlantique de Lorient).
 
 On peut trouver assez facilement le site de cette université : https://universite-atlantique-lorient.eu/.
-![[DT_WUD_DW_2.png]]
+![[DT_WUD_DW_2.webp]]
 Et sur le site, 5 laboratoires sont cités : 
 - [LPOA](https://universite-atlantique-lorient.eu/recherche/lpoa.html)
 - [LCMF](https://universite-atlantique-lorient.eu/recherche/lcmf.html)
@@ -57,7 +57,7 @@ Après avoir étudié les 5 descriptions des laboratoires respectifs, nous avons
 Mais ça reste une hypothèse et non une preuve.
 
 L'UAL permet de visualiser le [calendrier des soutenances](https://universite-atlantique-lorient.eu/formation/doctorat/calendrier-theses.html) de thèses, peut-être que Wuan y est répertorié.
-![[DT_WUD_DW_4.png]]
+![[DT_WUD_DW_4.webp]]
 Bingo ! 
 On a donc maintenant accès au titre de sa thèse : 
 `Advanced Underwater Acoustic Propagation Modeling in Heterogeneous Maritime Environments for Low-Observable Naval Platforms`
@@ -68,7 +68,7 @@ On a donc la preuve que Wuan fait ses études à **==UAL==** et son laboratoire 
 ## Wuan upon a time
 
 ### Énoncé
-> ![[DT_WUD_WUAT_E.png]]
+> ![[DT_WUD_WUAT_E.webp]]
 > Vous poursuivez vos investigations sur Wuan. Sa soutenance de thèse est pour bientôt et vous cherchez à comprendre ce qui a pu se passer.
 >
 > Son utilisation du Tributylétain était-elle fortuite par méconnaissance des règles européennes ? Ou s'est-il agi d'un acte délibéré pour retarder l'avancée des recherches ?
@@ -83,7 +83,7 @@ On a donc la preuve que Wuan fait ses études à **==UAL==** et son laboratoire 
 On avait vu dans le dernier challenge que Wuan était originaire du Lianhua, peut-être qu'il a pu intégrer UAL via un partenariat avec une université provenant de ce pays.
 ![[DT_WUD_WUAT_1.png]]
 On peut voir dans les partenariats universitaires de l'UAL la mention de Lianhua University For Marine Sciences (LUMS)
-![[DT_WUD_WUAT_2.png]]
+![[DT_WUD_WUAT_2.webp]]
 
 Ça ne constituerait normalement pas une preuve mais étant donné que Lianhua est un pays imaginaire, et qu'on ne trouvait rien d'autre, on s'est arrêté là pour cette fois.
 
@@ -94,7 +94,7 @@ Sur ce compte, il confirmait dans sa description être originaire du Lianhua, ma
 Son compte Reddit a l'air shadow-ban, il y est noté comme ayant plusieurs contributions mais son compte est vide, et la WBM n'a aucune archive du compte.
 
 Certains outils comme [rosint.dev](https://www.rosint.dev/?u=Wuan_Xijiang) permettent justement de pallier ce cas de figure, et retrouvent les posts non affichés : 
-![[DT_WUD_WUAT_4.png]]
+![[DT_WUD_WUAT_4.webp]]
 On peut donc trouver un post où il précise son parcours académique en citant LUMS.
 
 Wuan est plus difficile à tracer que les autres personnages parce qu'il utilise plusieurs variantes de nom d'utilisateur, il faut donc toujours penser à plusieurs possibilités sur plusieurs réseaux.
@@ -103,7 +103,7 @@ Wuan est plus difficile à tracer que les autres personnages parce qu'il utilise
 ## Pas d'ami comme toi
 
 ### Énoncé
-> ![[DT_WUD_PACT_E.png]]
+> ![[DT_WUD_PACT_E.webp]]
 > Ce Wuan est un mystère. Jusqu'aux incidents de ces derniers mois, il avait donné entière satisfaction. Aux dires de ses collègues, il vit pour ses travaux, passe son temps dans son labo et ne semble pas avoir d'amis en France. Néanmoins, on vous confirme qu'il paraissait tendu ces derniers mois, surtout depuis quelques jours. Et si quelque chose ou quelqu'un dans son environnement avait pu le pousser à nuire à Marinatech ?
 >
 >> Qui semble être la personne la plus influente dans son entourage et pouvez-vous trouver des éléments sur lui comme son adresse mail personnelle par exemple ?
@@ -115,7 +115,7 @@ Wuan est plus difficile à tracer que les autres personnages parce qu'il utilise
 On a passé beaucoup de temps sur ce challenge, essentiellement parce qu'on n'arrivait pas à trouver l'adresse mail. On y a passé tellement de temps que l'on a fini par trouver la réponse du prochain challenge avant de l'avoir débloqué...
 
 On avait trouvé un peu plus tôt un réseau social interne à Lianhua, et vu que Wuan vient de là-bas, il est fort probable qu'il ait un compte sur le réseau.
-![[DT_WUD_PACT_1.png]]
+![[DT_WUD_PACT_1.webp]]
 On peut le retrouver sous le nom d'utilisateur : [OneXI](https://qiao.network/u/OneXI).
 C'est le seul profil de Wuan que nous avions trouvé, aucun autre réseau.
 
@@ -337,7 +337,7 @@ Jérôme, en revanche, est clairement instrumentalisé : Cheryl le tient volonta
 On vient donc de mettre la main sur énormément de réponses, on sait donc aussi quelle est la personne la plus influente autour de Wuan : Zhou Wenjie qui est en quelque sorte son mentor.
 
 On peut même trouver son compte QIAO : https://qiao.network/u/Zhouwenj71
-![[DT_WUD_PACT_2.png]]
+![[DT_WUD_PACT_2.webp]]
 Ce qui nous permet de poser un visage sur un nom, mais à part un post qui fait mention d'une soutenance de thèse d'un jeune doctorant, il n'y a rien de réellement probant.
 
 À partir d'ici, nous avons été bloqués très longtemps, et nous avons fini par en déduire une chose : on a loupé un asset, mais malgré toutes nos recherches, on n'a pas réussi à trouver un autre compte de Wuan ou Zhou.
@@ -364,7 +364,7 @@ On aurait pu aussi faire rebond via la description du [compte Reddit](https://ww
 Bref, revenons au challenge. En lisant les posts de Wuan sur Medium, on peut trouver [un post](https://medium.com/@wuan.xijiang/evolution-prospective-du-lantrium-efdc9bb6fcc2) dans lequel Wuan décrit un homme comme son mentor. 
 ![[DT_WUD_PACT_4.png]]
 Et un lien vers un Google Doc y est référencé comme un article écrit par ce mentor.
-![[DT_WUD_PACT_5.png]]
+![[DT_WUD_PACT_5.webp]]
 À première vue, l'article semble être classique, et il n'y a aucun auteur référencé.
 ![[DT_WUD_PACT_6.png]]
 Mais en demandant l'accès en écriture, une fenêtre s'ouvre et le propriétaire du fichier in extenso celui qui recevra la demande d'accès au fichier en mode écriture si on finit la demande, est référencé comme : zhou.wenj71@gmail.com. 
@@ -375,7 +375,7 @@ On vient donc de trouver la personne la plus importante de l'entourage de Wuan :
 ## Message intime
 
 ### Énoncé
-> ![[DT_WUD_MI_E.png]]
+> ![[DT_WUD_MI_E.webp]]
 > Vous avez pu constater que les lois du Lianhua en matière de sécurité peuvent être très coercitives à l'encontre de ses ressortissants. Wuan avait-il vraiment l'intention de s'approprier la technologie qu'il a développée chez Marinatech au seul profit de son pays ? Se pourrait-il qu'il ait été instrumentalisé voire pire ? Est-il possible qu'il ait laissé un indice permettant de savoir s'il est bien le traître que tout le monde imagine ?
 >
 >> Par quelle phrase termine t-il ce message adressé à un proche ?
@@ -389,7 +389,7 @@ On sait que Wuan est surveillé de près, et j'imagine qu'il le sait aussi.
 On sait aussi que le Lianhua est un pays assez fermé, à l'instar de la Corée du Nord.
 
 On peut donc imaginer qu'il a caché des messages quelque part pour quelqu'un qui lui est cher. En analysant son compte QIAO, on s'aperçoit qu'il cite énormément son père.
-![[DT_WUD_MI_1.png]]
+![[DT_WUD_MI_1.webp]]
 
 Il le porte en haute estime et c'est la personne qui lui donne le mal de pays lorsqu'il est loin de ce dernier.
 Son dernier poste est même intitulé `C'est pour toi, papa.`
@@ -397,7 +397,7 @@ Son dernier poste est même intitulé `C'est pour toi, papa.`
 La stéganographie n'est pas de l'osint, mais pour le coup, ça paraîtrait logique au vu du contexte d'y avoir recours.
 
 On peut utiliser le site aperisolve ou vérifier nous même les données de l'image de son dernier poste.
-![[DT_WUD_MI_2.png]]
+![[DT_WUD_MI_2.webp]]
 Exiftool nous avertit même qu'il y a des choses à la fin des données de l'image.
 `Warning                         : [minor] Trailer data after PNG IEND chunk`
 
@@ -410,18 +410,18 @@ En utilisant binwalk, on peut comprendre qu'un ZIP se cache derrière les donné
 On peut extraire ce zip mais il est chiffré, il nous faut donc la réponse à la question précédente.
 
 D'après le wiki du Lianhua, Haidong est une ville portuaire du pays.
-![[DT_WUD_MI_5.png]]
+![[DT_WUD_MI_5.webp]]
 
 Et cette ville possède [une page](https://lianhua.wiki/page/haidong-hai-dong) dans le wiki.
-![[DT_WUD_MI_6.png]]
+![[DT_WUD_MI_6.webp]]
 Sur cette page on peut voir une photo du plus vieux ferry de Haidong.
-![[DT_WUD_MI_7.png]]
+![[DT_WUD_MI_7.webp]]
 Et le ferry possède un nom, inscrit sur la coque, et en le traduisant on obtient : "Lotus bleu", ce doit être le mot de passe que l'on cherche.
 
 On peut donc dès à présent dezipper le dossier : 
 ![[DT_WUD_MI_8.png]]
 Puis l'afficher : 
-![[DT_WUD_MI_9.png]]
+![[DT_WUD_MI_9.webp]]
 Le fichier txt caché dans ce zip se termine par **==你深愛的兒子==**.
 Et voici la traduction de ce fichier : 
 

@@ -7,7 +7,7 @@ order: 5
 ---
 
 >C'est du Erasmus !
-![[M3_EMA.png]]
+![[M3_EMA.webp]]
 
 ***Les autres parties du CTF :***
  · | · [[Here we go again]]
@@ -50,7 +50,7 @@ Et ce programme dure **==2 mois==**.
 
 ### RETEX
 Pour ce challenge, nous avons choisi d'interroger Lidia Podkrajšek, la fondatrice et directrice de Veda Medical School.
-![[M3_EMA_TT_LP_1.png|500]]
+![[M3_EMA_TT_LP_1.webp|500]]
 Nous nous sommes donc faits passer pour un policier local, en expliquant que l'on venait sous la demande de Ludvik Ogrizek.
 ![[M3_EMA_TT_LP_2.png|500]]
 En discutant avec on s'aperçoit que **==Ludvik Ogrizek==** lui avait forcé la main pour ajouter Raoul dans l'équipe pédagogique. On essaie donc de lui soutirer plus d'information en lui faisant croire que c'est parce que Ludvik pourrait être en dangers à cause de Raoul.
@@ -71,7 +71,7 @@ Plus précisément, il a été embauché le 15 septembre dernier.
 Le footer du site de l'école possède un lien vers le portail étudiant.
 ![[M3_EMA_EPD_SP1.png|500]]
 Ça nous redirige vers **==hxxps://student.vedamedicaldataschool.eu==**, qui nous donne accès à la liste de tous les étudiants par générations, avec leurs réseaux sociaux associés.
-![[M3_EMA_EPD_SP2.png|500]]
+![[M3_EMA_EPD_SP2.webp|500]]
 
 On a perdu beaucoup de temps sur ce challenge. On avait du mal à trouver l'étudiant qui "sort du lot", on ne comprenait pas si c'était dû au fait qu'il a un nom spécifique, un certain nombre de réseaux sociaux ou une activité spécifique. On a donc analysé tous les comptes à dispositions.
 En voici un aperçu :
@@ -84,14 +84,14 @@ Voici une petite liste (non exhaustive) des profils qui nous ont fait douter :
 - Tamás Péter - messages suspects sur X
   ![[M3_EMA_EPD_TP.png|500]]
 - Matej Horvat - possède un guide touristique de l'île de Skye
-  ![[M3_EMA_EPD_MH.png|500]]
+  ![[M3_EMA_EPD_MH.webp|500]]
 
 Pendant un moment, on avait même l'impression que la OZ se moquait de nous à travers certains posts comme celui-ci.
-![[M3_EMA_EPD_JOKE.png]]
+![[M3_EMA_EPD_JOKE.webp]]
 
 Mais au final, le profil qui était celui attendu était celui de **==Thimothé Valleurant==** alias **==timtheboss==** sur **==Mastodon==**.
 
-![[M3_EMA_EPD_TV.png|500]]
+![[M3_EMA_EPD_TV.webp|500]]
 Il sort du lot parce qu'il nous apprend qu'un stage dans un labo est en cours, qu'il implique d'autres étudiants de la Veda, et qu'il a pour mentor un certain R.
 
 
@@ -115,7 +115,7 @@ En revérifiant les sous-domaines liés au site de la Veda, on en trouve un que 
 On a de la chance, ce Gitea est public, on parvient donc à retrouver le compte de Thimothé.
 ![[M3_EMA_EPD_GITEA.png|500]]
 On arrive donc à trouver le lieu du stage en se baladant un peu dans ses REPOS : Labaurence.
-![[M3_EMA_EPD_GITEA2.png|500]]
+![[M3_EMA_EPD_GITEA2.webp|500]]
 
 On va donc essayer de creuser un peu plus via leur site : hxxps://labaurence.fr
 ![[M3_EMA_EPD_LAB.png|500]]

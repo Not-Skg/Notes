@@ -27,7 +27,7 @@ Cet outil va nous permettre de tracer des lignes d'un nombre de kilomètres déf
 
 Vu qu'on parle d'une fugue de la part des lutins, on va partir du principe que notre point de départ, c'est le bureau officiel du père noël c'est [ici](https://www.google.com/maps/place/Santa+Claus+Office/@66.5442717,25.8427471,16.58z/data=!4m14!1m7!3m6!1s0x442b4e7e543e9979:0xd7f9b9e4341d7ed3!2sVillage+du+Père+Noël!8m2!3d66.5441465!4d25.8474678!16s%2Fm%2F026b3cp!3m5!1s0x442b4e7feaec782d:0xc8d2f43ead0feab9!8m2!3d66.5434901!4d25.8479321!16s%2Fg%2F1thw592f?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D). 
 
-En utilisant Rhinomap on a donc un chemin : ![[18 Decembre.png]]
+En utilisant Rhinomap on a donc un chemin : ![[18 Decembre.webp]]
 
 On passe donc par les trois grandes villes suivantes : **==Edinburgh Amsterdam Aix-en-Provence==**
 
