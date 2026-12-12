@@ -4451,8 +4451,26 @@
       "autre": 0
     }
   },
+  "2026-12-12": {
+    "count": 8,
+    "activités": [
+      "Resolve — Dead Man's Switch · OPERATION SOLARIUM · UK Osint",
+      "Resolve — The Safehouse · OPERATION SOLARIUM · UK Osint",
+      "Resolve — The Burner · OPERATION SOLARIUM · UK Osint",
+      "Resolve — The Archivist · OPERATION SOLARIUM · UK Osint",
+      "Resolve — The Target File · OPERATION SOLARIUM · UK Osint",
+      "Resolve — [SIDE-QUEST] – Production Value · OPERATION SOLARIUM · UK Osint",
+      "Resolve — The Feed · OPERATION SOLARIUM · UK Osint",
+      "Resolve — Digital Drop · OPERATION SOLARIUM · UK Osint"
+    ],
+    "stats": {
+      "resolve": 8,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1229,
+    "resolve": 1237,
     "retex": 330,
     "autre": 83
   },
