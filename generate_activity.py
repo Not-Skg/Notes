@@ -1,6 +1,7 @@
 import json
 import re
 import sys
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -12,10 +13,6 @@ import optimize_images
 if "--poids" in sys.argv:
     optimize_images.report()
     sys.exit(0)
-
-# Convertit en WebP les nouveaux PNG lourds des retex (voir optimize_images.py) avant de générer l'activité.
-if "--sans-images" not in sys.argv:
-    optimize_images.optimize(verbose="--i" in sys.argv)
 
 JOURNAL_PATH = Path("./content/journal")
 PROFILS_PATH = Path("./content/Profil")
@@ -124,19 +121,93 @@ data["__assets__"] = {
 ctf_periods = load_ctf_periods()
 data["__ctf_periods__"] = ctf_periods
 
+# Photo de l'état précédent (avant d'écraser le fichier) pour afficher ce qui a changé.
+previous = None
+previous_time = None
+if OUTPUT.exists():
+    try:
+        previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
+        previous_time = OUTPUT.stat().st_mtime
+    except (json.JSONDecodeError, OSError):
+        previous = None
+
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 with OUTPUT.open("w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
 
+
+def day_keys(d: dict) -> list[str]:
+    return [k for k in d if not k.startswith("__")]
+
+
+def delta(new: int, old) -> str:
+    """Variation colorée : +N en vert, -N en rouge, ±0 en gris, tiret s'il n'y a pas d'état précédent."""
+    st = optimize_images.style
+    if old is None:
+        return st("—", "2")
+    diff = new - old
+    if diff > 0:
+        return st(f"+{diff}", "1", "32")
+    if diff < 0:
+        return st(str(diff), "1", "31")
+    return st("±0", "2")
+
+
+old_totals = (previous or {}).get("__totaux__", {})
+old_assets = (previous or {}).get("__assets__", {})
+rows = [
+    ("Jours actifs", len(day_keys(data)), len(day_keys(previous)) if previous else None),
+    ("Resolve", totaux["resolve"], old_totals.get("resolve") if previous else None),
+    ("RETEX", totaux["retex"], old_totals.get("retex") if previous else None),
+    ("Autre", totaux["autre"], old_totals.get("autre") if previous else None),
+    ("Profils", profil_count, old_assets.get("profils") if previous else None),
+    ("Badges", badge_count, old_assets.get("badges") if previous else None),
+    ("Périodes de CTF", len(ctf_periods), len((previous or {}).get("__ctf_periods__", [])) if previous else None),
+]
+
 optimize_images.title("Activité")
-optimize_images.ok(f"{optimize_images.strong(len([k for k in data.keys() if not k.startswith('__')]))} jours générés")
-optimize_images.ok(
-    f"Resolve {optimize_images.strong(totaux['resolve'])} · "
-    f"RETEX {optimize_images.strong(totaux['retex'])} · "
-    f"Autre {optimize_images.strong(totaux['autre'])}"
-)
-optimize_images.ok(
-    f"{optimize_images.strong(profil_count)} profils · {optimize_images.strong(badge_count)} badges"
-)
-optimize_images.ok(f"{optimize_images.strong(len(ctf_periods))} période(s) de CTF")
+if previous_time:
+    since = time.strftime("%d/%m à %H:%M", time.localtime(previous_time))
+    print(f"  {optimize_images.dim('Comparé au lancement précédent (' + since + ')')}")
+else:
+    print(f"  {optimize_images.dim('Premier lancement : pas de comparaison possible')}")
+print()
+label_width = max(len(label) for label, _, _ in rows)
+for label, new, old in rows:
+    print(f"  {label:<{label_width}}  {optimize_images.strong(f'{new:>6}')}  {delta(new, old)}")
+
+# Détail jour par jour de ce qui a changé (nouvelles activités ou notes modifiées).
+if previous:
+    st = optimize_images.style
+    changes = []
+    for date in sorted(day_keys(data), reverse=True):
+        new_stats = data[date]["stats"]
+        old_stats = previous.get(date, {}).get("stats", {"resolve": 0, "retex": 0, "autre": 0})
+        diffs = {k: new_stats[k] - old_stats.get(k, 0) for k in ("resolve", "retex", "autre")}
+        if any(diffs.values()):
+            changes.append((date, diffs))
+    removed = [d for d in day_keys(previous) if d not in data]
+
+    if not changes and not removed:
+        print(f"\n  {optimize_images.dim('Aucun changement depuis le lancement précédent')}")
+    else:
+        optimize_images.title("Nouveautés")
+        colors = {"resolve": ("Resolve", "38;5;180"), "retex": ("RETEX", "38;5;208"), "autre": ("Autre", "2")}
+        for date, diffs in changes[:8]:
+            parts = []
+            for key, value in diffs.items():
+                if value:
+                    name, code = colors[key]
+                    sign = f"+{value}" if value > 0 else str(value)
+                    parts.append(st(f"{sign} {name}", code))
+            print(f"  {optimize_images.dim(date)}  {'  '.join(parts)}")
+        if len(changes) > 8:
+            print(f"  {optimize_images.dim('… et ' + str(len(changes) - 8) + ' autre(s) jour(s)')}")
+        for date in sorted(removed, reverse=True)[:5]:
+            print(f"  {optimize_images.dim(date)}  {st('journal supprimé', '31')}")
+
+# Convertit en WebP les nouveaux PNG lourds des retex (voir optimize_images.py).
+# Affiché après l'activité : c'est elle qu'on regarde en premier.
+if "--sans-images" not in sys.argv:
+    optimize_images.optimize(verbose="--i" in sys.argv)
 print()

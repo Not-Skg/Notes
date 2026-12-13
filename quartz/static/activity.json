@@ -4452,8 +4452,9 @@
     }
   },
   "2026-12-12": {
-    "count": 8,
+    "count": 9,
     "activités": [
+      "Resolve — The Email · OSINTNewsletter · OSINTNewsletter",
       "Resolve — Dead Man's Switch · OPERATION SOLARIUM · UK Osint",
       "Resolve — The Safehouse · OPERATION SOLARIUM · UK Osint",
       "Resolve — The Burner · OPERATION SOLARIUM · UK Osint",
@@ -4464,14 +4465,37 @@
       "Resolve — Digital Drop · OPERATION SOLARIUM · UK Osint"
     ],
     "stats": {
-      "resolve": 8,
+      "resolve": 9,
       "retex": 0,
       "autre": 0
     }
   },
+  "2026-12-13": {
+    "count": 13,
+    "activités": [
+      "Resolve — Péchou · VOYAGE-VOYAGE - VOYAGE-VOYAGE · Osint-FR",
+      "Resolve — condo · VOYAGE-VOYAGE - VOYAGE-VOYAGE · Osint-FR",
+      "Resolve — dong · VOYAGE-VOYAGE - VOYAGE-VOYAGE · Osint-FR",
+      "Retex — 13 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 12 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 11 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 10 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 9 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 8 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 7 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — Room Without Coordinates · OSINT · YouArePlayer",
+      "Resolve — 12 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 13 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 6,
+      "retex": 7,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1237,
-    "retex": 330,
+    "resolve": 1244,
+    "retex": 337,
     "autre": 83
   },
   "__assets__": {

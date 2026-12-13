@@ -25,7 +25,7 @@ PlatformProfiles.afterDOMLoaded = `
           description: "Challenges plus réalistes et plus poussés.",
           url: "https://ctf.challenge-osint.fr/user?id=56ab7c5e-6110-4d86-b4c0-6270ffa88f15",
           logo: "./Logo/osintfr.png",
-          rank: "12ᵉ",
+          rank: "11ᵉ",
         },
         {
           name: "IsFred",

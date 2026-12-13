@@ -11,11 +11,18 @@ L'Advent Of Osint d'[OSINT4Fun](https://www.osint4fun.eu/) revient pour une 4ᵉ
 
 Comme [[Advent Of Osint 2025|l'an dernier]], je publie mes retex au fil des jours. Les solutions officielles sont aussi disponibles en vidéo sur la chaîne YouTube [Krowz](https://www.youtube.com/@krowz_).
 
-| Jour                             | Challmaker  | Mon classement         |
-| -------------------------------- | ----------- | ---------------------- |
-| [[01 December 2026\|1 Décembre]] | OSINT4FUN   | 59ᵉ                    |
-| [[02 December 2026\|2 Décembre]] | Tacosint    | 56ᵉ                    |
-| [[03 December 2026\|3 Décembre]] | OSINT4FUN   | **1ᵉʳ** (First Blood)  |
-| [[04 December 2026\|4 Décembre]] | ONARP       | 13ᵉ                    |
-| [[05 December 2026\|5 Décembre]] | OSINT4FUN   | 15ᵉ                    |
-| [[06 December 2026\|6 Décembre]] | Foxanthrope | 9ᵉ                     |
+| Jour                              | Sortie (UTC+1) | Difficulté | Challmaker  | Mon classement        |
+| --------------------------------- | -------------- | ---------- | ----------- | --------------------- |
+| [[01 December 2026\|1 Décembre]]  | 1 déc., 13h30  | Facile     | OSINT4FUN   | 59ᵉ                   |
+| [[02 December 2026\|2 Décembre]]  | 2 déc., 14h30  | Facile     | Tacosint    | 56ᵉ                   |
+| [[03 December 2026\|3 Décembre]]  | 3 déc., 15h30  | Facile     | OSINT4FUN   | **1ᵉʳ** (First Blood) |
+| [[04 December 2026\|4 Décembre]]  | 4 déc., 16h30  | Facile     | ONARP       | 13ᵉ                   |
+| [[05 December 2026\|5 Décembre]]  | 5 déc., 17h30  | Facile     | OSINT4FUN   | 15ᵉ                   |
+| [[06 December 2026\|6 Décembre]]  | 6 déc., 18h30  | Facile     | Foxanthrope | 9ᵉ                    |
+| [[07 December 2026\|7 Décembre]]  | 7 déc., 19h30  | Facile     | Oscar Zulu  | 9ᵉ                    |
+| [[08 December 2026\|8 Décembre]]  | 8 déc., 20h30  | Moyen      | OSINT4FUN   | 16ᵉ                   |
+| [[09 December 2026\|9 Décembre]]  | 9 déc., 21h30  | Moyen      | OSINT4FUN   | 2ᵉ                    |
+| [[10 December 2026\|10 Décembre]] | 10 déc., 22h30 | Moyen      | OSINT4FUN   | 2ᵉ                    |
+| [[11 December 2026\|11 Décembre]] | 11 déc., 23h30 | Moyen      | OSINT4FUN   | 8ᵉ                    |
+| [[12 December 2026\|12 Décembre]] | 12 déc., 00h30 | Difficile  | OSINT-FR    | 80ᵉ                   |
+| [[13 December 2026\|13 Décembre]] | 13 déc., 01h30 | Moyen      | Oscar Zulu  | 3ᵉ                    |
