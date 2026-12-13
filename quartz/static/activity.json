@@ -4471,8 +4471,9 @@
     }
   },
   "2026-12-13": {
-    "count": 13,
+    "count": 14,
     "activités": [
+      "Resolve — The Takeoff · OSINT · OSINT Industries",
       "Resolve — Péchou · VOYAGE-VOYAGE - VOYAGE-VOYAGE · Osint-FR",
       "Resolve — condo · VOYAGE-VOYAGE - VOYAGE-VOYAGE · Osint-FR",
       "Resolve — dong · VOYAGE-VOYAGE - VOYAGE-VOYAGE · Osint-FR",
@@ -4488,13 +4489,13 @@
       "Resolve — 13 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 6,
+      "resolve": 7,
       "retex": 7,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1244,
+    "resolve": 1245,
     "retex": 337,
     "autre": 83
   },
