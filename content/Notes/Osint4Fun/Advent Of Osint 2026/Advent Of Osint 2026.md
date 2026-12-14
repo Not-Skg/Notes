@@ -26,3 +26,4 @@ Comme [[Advent Of Osint 2025|l'an dernier]], je publie mes retex au fil des jour
 | [[11 December 2026\|11 Décembre]] | 11 déc., 23h30 | Moyen      | OSINT4FUN   | 8ᵉ                    |
 | [[12 December 2026\|12 Décembre]] | 12 déc., 00h30 | Difficile  | OSINT-FR    | 80ᵉ                   |
 | [[13 December 2026\|13 Décembre]] | 13 déc., 01h30 | Moyen      | Oscar Zulu  | 3ᵉ                    |
+| [[14 December 2026\|14 Décembre]] | 14 déc., 02h30 | Moyen      | OSINT-FR    | 2ᵉ                    |

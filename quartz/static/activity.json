@@ -4495,19 +4495,25 @@
     }
   },
   "2026-12-14": {
-    "count": 1,
+    "count": 7,
     "activités": [
+      "Resolve — Hardware Pivot · OPERATION HORISON · UK Osint",
+      "Resolve — The Failed Scrub · OPERATION HORISON · UK Osint",
+      "Resolve — The Scenic Route · OPERATION HORISON · UK Osint",
+      "Resolve — Low and Slow · OPERATION HORISON · UK Osint",
+      "Resolve — Operation Horizon · OPERATION HORISON · UK Osint",
+      "Retex — 14 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — 14 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 1,
-      "retex": 0,
+      "resolve": 6,
+      "retex": 1,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1246,
-    "retex": 337,
+    "resolve": 1251,
+    "retex": 338,
     "autre": 83
   },
   "__assets__": {
