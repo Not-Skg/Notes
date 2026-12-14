@@ -4494,8 +4494,19 @@
       "autre": 0
     }
   },
+  "2026-12-14": {
+    "count": 1,
+    "activités": [
+      "Resolve — 14 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 1,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1245,
+    "resolve": 1246,
     "retex": 337,
     "autre": 83
   },
