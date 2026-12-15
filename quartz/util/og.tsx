@@ -191,9 +191,11 @@ export type WatermarkInfo = {
   height: number
   opacity: number
   round: boolean
-  tier: "cover" | "platform"
+  tier: "cover" | "badge"
 }
 
+// Recurring platforms (from "Mes plateformes" / PlatformProfiles.tsx),
+// matched against the series' top-level folder name.
 const PLATFORM_LOGOS: Record<string, string> = {
   ukosint: "uko.png",
   tryhackme: "tryhackme.png",
@@ -205,6 +207,23 @@ const PLATFORM_LOGOS: Record<string, string> = {
   youareplayer: "yap.png",
   osintindustries: "osint_industries.png",
   osintnewsletter: "onl.png",
+}
+
+// One-off CTF events (from the "🏆 CTF & Investigations OSINT" section of
+// the activity journal / heatmap.js's `ctfResults`), also matched against
+// the series' top-level folder name. Kept in sync by hand with heatmap.js —
+// add an entry here whenever a new event gets its own Logo_CTF badge.
+const CTF_EVENT_LOGOS: Record<string, string> = {
+  "404ctf": "L_404.png",
+  "maltegoqualifierb": "M_Q.png",
+  "percelefrontnumeriquev2": "L_PLF.png",
+  "opérationculot": "L_OPC.png",
+  "deepthreats": "L_DT.png",
+  "l'appeldelaforêt": "L_AF.png",
+  "lecairenidd'espions": "L_LCS.png",
+  "medileak3": "L_M3.png",
+  "bleuetdefrancev5": "L_BV5.png",
+  "bellatrixorion26": "L_BO.png",
 }
 
 function normalizePlatformKey(name: string): string {
@@ -283,39 +302,54 @@ export async function resolveWatermark(
     }
   }
 
-  // Tier 2: platform logo, matched from the series' top-level folder name
+  // Tiers 2 & 3 both resolve to a small square-ish badge (CTF event logo,
+  // then recurring platform logo), displayed the same way.
+  const loadBadge = async (folder: string, file: string): Promise<WatermarkInfo | undefined> => {
+    try {
+      const buf = await fs.readFile(path.join(contentDir, folder, file))
+      const meta = await sharp(buf).metadata()
+      const w = meta.width ?? 1
+      const h = meta.height ?? 1
+      const longSide = 220
+      const scale = longSide / Math.max(w, h)
+      const ratio = w / h
+      return {
+        src: toDataUri(buf, file),
+        width: Math.round(w * scale),
+        height: Math.round(h * scale),
+        opacity: 0.14,
+        round: ratio > 0.85 && ratio < 1.15,
+        tier: "badge",
+      }
+    } catch (err) {
+      console.warn(styleText("yellow", `\nWarning: badge "${folder}/${file}" could not be read`))
+      return undefined
+    }
+  }
+
   if (relativePath) {
     const segments = relativePath.split("/")
     segments.pop() // drop the filename
     if (segments[0] === "Notes") segments.shift()
     const seriesRoot = segments[0]
-    const logoFile = seriesRoot ? PLATFORM_LOGOS[normalizePlatformKey(seriesRoot)] : undefined
-    if (logoFile) {
-      try {
-        const buf = await fs.readFile(path.join(contentDir, "Logo", logoFile))
-        const meta = await sharp(buf).metadata()
-        const w = meta.width ?? 1
-        const h = meta.height ?? 1
-        const longSide = 220
-        const scale = longSide / Math.max(w, h)
-        const ratio = w / h
-        return {
-          src: toDataUri(buf, logoFile),
-          width: Math.round(w * scale),
-          height: Math.round(h * scale),
-          opacity: 0.14,
-          round: ratio > 0.85 && ratio < 1.15,
-          tier: "platform",
-        }
-      } catch (err) {
-        console.warn(
-          styleText("yellow", `\nWarning: platform logo "${logoFile}" could not be read`),
-        )
-      }
+    const key = seriesRoot ? normalizePlatformKey(seriesRoot) : undefined
+
+    // Tier 2: logo of the specific CTF event, if this series has one
+    const ctfLogoFile = key ? CTF_EVENT_LOGOS[key] : undefined
+    if (ctfLogoFile) {
+      const badge = await loadBadge("Logo_CTF", ctfLogoFile)
+      if (badge) return badge
+    }
+
+    // Tier 3: logo of the recurring platform hosting this series
+    const platformLogoFile = key ? PLATFORM_LOGOS[key] : undefined
+    if (platformLogoFile) {
+      const badge = await loadBadge("Logo", platformLogoFile)
+      if (badge) return badge
     }
   }
 
-  // Tier 3: no match — caller falls back to the generic site icon
+  // Tier 4: no match — caller falls back to the generic site icon
   return undefined
 }
 
@@ -419,7 +453,7 @@ export const defaultImage: SocialImageOptions["imageStructure"] = ({
           height: 260,
           opacity: 0.05,
           round: true,
-          tier: "platform",
+          tier: "badge",
         } as const)
       : undefined)
 
