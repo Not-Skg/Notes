@@ -7,6 +7,7 @@ tags:
   - Cheatsheet
   - overpassturbo
 description: Petit cours / Cheetsheat sur l'utilisation d'Overpass Turbo
+cover: _cover_overpass.png
 ---
 <div class="toolbox-banner toolbox-banner--stack">
 <img src="./Overpass_banner.webp" alt="" class="toolbox-banner-img" width="1600" height="533" style="aspect-ratio:3/1;object-fit:cover" />

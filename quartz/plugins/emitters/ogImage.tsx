@@ -2,7 +2,17 @@ import { QuartzEmitterPlugin } from "../types"
 import { i18n } from "../../i18n"
 import { unescapeHTML } from "../../util/escape"
 import { FullSlug, getFileExtension, isAbsoluteURL, joinSegments, QUARTZ } from "../../util/path"
-import { ImageOptions, SocialImageOptions, defaultImage, getSatoriFonts } from "../../util/og"
+import {
+  ImageOptions,
+  SocialImageOptions,
+  defaultImage,
+  getSatoriFonts,
+  getAccent,
+  resolveWatermark,
+  tagsImage,
+  WatermarkInfo,
+} from "../../util/og"
+import { getFontSpecificationName } from "../../util/theme"
 import sharp from "sharp"
 import satori, { SatoriOptions } from "satori"
 import { loadEmoji, getIconCode } from "../../util/emoji"
@@ -26,10 +36,10 @@ const defaultOptions: SocialImageOptions = {
  * @param opts options for generating image
  */
 async function generateSocialImage(
-  { cfg, description, fonts, title, fileData }: ImageOptions,
+  { cfg, description, fonts, title, fileData, watermark }: ImageOptions,
   userOpts: SocialImageOptions,
 ): Promise<Readable> {
-  const { width, height } = userOpts
+  const { width, height, colorScheme } = userOpts
   const iconPath = joinSegments(QUARTZ, "static", "icon.png")
   let iconBase64: string | undefined = undefined
   try {
@@ -47,9 +57,10 @@ async function generateSocialImage(
     fonts,
     fileData,
     iconBase64,
+    watermark,
   })
 
-  const svg = await satori(imageComponent, {
+  const satoriOpts: SatoriOptions = {
     width,
     height,
     fonts,
@@ -60,9 +71,46 @@ async function generateSocialImage(
 
       return languageCode
     },
-  })
+  }
 
-  return sharp(Buffer.from(svg)).webp({ quality: 40 })
+  const svg = await satori(imageComponent, satoriOpts)
+  const mainBuffer = await sharp(Buffer.from(svg)).png().toBuffer()
+
+  // Tag pills are rendered as their own satori document and composited on
+  // top with sharp: satori (both the pinned 0.19.1 and newer releases)
+  // silently drops the last child of this flex group when it's rendered
+  // inside the card's own deeply-nested tree.
+  const tags: string[] = (fileData.frontmatter?.tags ?? []).slice(0, 3)
+  if (tags.length === 0) {
+    return sharp(mainBuffer).webp({ quality: 40 })
+  }
+
+  const accent = getAccent(fileData.relativePath as string | undefined, cfg, colorScheme)
+  const bodyFont = getFontSpecificationName(cfg.theme.typography.body)
+  const tagsSvg = await satori(tagsImage(tags, accent, bodyFont), {
+    width: Math.round(width * (700 / 1200)),
+    height: Math.round(height * (60 / 630)),
+    fonts,
+  })
+  const { data: tagsRaw, info: tagsInfo } = await sharp(Buffer.from(tagsSvg))
+    .trim()
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true })
+
+  const rightPadding = Math.round(width * (80 / 1200))
+  const tagsY = Math.round(height * (547 / 630))
+
+  return sharp(mainBuffer)
+    .composite([
+      {
+        input: tagsRaw,
+        raw: { width: tagsInfo.width, height: tagsInfo.height, channels: 4 },
+        left: Math.max(0, width - rightPadding - tagsInfo.width),
+        top: tagsY,
+      },
+    ])
+    .webp({ quality: 40 })
 }
 
 async function processOgImage(
@@ -81,6 +129,8 @@ async function processOgImage(
     fileData.frontmatter?.description ??
     unescapeHTML(fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description)
 
+  const watermark: WatermarkInfo | undefined = await resolveWatermark(ctx.argv.directory, fileData)
+
   const stream = await generateSocialImage(
     {
       title,
@@ -88,6 +138,7 @@ async function processOgImage(
       fonts,
       cfg,
       fileData,
+      watermark,
     },
     fullOptions,
   )

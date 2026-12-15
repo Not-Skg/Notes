@@ -6,6 +6,7 @@ tags:
   - CTF
   - TraceLabs
 description: Comment bien débuter l'initiative et faire avancer l'enquête au mieux.
+cover: _cover_tracelabs.png
 ---
 <div class="toolbox-banner toolbox-banner--stack">
 <img src="./TraceLabs_banner.webp" alt="" class="toolbox-banner-img" width="1308" height="498" style="aspect-ratio:2.63/1;object-fit:cover" />
