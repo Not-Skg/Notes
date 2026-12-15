@@ -4497,11 +4497,11 @@
   "2026-12-14": {
     "count": 7,
     "activités": [
-      "Resolve — Hardware Pivot · OPERATION HORISON · UK Osint",
-      "Resolve — The Failed Scrub · OPERATION HORISON · UK Osint",
-      "Resolve — The Scenic Route · OPERATION HORISON · UK Osint",
-      "Resolve — Low and Slow · OPERATION HORISON · UK Osint",
-      "Resolve — Operation Horizon · OPERATION HORISON · UK Osint",
+      "Resolve — Hardware Pivot · OPERATION HORIZON · UK Osint",
+      "Resolve — The Failed Scrub · OPERATION HORIZON · UK Osint",
+      "Resolve — The Scenic Route · OPERATION HORIZON · UK Osint",
+      "Resolve — Low and Slow · OPERATION HORIZON · UK Osint",
+      "Resolve — Operation Horizon · OPERATION HORIZON · UK Osint",
       "Retex — 14 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — 14 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
@@ -4511,9 +4511,26 @@
       "autre": 0
     }
   },
+  "2026-12-15": {
+    "count": 7,
+    "activités": [
+      "Retex — Hardware Pivot · OPERATION HORIZON · UK Osint",
+      "Retex — The Failed Scrub · OPERATION HORIZON · UK Osint",
+      "Retex — The Scenic Route · OPERATION HORIZON · UK Osint",
+      "Retex — Low and Slow · OPERATION HORIZON · UK Osint",
+      "Retex — Operation Horizon · OPERATION HORIZON · UK Osint",
+      "Retex — 15 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 15 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 1,
+      "retex": 6,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1251,
-    "retex": 338,
+    "resolve": 1252,
+    "retex": 344,
     "autre": 83
   },
   "__assets__": {
