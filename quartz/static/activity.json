@@ -4512,8 +4512,10 @@
     }
   },
   "2026-12-15": {
-    "count": 7,
+    "count": 9,
     "activités": [
+      "Resolve — The Shadows · OSINT · Osint Industries",
+      "Resolve — THE BACKTRACK · OSINT · Osint Industries",
       "Retex — Hardware Pivot · OPERATION HORIZON · UK Osint",
       "Retex — The Failed Scrub · OPERATION HORIZON · UK Osint",
       "Retex — The Scenic Route · OPERATION HORIZON · UK Osint",
@@ -4523,13 +4525,13 @@
       "Resolve — 15 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 1,
+      "resolve": 3,
       "retex": 6,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1252,
+    "resolve": 1254,
     "retex": 344,
     "autre": 83
   },
