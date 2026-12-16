@@ -3,6 +3,7 @@ title: 8 Décembre
 tags:
   - ChallOsint
   - Osint
+  - streetview
   - spotify
   - Osint4fun
   - AdventOfOsint

@@ -4,7 +4,7 @@ tags:
   - DeepThreats
   - Chall
   - casebandit
-order: 6
+order: 7
 description: RETEX des challenges de la partie "L'ile mystérieuse" du CTF DeepThreats, qui débloque le VPN.
 ---
 ---

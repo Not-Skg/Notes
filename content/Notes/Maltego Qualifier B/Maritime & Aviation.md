@@ -2,6 +2,8 @@
 title: Maritime & Aviation
 tags:
   - Osint
+  - googlelens
+  - cyberchef
   - Chall
   - MaltegoQualifierB
 order: 9

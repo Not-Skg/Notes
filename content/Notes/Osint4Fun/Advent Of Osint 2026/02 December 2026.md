@@ -3,6 +3,7 @@ title: 2 Décembre
 tags:
   - ChallOsint
   - Osint
+  - googlelens
   - streetview
   - Osint4fun
   - AdventOfOsint

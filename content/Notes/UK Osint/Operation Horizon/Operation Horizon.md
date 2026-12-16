@@ -3,12 +3,15 @@ title: Operation Horizon
 tags:
   - ChallOsint
   - Osint
+  - exif
+  - jq
+  - awk
   - UKOsint
   - OperationHorizon
 order: 1
 description: RETEX de la série de challenges Operation Horizon proposée sur UK Osint
 ---
-**Operation Horizon** est une suite de cinq challenges proposés sur UK Osint et reliés par une même enquête. Chacun part d'un jeu de données trop gros pour être traité à la main ou dans un tableur : il faut quelques commandes pour trier, filtrer et compter, puis savoir lire le résultat.
+**Operation Horizon** est une suite de cinq challenges proposés sur UK Osint, qui partagent le même thème : chacun part d'un jeu de données trop gros pour être traité à la main ou dans un tableur, il faut quelques commandes pour trier, filtrer et compter, puis savoir lire le résultat.
 
 J'ai trouvé cette série très qualitative et très pédagogique. Les jeux de données ont des tailles réalistes, la difficulté monte progressivement, et plusieurs challenges cachent un leurre qui oblige à vérifier son résultat au lieu de s'arrêter au premier candidat. Tout se fait avec les outils de base du terminal (`jq`, `grep`, `cut`, `sort`, `uniq`, `awk`, `exiftool`). Pour démarrer avec ces outils, le tuto de DEGUN [Chercher et analyser des données sans Excel](https://ozdegun.substack.com/p/tuto-chercher-et-analyser-des-donnees) est une très bonne base.
 

@@ -1,6 +1,8 @@
 ---
 tags:
   - Osint
+  - streetview
+  - jq
   - googlelens
   - whatsmyname
   - sherlock

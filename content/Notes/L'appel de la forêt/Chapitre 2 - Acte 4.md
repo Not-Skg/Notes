@@ -1,6 +1,7 @@
 ---
 tags:
   - Osint
+  - streetview
   - LAF
   - Chall
   - casebandit

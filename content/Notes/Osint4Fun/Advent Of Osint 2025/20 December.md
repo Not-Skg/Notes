@@ -2,6 +2,7 @@
 tags:
   - ChallOsint
   - Osint
+  - streetview
   - googlelens
   - Osint4fun
   - AdventOfOsint

@@ -1,6 +1,7 @@
 ---
 tags:
   - Osint
+  - wayback
   - DeepThreats
   - Chall
   - casebandit

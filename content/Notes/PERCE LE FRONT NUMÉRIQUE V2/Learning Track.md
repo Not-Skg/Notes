@@ -2,6 +2,7 @@
 title: Learning Track
 tags:
   - Osint
+  - googlelens
   - Chall
   - PerceLeFrontNumeriqueV2
 order: 2

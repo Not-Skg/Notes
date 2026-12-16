@@ -2,6 +2,8 @@
 title: Physical Security
 tags:
   - Osint
+  - googlelens
+  - wayback
   - Chall
   - MaltegoQualifierB
 order: 5

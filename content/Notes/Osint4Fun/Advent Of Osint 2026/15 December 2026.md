@@ -3,6 +3,8 @@ title: 15 Décembre
 tags:
   - ChallOsint
   - Osint
+  - exif
+  - awk
   - dork
   - Osint4fun
   - AdventOfOsint

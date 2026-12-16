@@ -3,6 +3,7 @@ title: 5 Décembre
 tags:
   - ChallOsint
   - Osint
+  - googlelens
   - gallica
   - Osint4fun
   - AdventOfOsint

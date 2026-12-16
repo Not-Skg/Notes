@@ -62,7 +62,7 @@ HomeExplorer.afterDOMLoaded = `
       ]
 
       const MAX_ITEMS = 5
-      const MAX_PLATFORMS = 6
+      const MAX_PLATFORMS = 8
 
       // Plateformes connues (mêmes noms que PlatformProfiles.tsx). Le tag est
       // comparé sans tenir compte de la casse aux tags de chaque note, donc
@@ -81,6 +81,9 @@ HomeExplorer.afterDOMLoaded = `
         { tag: "OSINTOPIA", label: "Osintopia" },
         { tag: "YouArePlayer", label: "YouArePlayer" },
         { tag: "OsintIndustries", label: "Osint Industries" },
+        { tag: "UKOsint", label: "UK Osint" },
+        { tag: "OscarZulu", label: "Oscar Zulu" },
+        { tag: "OsintNewsletter", label: "OSINT Newsletter" },
       ]
 
       const escapeHtml = (str) =>

@@ -1,5 +1,6 @@
 ---
 tags:
+  - gobuster
   - Chall
   - TryHackMe
   - LoveAtFirstBreach

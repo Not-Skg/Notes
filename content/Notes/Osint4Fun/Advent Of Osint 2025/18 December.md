@@ -2,6 +2,7 @@
 tags:
   - ChallOsint
   - Osint
+  - rhinomap
   - Osint4fun
   - AdventOfOsint
 ---

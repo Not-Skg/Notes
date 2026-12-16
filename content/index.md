@@ -64,10 +64,10 @@ title: Homepage
   </article>
 
   <article class="favorite-card">
-    <span class="favorite-tag favorite-tag--soc">SOC</span>
-    <h3 class="favorite-title">Phishing Unfolding</h3>
-    <p class="favorite-desc">Une simulation de SOC très réussie sur TryHackMe, avec des alertes en temps réel. Dommage que la notation soit faite par une IA.</p>
-    <a class="favorite-link" href="./Notes/TryHackMe/Phishing-Unfolding">Writeup →</a>
+    <span class="favorite-tag favorite-tag--chall">CHALL</span>
+    <h3 class="favorite-title">Operation Horizon</h3>
+    <p class="favorite-desc">Une série de 5 challenges sur UK Osint, autour du même thème : des jeux de données réalistes à traiter en ligne de commande. Progression bien dosée, avec plusieurs leurres qui obligent à vérifier son résultat avant de conclure.</p>
+    <a class="favorite-link" href="./Notes/UK-Osint/Operation-Horizon/Operation-Horizon">Writeup →</a>
   </article>
 
 </div>

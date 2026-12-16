@@ -4,7 +4,7 @@ tags:
   - DeepThreats
   - Chall
   - casebandit
-order: 8
+order: 9
 description: RETEX des challenges de la partie 2 de "Partenaire particulier" du CTF DeepThreats, accessible seulement après déblocage du VPN
 ---
 ---

@@ -2,6 +2,11 @@
 title: Track Bonus - Le 14 Juillet
 tags:
   - Osint
+  - googlelens
+  - wayback
+  - overpassturbo
+  - gallica
+  - suncalc
   - Chall
   - PerceLeFrontNumeriqueV2
 order: 6

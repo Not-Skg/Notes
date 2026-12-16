@@ -1,10 +1,13 @@
 ---
 tags:
   - Osint
+  - exif
+  - sherlock
+  - aperisolve
   - DeepThreats
   - Chall
   - casebandit
-order: 4
+order: 5
 description: RETEX des challenges de la partie "What's up doc ?" du CTF DeepThreats
 ---
 ---

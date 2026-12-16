@@ -2,6 +2,7 @@
 title: Les femmes dans les armées
 tags:
   - Osint
+  - googlelens
   - Chall
   - PerceLeFrontNumeriqueV2
 order: 5

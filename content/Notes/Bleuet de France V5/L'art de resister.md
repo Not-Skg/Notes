@@ -1,6 +1,7 @@
 ---
 tags:
   - Osint
+  - streetview
   - googlelens
   - BleuetV5
   - Chall

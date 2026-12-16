@@ -4,7 +4,7 @@ tags:
   - DeepThreats
   - Chall
   - casebandit
-order: 5
+order: 6
 description: RETEX des challenges de la partie "Partenaire particulier" du CTF DeepThreats
 ---
 ---

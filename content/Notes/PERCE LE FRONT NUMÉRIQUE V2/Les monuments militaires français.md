@@ -2,6 +2,9 @@
 title: Les monuments militaires français
 tags:
   - Osint
+  - googlelens
+  - exif
+  - gallica
   - Chall
   - PerceLeFrontNumeriqueV2
 order: 3

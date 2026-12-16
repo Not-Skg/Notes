@@ -2,7 +2,7 @@
 title: Maltego Qualifier B
 tags:
   - CTF
-  - OSINT
+  - Osint
   - MaltegoQualifierB
 order: 1
 description: Ressenti, participation et résultat à ma participation au Qualifier B du Maltego Community OSINT CTF Championship 2026-27

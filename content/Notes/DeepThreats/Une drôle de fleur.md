@@ -1,6 +1,9 @@
 ---
 tags:
   - Osint
+  - wayback
+  - cyberchef
+  - shodan
   - DeepThreats
   - Chall
   - casebandit

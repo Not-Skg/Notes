@@ -4,7 +4,7 @@ tags:
   - DeepThreats
   - Chall
   - casebandit
-order: 7
+order: 8
 description: RETEX des challenges de la partie 2 de "En eaux troubles" du CTF DeepThreats, accessible seulement après déblocage du VPN
 ---
 ---

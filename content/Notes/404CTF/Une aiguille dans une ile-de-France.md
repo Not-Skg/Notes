@@ -2,6 +2,7 @@
 tags:
   - Chall
   - Osint
+  - streetview
   - overpassturbo
   - GEOINT
   - umap

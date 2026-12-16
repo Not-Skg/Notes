@@ -2,6 +2,7 @@
 tags:
   - ChallOsint
   - Osint
+  - gallica
   - googlelens
   - Osint4fun
   - AdventOfOsint

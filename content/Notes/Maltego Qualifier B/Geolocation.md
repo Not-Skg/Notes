@@ -2,6 +2,8 @@
 title: Geolocation
 tags:
   - Osint
+  - googlelens
+  - streetview
   - Chall
   - MaltegoQualifierB
 order: 2

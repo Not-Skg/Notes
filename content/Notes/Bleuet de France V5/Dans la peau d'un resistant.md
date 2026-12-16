@@ -1,6 +1,7 @@
 ---
 tags:
   - Osint
+  - gallica
   - googlelens
   - BleuetV5
   - Chall

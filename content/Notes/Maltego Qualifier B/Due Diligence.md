@@ -2,6 +2,7 @@
 title: Due Diligence
 tags:
   - Osint
+  - wayback
   - Chall
   - MaltegoQualifierB
 order: 8

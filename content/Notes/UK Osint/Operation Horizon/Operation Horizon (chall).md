@@ -3,6 +3,7 @@ title: Operation Horizon
 tags:
   - ChallOsint
   - Osint
+  - awk
   - jq
   - UKOsint
   - OperationHorizon

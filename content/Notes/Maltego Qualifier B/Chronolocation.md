@@ -2,6 +2,7 @@
 title: Chronolocation
 tags:
   - Osint
+  - googlelens
   - Chall
   - MaltegoQualifierB
 order: 6

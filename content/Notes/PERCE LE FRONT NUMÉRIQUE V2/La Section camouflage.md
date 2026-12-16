@@ -2,6 +2,8 @@
 title: La Section camouflage
 tags:
   - Osint
+  - googlelens
+  - geneanet
   - Chall
   - PerceLeFrontNumeriqueV2
 order: 4

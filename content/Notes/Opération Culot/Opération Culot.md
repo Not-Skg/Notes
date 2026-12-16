@@ -2,8 +2,8 @@
 title: Opération Culot
 tags:
   - CTF
-  - OSINT
-  - Crypto
+  - Osint
+  - crypto
   - BPI
 description: Ressenti, participation et résultat à ma participation au CTF Opération Culot
 ---
