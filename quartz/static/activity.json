@@ -4530,9 +4530,24 @@
       "autre": 0
     }
   },
+  "2026-12-16": {
+    "count": 5,
+    "activités": [
+      "Retex — 16 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — [SIDE-QUEST] - Restricted Access · OPERATION COSTA · UK Osint",
+      "Resolve — The Footprint · OPERATION COSTA · UK Osint",
+      "Resolve — The Intercept · OPERATION COSTA · UK Osint",
+      "Resolve — 16 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 4,
+      "retex": 1,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1254,
-    "retex": 344,
+    "resolve": 1258,
+    "retex": 345,
     "autre": 83
   },
   "__assets__": {
