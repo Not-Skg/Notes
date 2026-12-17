@@ -4545,9 +4545,25 @@
       "autre": 0
     }
   },
+  "2026-12-17": {
+    "count": 6,
+    "activités": [
+      "Resolve — The Spectacle · OPERATION COSTA · UK Osint",
+      "Resolve — The Routine · OPERATION COSTA · UK Osint",
+      "Resolve — The Target · OPERATION COSTA · UK Osint",
+      "Resolve — [SIDE-QUEST] – Financial Audit · OPERATION COSTA · UK Osint",
+      "Retex — 17 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 17 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 5,
+      "retex": 1,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1258,
-    "retex": 345,
+    "resolve": 1263,
+    "retex": 346,
     "autre": 83
   },
   "__assets__": {

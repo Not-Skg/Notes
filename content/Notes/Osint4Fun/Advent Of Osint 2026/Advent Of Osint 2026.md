@@ -29,3 +29,4 @@ Comme [[Advent Of Osint 2025|l'an dernier]], je publie mes retex au fil des jour
 | [[14 December 2026\|14 Décembre]] | 14 déc., 02h30 | Moyen      | OSINT-FR     | 2ᵉ                    |
 | [[15 December 2026\|15 Décembre]] | 15 déc., 03h30 | Difficile  | Sofia Santos | 24ᵉ                   |
 | [[16 December 2026\|16 Décembre]] | 16 déc., 04h30 | Difficile  | Oscar Zulu   | 42ᵉ                   |
+| [[17 December 2026\|17 Décembre]] | 17 déc., 05h30 | Moyen      | Sofia Santos | 38ᵉ                   |
