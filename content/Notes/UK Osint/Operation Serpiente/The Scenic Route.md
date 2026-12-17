@@ -5,9 +5,9 @@ tags:
   - Osint
   - awk
   - UKOsint
-  - OperationHorizon
+  - OperationSerpiente
 order: 4
-description: RETEX du challenge The Scenic Route de la série Operation Horizon (UK Osint)
+description: RETEX du challenge The Scenic Route de la série Operation Serpiente (UK Osint)
 ---
 ## Énoncé
 > We recovered a raw GPS tracker dump containing over 15,000 pings. The suspect tried to obscure their actual route by flooding the dataset with spoofed global coordinates.
@@ -62,8 +62,8 @@ Cinq lettres apparaissent en diagonale, de l'Écosse jusqu'à Londres. Le point 
 La réponse est **==osintuk{VQXRM}==**.
 
 ---
-***Les autres challenges de la série [[Operation Horizon]] :***
- · | · [[Operation Horizon (chall)|Operation Horizon]]
+***Les autres challenges de la série [[Operation Serpiente]] :***
+ · | · [[Operation Horizon]]
  · | · [[Low and Slow]]
  · | · The Scenic Route
  · | · [[The Failed Scrub]]

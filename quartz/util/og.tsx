@@ -146,7 +146,7 @@ export function getAccent(
 
 // ---------------------------------------------------------------------------
 // Kicker: a short breadcrumb shown above the title (e.g. "UK OSINT ·
-// OPERATION HORIZON", or just "TOOLBOX"), replacing the old duplicated
+// OPERATION SERPIENTE", or just "TOOLBOX"), replacing the old duplicated
 // description paragraph. Derived purely from the file's folder path, so it
 // needs no frontmatter and stays correct automatically as pages move/are
 // added. The top-level "Notes" segment itself is never shown.

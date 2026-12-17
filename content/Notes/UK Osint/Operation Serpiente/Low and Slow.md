@@ -5,9 +5,9 @@ tags:
   - Osint
   - csv
   - UKOsint
-  - OperationHorizon
+  - OperationSerpiente
 order: 3
-description: RETEX du challenge Low and Slow de la série Operation Horizon (UK Osint)
+description: RETEX du challenge Low and Slow de la série Operation Serpiente (UK Osint)
 ---
 ## Énoncé
 > The SOC team just handed you 200,000 lines of firewall logs spanning three days. A standard spreadsheet will choke on the time analysis required for this, so it's time to script it out.
@@ -58,8 +58,8 @@ La réponse est **==osintuk{188.167.99.231}==**.
 > `sort | uniq -c` donne des totaux et perd l'ordre, alors que `uniq -c` seul compte les lignes identiques qui se suivent. Sur un fichier trié par date, c'est un moyen simple de voir des séquences.
 
 ---
-***Les autres challenges de la série [[Operation Horizon]] :***
- · | · [[Operation Horizon (chall)|Operation Horizon]]
+***Les autres challenges de la série [[Operation Serpiente]] :***
+ · | · [[Operation Horizon]]
  · | · Low and Slow
  · | · [[The Scenic Route]]
  · | · [[The Failed Scrub]]

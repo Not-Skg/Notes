@@ -5,9 +5,9 @@ tags:
   - Osint
   - exif
   - UKOsint
-  - OperationHorizon
+  - OperationSerpiente
 order: 5
-description: RETEX du challenge The Failed Scrub de la série Operation Horizon (UK Osint)
+description: RETEX du challenge The Failed Scrub de la série Operation Serpiente (UK Osint)
 ---
 ## Énoncé
 > We seized a folder containing 500 photos from our target. To avoid capturing any identifying background details in their environment, the target took extreme macro shots of solid color swatches, which is why the images just look like blank, coloured squares.
@@ -48,8 +48,8 @@ Le champ `Software` trahit l'échec du nettoyage : ==ExifScrub Pro v2.1 (Error: 
 La réponse est **==osintuk{8A92B4019C847291}==**.
 
 ---
-***Les autres challenges de la série [[Operation Horizon]] :***
- · | · [[Operation Horizon (chall)|Operation Horizon]]
+***Les autres challenges de la série [[Operation Serpiente]] :***
+ · | · [[Operation Horizon]]
  · | · [[Low and Slow]]
  · | · [[The Scenic Route]]
  · | · The Failed Scrub

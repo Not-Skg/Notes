@@ -6,9 +6,9 @@ tags:
   - exif
   - stolencamerafinder
   - UKOsint
-  - OperationHorizon
+  - OperationSerpiente
 order: 6
-description: RETEX du challenge Hardware Pivot de la série Operation Horizon (UK Osint)
+description: RETEX du challenge Hardware Pivot de la série Operation Serpiente (UK Osint)
 ---
 ## Énoncé
 > Excellent work finding the remaining metadata. The target appears to have successfully removed the camera Make and Model tags. Are you able to identify what that make and model of the camera is?
@@ -28,8 +28,8 @@ Cinq photos du 11 janvier 2025 portent ce numéro, et toutes indiquent ==nikon c
 La réponse est **==osintuk{nikon_z_8}==**.
 
 ---
-***Les autres challenges de la série [[Operation Horizon]] :***
- · | · [[Operation Horizon (chall)|Operation Horizon]]
+***Les autres challenges de la série [[Operation Serpiente]] :***
+ · | · [[Operation Horizon]]
  · | · [[Low and Slow]]
  · | · [[The Scenic Route]]
  · | · [[The Failed Scrub]]

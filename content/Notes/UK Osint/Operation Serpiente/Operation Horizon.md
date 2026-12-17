@@ -6,9 +6,9 @@ tags:
   - awk
   - jq
   - UKOsint
-  - OperationHorizon
+  - OperationSerpiente
 order: 2
-description: RETEX du challenge Operation Horizon de la série Operation Horizon (UK Osint)
+description: RETEX du challenge Operation Horizon de la série Operation Serpiente (UK Osint)
 ---
 ## Énoncé
 > Word around the office is that you know your way around a Python script. Because of that, the boss just dumped a massive social media scrape on your desk. Doing this manually would take weeks, but we need answers today.
@@ -71,7 +71,7 @@ La réponse est **==osintuk{USR-1102}==**.
 > Quand un filtre renvoie plusieurs candidats là où on en attend un seul, il faut regarder comment le fichier a été fabriqué : l'ordre des lignes, les regroupements, les répétitions régulières.
 
 ---
-***Les autres challenges de la série [[Operation Horizon]] :***
+***Les autres challenges de la série [[Operation Serpiente]] :***
  · | · Operation Horizon
  · | · [[Low and Slow]]
  · | · [[The Scenic Route]]

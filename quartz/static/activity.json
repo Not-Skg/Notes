@@ -4497,11 +4497,11 @@
   "2026-12-14": {
     "count": 7,
     "activités": [
-      "Resolve — Hardware Pivot · OPERATION HORIZON · UK Osint",
-      "Resolve — The Failed Scrub · OPERATION HORIZON · UK Osint",
-      "Resolve — The Scenic Route · OPERATION HORIZON · UK Osint",
-      "Resolve — Low and Slow · OPERATION HORIZON · UK Osint",
-      "Resolve — Operation Horizon · OPERATION HORIZON · UK Osint",
+      "Resolve — Hardware Pivot · OPERATION SERPIENTE · UK Osint",
+      "Resolve — The Failed Scrub · OPERATION SERPIENTE · UK Osint",
+      "Resolve — The Scenic Route · OPERATION SERPIENTE · UK Osint",
+      "Resolve — Low and Slow · OPERATION SERPIENTE · UK Osint",
+      "Resolve — Operation Horizon · OPERATION SERPIENTE · UK Osint",
       "Retex — 14 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — 14 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
@@ -4516,11 +4516,11 @@
     "activités": [
       "Resolve — The Shadows · OSINT · Osint Industries",
       "Resolve — THE BACKTRACK · OSINT · Osint Industries",
-      "Retex — Hardware Pivot · OPERATION HORIZON · UK Osint",
-      "Retex — The Failed Scrub · OPERATION HORIZON · UK Osint",
-      "Retex — The Scenic Route · OPERATION HORIZON · UK Osint",
-      "Retex — Low and Slow · OPERATION HORIZON · UK Osint",
-      "Retex — Operation Horizon · OPERATION HORIZON · UK Osint",
+      "Retex — Hardware Pivot · OPERATION SERPIENTE · UK Osint",
+      "Retex — The Failed Scrub · OPERATION SERPIENTE · UK Osint",
+      "Retex — The Scenic Route · OPERATION SERPIENTE · UK Osint",
+      "Retex — Low and Slow · OPERATION SERPIENTE · UK Osint",
+      "Retex — Operation Horizon · OPERATION SERPIENTE · UK Osint",
       "Retex — 15 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — 15 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
@@ -4546,8 +4546,12 @@
     }
   },
   "2026-12-17": {
-    "count": 6,
+    "count": 10,
     "activités": [
+      "Resolve — The Defector · Crypto · YouArePlayer",
+      "Resolve — ROGER COPY · Crypto · YouArePlayer",
+      "Resolve — Ether Talk · OSINT · OSINT Industries",
+      "Resolve — THE NUMBER · EUROPOL · OSINT Industries",
       "Resolve — The Spectacle · OPERATION COSTA · UK Osint",
       "Resolve — The Routine · OPERATION COSTA · UK Osint",
       "Resolve — The Target · OPERATION COSTA · UK Osint",
@@ -4556,13 +4560,13 @@
       "Resolve — 17 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 5,
+      "resolve": 9,
       "retex": 1,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1263,
+    "resolve": 1267,
     "retex": 346,
     "autre": 83
   },

@@ -65,9 +65,9 @@ title: Homepage
 
   <article class="favorite-card">
     <span class="favorite-tag favorite-tag--chall">CHALL</span>
-    <h3 class="favorite-title">Operation Horizon</h3>
+    <h3 class="favorite-title">Operation Serpiente</h3>
     <p class="favorite-desc">Une série de 5 challenges sur UK Osint, autour du même thème : des jeux de données réalistes à traiter en ligne de commande.</p>
-    <a class="favorite-link" href="./Notes/UK-Osint/Operation-Horizon/Operation-Horizon">Writeup →</a>
+    <a class="favorite-link" href="./Notes/UK-Osint/Operation-Serpiente/Operation-Serpiente">Writeup →</a>
   </article>
 
 </div>
