@@ -4582,9 +4582,25 @@
       "autre": 0
     }
   },
+  "2026-12-19": {
+    "count": 6,
+    "activités": [
+      "Resolve — UN POGNON DE DINGUE · Garenne · Osint4Fun",
+      "Resolve — Lookalike Domain · OSINT · OSINT Industries",
+      "Resolve — THE MALWARE · OSINTNewsletter · OSINTNewsletter",
+      "Resolve — [SIDE-QUEST] – The Coastal Façade · OPERATION COSTA · UK Osint",
+      "Retex — 19 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 19 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 5,
+      "retex": 1,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1273,
-    "retex": 347,
+    "resolve": 1278,
+    "retex": 348,
     "autre": 83
   },
   "__assets__": {

@@ -49,7 +49,7 @@ PlatformProfiles.afterDOMLoaded = `
         description: "Ma plateforme favorite pour l’OSINT.<br>Elle a connu une refonte, et les centaines d’anciens challenges ne sont plus pris en compte.",
         url: "https://challenges.osintopia.fr/users/111",
         logo: "Logo/osintopia.png",
-        rank: "10ᵉ",
+        rank: "11ᵉ",
       },
         {
         name: "YouArePlayer",
@@ -90,7 +90,7 @@ PlatformProfiles.afterDOMLoaded = `
         description: "De bons challenges pour découvrir de nouveaux outils, <br>gâchés par des soucis de format de flag trop fréquents.",
         url: "https://ctf.osintnewsletter.com/users/911",
         logo: "Logo/onl.png",
-        rank: "6ᵉ",
+        rank: "5ᵉ",
       }
       ]
 
