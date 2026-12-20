@@ -4583,8 +4583,11 @@
     }
   },
   "2026-12-19": {
-    "count": 6,
+    "count": 9,
     "activités": [
+      "Resolve — EN MAI, COMPTE TES ETPT · Garenne · Osint4Fun",
+      "Resolve — Escape Routes · OPERATION COSTA · UK Osint",
+      "Resolve — The Dead Drop · OPERATION COSTA · UK Osint",
       "Resolve — UN POGNON DE DINGUE · Garenne · Osint4Fun",
       "Resolve — Lookalike Domain · OSINT · OSINT Industries",
       "Resolve — THE MALWARE · OSINTNewsletter · OSINTNewsletter",
@@ -4593,13 +4596,25 @@
       "Resolve — 19 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 5,
+      "resolve": 8,
       "retex": 1,
       "autre": 0
     }
   },
+  "2026-12-20": {
+    "count": 2,
+    "activités": [
+      "Resolve — The Glass Monolith · OPERATION LUTETIA · UK Osint",
+      "Resolve — The Initial Audit · OPERATION LUTETIA · UK Osint"
+    ],
+    "stats": {
+      "resolve": 2,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1278,
+    "resolve": 1283,
     "retex": 348,
     "autre": 83
   },
