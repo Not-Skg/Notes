@@ -4602,21 +4602,22 @@
     }
   },
   "2026-12-20": {
-    "count": 4,
+    "count": 5,
     "activités": [
+      "Resolve — OPERATION HACKME · OSINT · OSINT Industries",
       "Resolve — The Last Slice · FUN · YouArePlayer",
       "Resolve — The Hill Kept the Streamliner · OSINT · YouArePlayer",
       "Resolve — The Glass Monolith · OPERATION LUTETIA · UK Osint",
       "Resolve — The Initial Audit · OPERATION LUTETIA · UK Osint"
     ],
     "stats": {
-      "resolve": 4,
+      "resolve": 5,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1285,
+    "resolve": 1286,
     "retex": 348,
     "autre": 83
   },
