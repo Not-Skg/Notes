@@ -4602,8 +4602,9 @@
     }
   },
   "2026-12-20": {
-    "count": 5,
+    "count": 6,
     "activités": [
+      "Created — UATA · v0.1.0 · Tools",
       "Resolve — OPERATION HACKME · OSINT · OSINT Industries",
       "Resolve — The Last Slice · FUN · YouArePlayer",
       "Resolve — The Hill Kept the Streamliner · OSINT · YouArePlayer",
@@ -4613,13 +4614,13 @@
     "stats": {
       "resolve": 5,
       "retex": 0,
-      "autre": 0
+      "autre": 1
     }
   },
   "__totaux__": {
     "resolve": 1286,
     "retex": 348,
-    "autre": 83
+    "autre": 84
   },
   "__assets__": {
     "profils": 10,
