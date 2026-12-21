@@ -4617,9 +4617,23 @@
       "autre": 1
     }
   },
+  "2026-12-21": {
+    "count": 4,
+    "activités": [
+      "Retex — 21 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 20 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 21 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 20 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 2,
+      "retex": 2,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1286,
-    "retex": 348,
+    "resolve": 1288,
+    "retex": 350,
     "autre": 84
   },
   "__assets__": {
