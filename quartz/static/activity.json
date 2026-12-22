@@ -4618,8 +4618,9 @@
     }
   },
   "2026-12-21": {
-    "count": 6,
+    "count": 7,
     "activités": [
+      "Resolve — NEW ACCOUNT · INTERPOL · OSINT Industries",
       "Resolve — [SIDE-QUEST] - A Rosy Outlook · OPERATION LUTETIA · UK Osint",
       "Resolve — The Window Frame · OPERATION LUTETIA · UK Osint",
       "Retex — 21 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
@@ -4628,13 +4629,27 @@
       "Resolve — 20 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 4,
+      "resolve": 5,
       "retex": 2,
       "autre": 0
     }
   },
+  "2026-12-22": {
+    "count": 4,
+    "activités": [
+      "Resolve — Operation BULL · OSINT · OSINT Industries",
+      "Resolve — 22 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — Paint Roller · OPERATION LUTETIA · UK Osint",
+      "Resolve — The Gathering · OPERATION LUTETIA · UK Osint"
+    ],
+    "stats": {
+      "resolve": 4,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1290,
+    "resolve": 1295,
     "retex": 350,
     "autre": 84
   },
