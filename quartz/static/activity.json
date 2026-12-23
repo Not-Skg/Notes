@@ -4648,9 +4648,23 @@
       "autre": 0
     }
   },
+  "2026-12-23": {
+    "count": 4,
+    "activités": [
+      "Resolve — [SIDE-QUEST] - Speaking Engagement · OPERATION LUTETIA · UK Osint",
+      "Retex — 23 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Retex — 22 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — 23 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 2,
+      "retex": 2,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1295,
-    "retex": 350,
+    "resolve": 1297,
+    "retex": 352,
     "autre": 84
   },
   "__assets__": {

@@ -34,3 +34,5 @@ Comme [[Advent Of Osint 2025|l'an dernier]], je publie mes retex au fil des jour
 | [[19 December 2026\|19 Décembre]] | 19 déc., 07h30 | Moyen      | Sofia Santos               | 19ᵉ                   |
 | [[20 December 2026\|20 Décembre]] | 20 déc., 08h30 | Expert     | Les Blaireaux des Légendes | 14ᵉ                   |
 | [[21 December 2026\|21 Décembre]] | 21 déc., 09h30 | Moyen      | OSINT4FUN                  | 14ᵉ                   |
+| [[22 December 2026\|22 Décembre]] | 22 déc., 10h30 | Difficile  | LES BRHACKEUSES            | 19ᵉ                   |
+| [[23 December 2026\|23 Décembre]] | 23 déc., 11h30 | Moyen      | Sofia Santos               | 3ᵉ                    |
