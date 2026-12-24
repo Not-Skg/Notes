@@ -65,6 +65,16 @@ const init = async () => {
 
     const badges = [
         {
+            src: "Badges/AOO26_FB.png",
+            href: "https://www.badgeforge.eu/verify/69582984f57f3f1bdb719c469d8e0e438127cf145c95291fe5059a53d023afa7",
+            alt: "Advent Of OSINT 2026-FIRSTBLOOD",
+        },
+        {
+            src: "Badges/AOO26.png",
+            href: "https://www.badgeforge.eu/verify/84a5cd1fbd2c60ca142586e3bbf65c432cd2267e85c34ed7a8f3c42ae808ab80",
+            alt: "Advent Of OSINT 2026-FINISHER",
+        },
+        {
             src: "Badges/badge-5cdb68fe7a1fb64e.png",
             href: "https://www.badgeforge.eu/verify/5cdb68fe7a1fb64e2fddd58e413d52df8fad7426ebedcafc08c2d9ad0b279a68",
             alt: "ECOFASHION - ELISABETH 2026 - FINISHER",
@@ -130,9 +140,9 @@ const init = async () => {
             alt: "CANELEA 2025-FINISHER",
         },
         {
-            src: "Badges/AOO2025.png",
-            href: "https://www.badgeforge.eu/verify/c53f517cb3204c6ddc7b2043f824cb15cd120581cb240b047c6f09da2b0a1024",
-            alt: "Advent Of OSINT 2025-FINISHER",
+            src: "Badges/AI1.png",
+            href: "https://www.badgeforge.eu/verify/9f1a8de37357ffb4ab1bb9fa1581e6664f00fda7eddeea73e91e7dd0e64ff1bc",
+            alt: "ADOPTION 2026-FINISHER",
         },
         {
             src: "Badges/AOO2025.png",

@@ -18,7 +18,7 @@ Comme [[Advent Of Osint 2025|l'an dernier]], je publie mes retex au fil des jour
 | [[03 December 2026\|3 Décembre]]  | 3 déc., 15h30  | Facile     | OSINT4FUN                  | **1ᵉʳ** (First Blood) |
 | [[04 December 2026\|4 Décembre]]  | 4 déc., 16h30  | Facile     | ONARP                      | 13ᵉ                   |
 | [[05 December 2026\|5 Décembre]]  | 5 déc., 17h30  | Facile     | OSINT4FUN                  | 15ᵉ                   |
-| [[06 December 2026\|6 Décembre]]  | 6 déc., 18h30  | Facile     | Foxanthrope                | 9ᵉ                    |
+| [[06 December 2026\|6 Décembre]]  | 6 déc., 18h30  | Facile     | OSINT-FR (Foxanthrope)     | 9ᵉ                    |
 | [[07 December 2026\|7 Décembre]]  | 7 déc., 19h30  | Facile     | Oscar Zulu                 | 9ᵉ                    |
 | [[08 December 2026\|8 Décembre]]  | 8 déc., 20h30  | Moyen      | OSINT4FUN                  | 16ᵉ                   |
 | [[09 December 2026\|9 Décembre]]  | 9 déc., 21h30  | Moyen      | OSINT4FUN                  | 2ᵉ                    |
@@ -36,3 +36,9 @@ Comme [[Advent Of Osint 2025|l'an dernier]], je publie mes retex au fil des jour
 | [[21 December 2026\|21 Décembre]] | 21 déc., 09h30 | Moyen      | OSINT4FUN                  | 14ᵉ                   |
 | [[22 December 2026\|22 Décembre]] | 22 déc., 10h30 | Difficile  | LES BRHACKEUSES            | 19ᵉ                   |
 | [[23 December 2026\|23 Décembre]] | 23 déc., 11h30 | Moyen      | Sofia Santos               | 3ᵉ                    |
+| [[24 December 2026\|24 Décembre]] | 24 déc., 12h30 | Difficile  | OSINT4FUN                  | 9ᵉ                    |
+
+Je termine ce calendrier avec deux badges : _Firstblood_, pour ma 1ʳᵉ place du [[03 December 2026|3 décembre]], et _Finisher_, pour avoir résolu tous les challenges.
+![[AOO26_FB.png|300]]![[AOO26.png|300]]
+
+Un grand merci à l'équipe [Les Blaireaux Des Légendes](https://lesblaireauxdeslegendes.fr/), à l'équipe [Les BrHackeuses](https://brhackeuses.com/), à l'ONARP, à [Oscar Zulu](https://www.linkedin.com/company/oscar-zulu-osint/), à [OSINT-FR](https://www.linkedin.com/company/osintfr/), à [Sofia Santos](https://www.linkedin.com/in/sofia-santos-/), à l'équipe [Tacosint](https://www.linkedin.com/company/tacosint/) et à l'équipe OSINT4Fun pour ce calendrier de l'avent !

@@ -4649,27 +4649,44 @@
     }
   },
   "2026-12-23": {
-    "count": 4,
+    "count": 5,
     "activités": [
+      "Resolve — Package Dropoff · OSINT · OSINT Industries",
       "Resolve — [SIDE-QUEST] - Speaking Engagement · OPERATION LUTETIA · UK Osint",
       "Retex — 23 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Retex — 22 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
       "Resolve — 23 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun"
     ],
     "stats": {
-      "resolve": 2,
+      "resolve": 3,
       "retex": 2,
       "autre": 0
     }
   },
+  "2026-12-24": {
+    "count": 6,
+    "activités": [
+      "Retex — 24 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — Bad Trip · Osintopia",
+      "Resolve — [SIDE-QUEST] - Tension Control · OPERATION LUTETIA · UK Osint",
+      "Resolve — Cycliste · Osintopia",
+      "Resolve — 24 Décembre · CALENDRIER DE L'AVENT 2026 · Osint4Fun",
+      "Resolve — Passing Notes · FUN · YouArePlayer"
+    ],
+    "stats": {
+      "resolve": 5,
+      "retex": 1,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1297,
-    "retex": 352,
+    "resolve": 1303,
+    "retex": 353,
     "autre": 84
   },
   "__assets__": {
     "profils": 10,
-    "badges": 19
+    "badges": 21
   },
   "__ctf_periods__": [
     {
