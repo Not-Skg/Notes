@@ -7,7 +7,7 @@ tags:
 order: 7
 description: RETEX des challenges de la partie "L'ile mystérieuse" du CTF DeepThreats, qui débloque le VPN.
 ---
-[]()---
+---
 >[!info] Contexte
 > Pour rappel, voici le contexte actuel de ce CTF sous forme de graphique Casebandit.
 > ![[DT_PP.svg]]

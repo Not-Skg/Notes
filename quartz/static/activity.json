@@ -4679,8 +4679,28 @@
       "autre": 0
     }
   },
+  "2026-12-25": {
+    "count": 10,
+    "activités": [
+      "Resolve — TORCHONS ET SERVIETTES · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — FLUX ET REFLUX · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — L0VE M3 TENDER · OSINT · YouArePlayer",
+      "Resolve — RÉCLAMATION · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — INCARNATION · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — Day Return · OSINT · YouArePlayer",
+      "Resolve — PÉPÉ ET LES ŒUFS-TPT · GARENNE · Osint4Fun",
+      "Resolve — The Escape Route · OPERATION LUTETIA · UK Osint",
+      "Resolve — The Waterway Crossing · OPERATION LUTETIA · UK Osint",
+      "Resolve — Corporate Footprint · OPERATION LUTETIA · UK Osint"
+    ],
+    "stats": {
+      "resolve": 10,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1303,
+    "resolve": 1313,
     "retex": 353,
     "autre": 84
   },
