@@ -4700,21 +4700,24 @@
     }
   },
   "2026-12-26": {
-    "count": 4,
+    "count": 7,
     "activités": [
+      "Resolve — Présumé innocent (1) 3/3 · Osintopia",
+      "Resolve — Présumé innocent (1) 2/3 · Osintopia",
+      "Resolve — Présumé innocent (1) 1/3 · Osintopia",
       "Resolve — GESTION DU STRESS · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — A Look Back · OPERATION LUTETIA · UK Osint",
       "Resolve — EXOGAMIE · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — The Warbird · OPERATION LUTETIA · UK Osint"
     ],
     "stats": {
-      "resolve": 4,
+      "resolve": 7,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1317,
+    "resolve": 1320,
     "retex": 353,
     "autre": 84
   },
