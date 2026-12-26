@@ -4699,8 +4699,22 @@
       "autre": 0
     }
   },
+  "2026-12-26": {
+    "count": 4,
+    "activités": [
+      "Resolve — GESTION DU STRESS · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — A Look Back · OPERATION LUTETIA · UK Osint",
+      "Resolve — EXOGAMIE · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — The Warbird · OPERATION LUTETIA · UK Osint"
+    ],
+    "stats": {
+      "resolve": 4,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1313,
+    "resolve": 1317,
     "retex": 353,
     "autre": 84
   },
