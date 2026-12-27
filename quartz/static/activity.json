@@ -4716,8 +4716,21 @@
       "autre": 0
     }
   },
+  "2026-12-27": {
+    "count": 3,
+    "activités": [
+      "Resolve — JE NE DIRAIS PAS QUE C'EST UN ÉCHEC · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — ESSENCES · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — Tracking the Shipments · OPERATION LUTETIA · UK Osint"
+    ],
+    "stats": {
+      "resolve": 3,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1320,
+    "resolve": 1323,
     "retex": 353,
     "autre": 84
   },
