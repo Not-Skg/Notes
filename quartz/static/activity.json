@@ -4717,20 +4717,35 @@
     }
   },
   "2026-12-27": {
-    "count": 3,
+    "count": 4,
     "activités": [
+      "Resolve — Popcorn O'Clock · Fun · YouArePlayer",
       "Resolve — JE NE DIRAIS PAS QUE C'EST UN ÉCHEC · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — ESSENCES · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — Tracking the Shipments · OPERATION LUTETIA · UK Osint"
     ],
     "stats": {
-      "resolve": 3,
+      "resolve": 4,
+      "retex": 0,
+      "autre": 0
+    }
+  },
+  "2026-12-28": {
+    "count": 4,
+    "activités": [
+      "Resolve — CORDONNIERS BIEN CHAUSSÉS · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — CONFRATERNITÉ · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — ENGAGEMENT PLURIEL · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — The Transatlantic Route · OPERATION LUTETIA · UK Osint"
+    ],
+    "stats": {
+      "resolve": 4,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1323,
+    "resolve": 1328,
     "retex": 353,
     "autre": 84
   },
