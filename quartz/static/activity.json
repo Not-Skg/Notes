@@ -4731,23 +4731,42 @@
     }
   },
   "2026-12-28": {
-    "count": 4,
+    "count": 7,
     "activités": [
+      "Created — UATA · v0.2.0 · Tools",
+      "Resolve — INTERVENTION ET INFLUENCE · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — LA BIBLE · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — CORDONNIERS BIEN CHAUSSÉS · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — CONFRATERNITÉ · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — ENGAGEMENT PLURIEL · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — The Transatlantic Route · OPERATION LUTETIA · UK Osint"
     ],
     "stats": {
-      "resolve": 4,
+      "resolve": 6,
       "retex": 0,
-      "autre": 0
+      "autre": 1
+    }
+  },
+  "2026-12-29": {
+    "count": 6,
+    "activités": [
+      "Created — MADROX · v0.1.0 · Tools",
+      "Resolve — NOUVEAU MÉTIER · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — FIN DE PARTIE · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — Awa · CRYPTO · YouArePlayer",
+      "Resolve — The Fifth Bell · FUN · YouArePlayer",
+      "Resolve — The Sixth Guess · FUN · YouArePlayer"
+    ],
+    "stats": {
+      "resolve": 5,
+      "retex": 0,
+      "autre": 1
     }
   },
   "__totaux__": {
-    "resolve": 1328,
+    "resolve": 1335,
     "retex": 353,
-    "autre": 84
+    "autre": 86
   },
   "__assets__": {
     "profils": 10,

@@ -5,6 +5,13 @@ pre {
   white-space: pre-wrap !important;
 }
 
+// Search overlay: both sidebars are sticky with z-index 10, so the right one
+// (later in the DOM) painted over the search blur. While the search is open,
+// lift the left sidebar (which contains the overlay) above everything else.
+.sidebar.left:has(.search-container.active) {
+  z-index: 1000 !important;
+}
+
 article img {
   cursor: zoom-in;
 }
