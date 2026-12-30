@@ -1,11 +1,10 @@
 ---
 title: Christmas CTF 26
 tags:
-  - CTF
   - Osint
+  - OsintIndustries
   - ChristmasCTF26
 order: 1
-draft: true
 description: Ressenti, participation et résultat à ma participation au Christmas CTF d'OSINT Industries
 ---
 ![[OICC_grille.webp]]
@@ -26,17 +25,17 @@ Un seul m'a un peu frustré, même après l'avoir résolu : [[The Shadows]]. L'�
 
 ***Les différentes parties du CTF :***
 
-| N° | Challenge | Catégorie | Points |
-| :-: | --- | :-: | :-: |
-| 1 | [[Never Shredded]] | DFIR | 50 |
-| 2 | [[The Evidence]] | INTERPOL | 30 |
-| 3 | [[Infostealer Logs]] | OSINT | 30 |
-| 4 | [[The Mountains]] | OSINT | 50 |
-| 5 | [[The Shadows]] | OSINT | 30 |
-| 6 | [[The Takeoff]] | OSINT | 100 |
-| 7 | [[The Number]] | EUROPOL | 100 |
-| 8 | [[The Backtrack]] | OSINT | 150 |
-| 9 | [[Ether Talk]] | OSINT | 100 |
-| 10 | [[Operation HackMe]] | OSINT | 100 |
-| 11 | [[New Account]] | INTERPOL | 30 |
-| 12 | [[Package Dropoff]] | OSINT | 200 |
+| N° | Challenge | Catégorie | Points | Sortie |
+| :-: | --- | :-: | :-: | :-: |
+| 1 | [[Never Shredded]] | DFIR | 50 | 1er déc. 2026 |
+| 2 | [[The Evidence]] | INTERPOL | 30 | 3 déc. 2026 |
+| 3 | [[Infostealer Logs]] | OSINT | 30 | 5 déc. 2026 |
+| 4 | [[The Mountains]] | OSINT | 50 | 7 déc. 2026 |
+| 5 | [[The Shadows]] | OSINT | 30 | 9 déc. 2026 |
+| 6 | [[The Takeoff]] | OSINT | 100 | 11 déc. 2026 |
+| 7 | [[The Number]] | EUROPOL | 100 | 13 déc. 2026 |
+| 8 | [[The Backtrack]] | OSINT | 150 | 15 déc. 2026 |
+| 9 | [[Ether Talk]] | OSINT | 100 | 17 déc. 2026 |
+| 10 | [[Operation HackMe]] | OSINT | 100 | 19 déc. 2026 |
+| 11 | [[New Account]] | INTERPOL | 30 | 21 déc. 2026 |
+| 12 | [[Package Dropoff]] | OSINT | 200 | 23 déc. 2026 |

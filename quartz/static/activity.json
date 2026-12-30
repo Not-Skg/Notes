@@ -4763,9 +4763,29 @@
       "autre": 1
     }
   },
+  "2026-12-30": {
+    "count": 10,
+    "activités": [
+      "Retex — Never Shredded · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — Infostealer Logs · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — The Mountains · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — The Shadows · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — The Takeoff · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — The Number · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — The Backtrack · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — Ether Talk · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — Operation HackMe · CHRISTMAS CTF 26 · OSINT Industries",
+      "Retex — Package Dropoff · CHRISTMAS CTF 26 · OSINT Industries"
+    ],
+    "stats": {
+      "resolve": 0,
+      "retex": 10,
+      "autre": 0
+    }
+  },
   "__totaux__": {
     "resolve": 1335,
-    "retex": 353,
+    "retex": 363,
     "autre": 86
   },
   "__assets__": {
