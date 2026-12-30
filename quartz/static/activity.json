@@ -4733,7 +4733,7 @@
   "2026-12-28": {
     "count": 7,
     "activités": [
-      "Created — UATA · v0.2.0 · Tools",
+      "Created — UATU · v0.2.0 · Tools",
       "Resolve — INTERVENTION ET INFLUENCE · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — LA BIBLE · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — CORDONNIERS BIEN CHAUSSÉS · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
@@ -4764,8 +4764,10 @@
     }
   },
   "2026-12-30": {
-    "count": 10,
+    "count": 12,
     "activités": [
+      "Created — MADROX · v0.2.0 · Tools",
+      "Created — SENTRY · v0.5.0 · Tools",
       "Retex — Never Shredded · CHRISTMAS CTF 26 · OSINT Industries",
       "Retex — Infostealer Logs · CHRISTMAS CTF 26 · OSINT Industries",
       "Retex — The Mountains · CHRISTMAS CTF 26 · OSINT Industries",
@@ -4780,13 +4782,13 @@
     "stats": {
       "resolve": 0,
       "retex": 10,
-      "autre": 0
+      "autre": 2
     }
   },
   "__totaux__": {
     "resolve": 1335,
     "retex": 363,
-    "autre": 86
+    "autre": 88
   },
   "__assets__": {
     "profils": 10,

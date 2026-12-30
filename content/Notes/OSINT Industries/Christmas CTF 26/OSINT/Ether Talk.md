@@ -59,9 +59,9 @@ En remontant le canal, on voit que "the Idols NFT exploiter" y est présenté co
 
 ![[OICC_ET_Canal.webp]]
 
-Il ne reste plus qu'à chercher [cette adresse sur Solscan](https://solscan.io/token/BHTSDgjSv8bvivjxPs4QAu8szs6h9fosD4HQ1VmwdrV3). C'est bien le token "Exploit Alliance (eA)", et le wallet de son créateur est affiché dans le champ **Creator**.
+Il ne reste plus qu'à chercher cette adresse, et ça tombe bien, Madrox gère aussi Solana. C'est bien le token "Exploit Alliance (eA)", créé le 2 mars 2025, et le wallet de son créateur est affiché juste en dessous :
 
-![[OICC_ET_Solscan.webp]]
+![[OICC_ET_Madrox_Token.webp]]
 
 Le flag était donc : **==OSINT{The_Idols_NFT_Exploiter_87RnYyxgsGfMTrGML9V1stJDcWi4n17UMFi6p3BTG8gr}==**
 
