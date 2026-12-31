@@ -4785,10 +4785,27 @@
       "autre": 2
     }
   },
+  "2026-12-31": {
+    "count": 7,
+    "activités": [
+      "Created — Du bruit dans les ronces - 7/7 · GCC",
+      "Created — Du bruit dans les ronces - 6/7 · GCC",
+      "Created — Du bruit dans les ronces - 5/7 · GCC",
+      "Created — Du bruit dans les ronces - 4/7 · GCC",
+      "Created — Du bruit dans les ronces - 3/7 · GCC",
+      "Created — Du bruit dans les ronces - 2/7 · GCC",
+      "Created — Du bruit dans les ronces - 1/7 · GCC"
+    ],
+    "stats": {
+      "resolve": 0,
+      "retex": 0,
+      "autre": 7
+    }
+  },
   "__totaux__": {
     "resolve": 1335,
     "retex": 363,
-    "autre": 88
+    "autre": 95
   },
   "__assets__": {
     "profils": 10,
