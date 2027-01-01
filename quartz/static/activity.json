@@ -4803,8 +4803,9 @@
     }
   },
   "2027-01-01": {
-    "count": 5,
+    "count": 6,
     "activités": [
+      "Resolve — Couverture [2/2] · Osintopia",
       "Resolve — Twitter Account Geolocation · Operation X · OSINTNewsletter",
       "Resolve — REMOUS INTERNES · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
       "Resolve — AH ÇA IRA ! · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
@@ -4812,13 +4813,13 @@
       "Resolve — ENSEMBLE · RÉSEAUX D'ARCHIVISTES · Osint4Fun"
     ],
     "stats": {
-      "resolve": 5,
+      "resolve": 6,
       "retex": 0,
       "autre": 0
     }
   },
   "__totaux__": {
-    "resolve": 1340,
+    "resolve": 1341,
     "retex": 363,
     "autre": 95
   },
