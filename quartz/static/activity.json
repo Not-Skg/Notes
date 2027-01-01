@@ -4802,8 +4802,23 @@
       "autre": 7
     }
   },
+  "2027-01-01": {
+    "count": 5,
+    "activités": [
+      "Resolve — Twitter Account Geolocation · Operation X · OSINT Industriesé",
+      "Resolve — REMOUS INTERNES · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — AH ÇA IRA ! · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — LE JOUR D'APRÈS · RÉSEAUX D'ARCHIVISTES · Osint4Fun",
+      "Resolve — ENSEMBLE · RÉSEAUX D'ARCHIVISTES · Osint4Fun"
+    ],
+    "stats": {
+      "resolve": 5,
+      "retex": 0,
+      "autre": 0
+    }
+  },
   "__totaux__": {
-    "resolve": 1335,
+    "resolve": 1340,
     "retex": 363,
     "autre": 95
   },
